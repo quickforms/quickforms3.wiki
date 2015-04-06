@@ -1,0 +1,66 @@
+# Quickforms API #
+
+## quickforms.js Functions ##
+
+  * [quickforms.extendClass(className, extender)](qfFunctions#quickforms.extendClass(className,_extender).md)
+  * [quickforms.hideLoadingGif()](qfFunctions#quickforms.hideLoadingGif().md)
+  * [quickforms.initLoadingGif(maxTime)](qfFunctions#quickforms.initLoadingGif(maxTime).md)
+  * [quickforms.loadCss(url)](qfFunctions#quickforms.loadCss(url).md)
+  * [quickforms.mixin(destinationObject, sourceObject)](qfFunctions#quickforms.mixin(destinationObject,_sourceObject).md)
+  * [quickforms.registerReadyFunction(callback)](qfFunctions#quickforms.registerReadyFunction(callback).md)
+  * [quickforms.toast(message)](qfFunctions#quickforms.toast(message).md)
+  * [quickforms.tryModule(url, callback)](qfFunctions#quickforms.tryModule(url,_callback).md)
+  * [window.alertJSONError(error)](qfFunctions#window.alertJSONError(error).md)
+  * [window.getCookie(cookieName)](qfFunctions#window.getCookie(cookieName).md)
+  * [window.getParameterByName(name)](qfFunctions#window.getParameterByName(name).md)
+  * [window.isJSONString(string)](qfFunctions#window.isJSONString(string).md)
+  * [window.isNull(object)](qfFunctions#window.isNull(object).md)
+  * [window.isNumber(number)](qfFunctions#window.isNumber(number).md)
+  * [window.setCookie(cookieName, value, numDays)](qfFunctions#window.setCookie(cookieName,_value,_numDays).md)
+
+# Module List #
+  * App Modules
+    * [authenticate.js](authenticate.md)
+    * [config.js](config.md)
+    * [dom.js](dom.md)
+    * [filterControl.js](filterControl.md)
+    * [login.js](login.md)
+    * [navControl.js](navControl.md)
+    * [tableConfig.js](tableConfig.md)
+    * [tableControl.js](tableControl.md)
+  * Form Modules
+    * [checkbox.js](checkbox.md)
+    * [date.js](date.md)
+    * [dateTime.js](dateTime.md)
+    * [design.js](design.md)
+    * [fillDiv.js](fillDiv.md)
+    * [form.js](form.md)
+    * [range.js](range.md)
+    * [select.js](select.md)
+    * [tabPopup.js](tabPopup.md)
+    * [text.js](text.md)
+    * [upload.js](upload.md)
+  * Report Modules
+    * [graph.js](graph.md)
+    * [graphConfig.js](graphConfig.md)
+    * [table.js](table.md)
+    * [tableConfigReport.js](tableConfigReport.md)
+
+# Server Controls #
+  * [executeQuery.js](executeQuery.md)
+  * [getFactData.js](getFactData.md)
+  * [getFieldSelection.js](getFieldSelection.md)
+  * [getLookupCsv.js](getLookupCsv.md)
+  * [getMultiData.js](getMultiData.md)
+  * [putFact.js](putFact.md)
+  * [putFile.js](putFile.md)
+  * [putLookup.js](putLookup.md)
+  * [server.js](server.md)
+  * [updateLookup.js](updateLookup.md)
+# Quickforms DAO Reference #
+  * [Execute Named Query (update, delete, insert)](daoExecuteQuery.md)
+  * [List Lookup Values for Form Population](daoGetFieldSelection.md)
+  * [List Multi-dimensional Lookup Values by Category](daoGetMultiData.md)
+  * [Insert form entry into fact table](daoPutFact.md)
+  * [Update lookup table from Excel file or Quickforms design control](daoPutLookup.md)
+  * [Return result set from named query](daoGetFactData.md)

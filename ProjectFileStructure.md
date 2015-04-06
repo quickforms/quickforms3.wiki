@@ -1,0 +1,46 @@
+# Basic application file structure and configurations settings #
+
+## Step by step guide ##
+
+The following tutorials will teach you how to recreate the sample application used in Quickforms/Application section. Firstly, rename your existing folder of sample app (downloaded from Deploying sampleapp.zip) as a copy so you can have it as a reference when following these tutorials. If anything goes wrong while recreating the sample app you can rename your reference folder back to sample and run it again to compare. We do this because we cannot have two apps with the same names.
+
+_Note: One important aspect of Quickforms apps is that the name of the application must be the same as the name of the database. Quickforms automatically access the database that corresponds to the application name. For the purpose of these tutorials, sample database is provided to you, so you won't need to create the database for sample application.
+Remember to add the resource code to the context file of your apache tomcat to make sure that you connect to your database._
+
+1. Create your application folder in Tomcat webapps directory. Use sample as your application name.
+
+Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\_**Application\_name**_
+
+**Aplication\_name=sample**
+
+2. Inside your _**sample**_ folder create the following folders:
+
+  * js
+> > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\_**Aplication\_name**_\_**js**_
+
+3. Create the following file inside **js** folder
+
+  * config.js - This file contains important application configuration information like application name, extra script info etc.
+
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\_**Aplication\_name**_\_**js**_\_**config.js**_
+
+
+> Add following configuration info to your config.js
+
+```
+  define(function(){ 
+	var config = {};
+	config.app = 'sample';
+	config.loginLocation = 'index.html';
+        config.extraScripts=['js/auth.js'];
+	
+	config.dataTransferType = "text";
+	return config;
+});
+```
+**Notes:**
+  * In the above, make sure the app name is the same as the folder name you created, i.e. config.app = '**Application\_name**' as well as the database name we use.
+  * The config.loginLocation is the first page we see when we login into the application which is generally the index.html.
+  * The config.extraScripts is for any additional js files we use. In this case, for the login functionality we use an auth.js file.
+  * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp.md)
+We will be looking more into the js needed for login in the [Create a Login/Team members for your App](QF3Login.md) tutorial.
