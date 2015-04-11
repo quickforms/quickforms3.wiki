@@ -1,7 +1,8 @@
 ## config.js ##
   * Create a config.js under js folder.Example:Tomcat\_directory\webapps\Application\_name\js\config.js
-  * Change the application name as named in you Tomcat\_directory\
-webapps directorydefine(function(){
+  * Change the application name as named in your Tomcat\_directory\webapps directory
+
+``define(function(){
 	var config = {};
 	config.jqueryVersion="1.7.1.min";
 	config.jqueryMobileVersion="1.3.2.min";
