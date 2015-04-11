@@ -2,7 +2,7 @@
   * Create a config.js under js folder.Example:Tomcat\_directory\webapps\Application\_name\js\config.js
   * Change the application name as named in your Tomcat\_directory\webapps directory
 
-```
+```JavaScript
 define(function(){
     var config = {};
     config.jqueryVersion="1.7.1.min";
