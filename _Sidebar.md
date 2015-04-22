@@ -17,7 +17,7 @@
     * [Create database](QF3Database.md)
     * [Connecting forms with database](QF3DatabaseForm.md)
   * [Assignments](QFAsgnmnt.md)
-    * [Assignment 1](QFAsgnmnt1.md)
+    * [Assignment 1](QFAsgnmnt1)
     * [Assignment 2](QFAsgnmnt2.md)**
 
   * [Project](QFProjects.md)
