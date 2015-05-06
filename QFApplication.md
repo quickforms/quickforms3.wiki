@@ -34,7 +34,7 @@ This is a simple application used for reference purposes and to quickly learn ho
 ### Database ###
 - The applications follow a start-schema database model. The star-schema is the simplest form of a data-mart with one or more fact tables referencing any number of lookup tables. The schema for this application looks like this:
 
-![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
+![patientRegistrationDatabaseDiagram](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 We will guide you through creating and enhancing on each section as you proceed through the tutorials.
 
