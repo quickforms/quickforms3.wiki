@@ -10,9 +10,10 @@ The sample app developed for this course uses a login page which looks like this
 
 Once logged into the app, 'Team Members' tab (third tab in the navigation panel) is used to add/edit users to the application. Depending on login user role, i.e administrator or user, a user will have different privilegies to add/modify user's accounts. When you are logged as an Administrator you can add/edit user accounts. When you log into the app as user you will be able to edit your own account information. The following pictures show different views according to user role for sample application.
 
-| **Administrator** | **User**|
-|:------------------|:--------|
-| ![Login Administrator View](https://github.com/uoForms/quickforms3/wiki/images/Login%20Admin%20View.png) | ![Login User View](https://github.com/uoForms/quickforms3/wiki/images/Team%20Members%20User%20View.png) |
+**Administrator** 
+![Login Administrator View](https://github.com/uoForms/quickforms3/wiki/images/Login%20Admin%20View.png) 
+**User**
+![Login User View](https://github.com/uoForms/quickforms3/wiki/images/Team%20Members%20User%20View.png)
 
 The buttons Create Team Member, Edit Account will allow you to add/edit a user and looks like this when clicked:
 
