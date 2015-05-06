@@ -9,7 +9,9 @@
     * [Form](QFform)
     * [Controls](QFControls)
     * [Reports](QFReports)
-    * [Debugging](QFDebugging)
+    * [Filter](QFfilter_Concept)
+    * [App Checklist](QFChecklist)
+  * [Debugging](QFDebugging)
   * Tutorials
     * [Hello World Example without Quickforms](HelloWorld)
     * [Quickforms Hello World example](QF3HelloWorld)
