@@ -3,7 +3,7 @@
   * [Environment](QFEnvironment)
   * [Library](QFLibrary)
   * [Application](QFApplication)
-    * [Login/Team Members](QFLogin/TeamMembers)
+    * [Login/Team Members](QFLogin)
     * [quickform.js](QFquickformsjs)
     * [Form](QFform)
     * [Controls](QFControls)
