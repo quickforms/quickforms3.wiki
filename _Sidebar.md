@@ -4,6 +4,7 @@
   * [Library](QFLibrary)
   * [Application](QFApplication)
     * [Login/Team Members](QFLogin)
+    * [Navigation](QFNav)
     * [quickform.js](QFquickformsjs)
     * [Form](QFform)
     * [Controls](QFControls)
