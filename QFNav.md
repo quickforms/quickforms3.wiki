@@ -22,8 +22,8 @@ The nav.html is the file you are calling for the navigation and you are giving i
 To add to the above you also need to call the below piece before we define the content for the respective page.
 
 ```
-        <div data-role="header"><h1>HomePage</h1></div>
-	<div id = "nav"></div>
-	<div data-role="content">
+    <div data-role="header"><h1>HomePage</h1></div>
+    <div id = "nav"></div>
+    <div data-role="content">
 ```
 The nav is defined between the header and the content for a page. This is the nav you defined in the function above.
