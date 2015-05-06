@@ -1,7 +1,6 @@
 [QuickForms](QF)
   * [Quickforms](QF3Introduction)
   * [Environment](QFEnvironment)
-  * [Library](QFLibrary)
   * [Application](QFApplication)
     * [Login/Team Members](QFLogin)
     * [Navigation](QFNav)
@@ -11,6 +10,7 @@
     * [Reports](QFReports)
     * [Filter](QFfilter_Concept)
     * [App Checklist](QFChecklist)
+  * [Library](QFLibrary)
   * [Debugging](QFDebugging)
   * Tutorials
     * [Hello World Example without Quickforms](HelloWorld)
