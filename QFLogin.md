@@ -12,7 +12,7 @@ Once logged into the app, 'Team Members' tab (third tab in the navigation panel)
 
 | **Administrator** | **User**|
 |:------------------|:--------|
-| ![https://quickforms3.googlecode.com/svn/images/Login%20Admin%20View.png](https://quickforms3.googlecode.com/svn/images/Login%20Admin%20View.png) | ![https://quickforms3.googlecode.com/svn/images/Team%20Members%20User%20View.png](https://quickforms3.googlecode.com/svn/images/Team%20Members%20User%20View.png) |
+| ![Login Administrator View](https://github.com/uoForms/quickforms3/wiki/images/Login%20Admin%20View.png) | ![Login User View](https://github.com/uoForms/quickforms3/wiki/images/Team%20Members%20User%20View.png) |
 
 The buttons Create Team Member, Edit Account will allow you to add/edit a user and looks like this when clicked:
 
