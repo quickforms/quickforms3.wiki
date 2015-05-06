@@ -17,7 +17,7 @@ Lets follow our sample application:
 
 We see the below report in the sample application:
 
-![https://quickforms3.googlecode.com/svn/images/SampleApp_Report2.png](https://quickforms3.googlecode.com/svn/images/SampleApp_Report2.png)
+![SampleApp_Report2](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
 
 The report is divided into two parts - a graph report and a table below the graph that corresponds to the data represented in the graph.
 
@@ -34,4 +34,4 @@ Note: Since we can define different levels of access in Quickforms applications 
 
 To learn more about how to create a report, follow the below tutorial:
 
-[Create a Report](QF3Report.md)
+[Create a Report](QF3Report)
