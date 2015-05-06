@@ -12,6 +12,8 @@ This is a simple application used for reference purposes and to quickly learn ho
 
 - The main features of the application includes the navigation bar, the table summary, the reports, different kinds of forms, team members and much more.
 
+
+
 - Once the user has successfully logged into the app, the landing page will look like this termed as a homepage for the application.
 
 ![http://imgur.com/FZVf11i.png](http://imgur.com/FZVf11i.png)
@@ -32,7 +34,7 @@ This is a simple application used for reference purposes and to quickly learn ho
 ### Database ###
 - The applications follow a start-schema database model. The star-schema is the simplest form of a data-mart with one or more fact tables referencing any number of lookup tables. The schema for this application looks like this:
 
-![https://quickforms3.googlecode.com/svn/images/patientRegistrationDatabaseDiagram.png](https://quickforms3.googlecode.com/svn/images/patientRegistrationDatabaseDiagram.png)
+![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 We will guide you through creating and enhancing on each section as you proceed through the tutorials.
 
