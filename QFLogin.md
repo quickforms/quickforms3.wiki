@@ -39,6 +39,6 @@ Also, for the Team members tab we need to create a separate folder under the mai
 
 To learn more about how to create a login for the application go through the below listed tutorial:
 
-  * [Create a Login for your App](QF3Login.md)
-  * [Create a Basic Quikforms App](QF3HelloWorld.md)
+  * [Create a Login for your App](QF3Login)
+  * [Create a Basic Quikforms App](QF3HelloWorld)
 
