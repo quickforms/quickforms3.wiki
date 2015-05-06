@@ -9,20 +9,20 @@
 
 > For example in the following graph we have all the department wise count of Male/Female population as shown below
 
-https://quickforms3.googlecode.com/svn/images/fullfilter.JPG
+![https://github.com/uoForms/quickforms3/wiki/images/fullfilter.JPG](https://github.com/uoForms/quickforms3/wiki/images/fullfilter.JPG)
 
 
 Now if we want to see full time Male/Female comparison only for **Electronics** then we can use filter. Click on the filter button and select department = **Electronics** and Status = **full time** . After selecting and clicking on filter you will have a reduced focused view for analysis and make business decisions which can improve performance.
 
   * Set the filter
 
-https://quickforms3.googlecode.com/svn/images/filterSample.JPG
+![https://github.com/uoForms/quickforms3/wiki/images/filterSample.JPG](https://github.com/uoForms/quickforms3/wiki/images/filterSample.JPG)
 
   * The following image shows the report results based on the filter criteria specified.
-https://quickforms3.googlecode.com/svn/images/filterConcept.JPG
+![https://github.com/uoForms/quickforms3/wiki/images/filterConcept.JPG](https://github.com/uoForms/quickforms3/wiki/images/filterConcept.JPG)
 
 ## Tutorials ##
 
 To learn more about how to create a filter, follow the below tutorial:
 
-[Add filter in your App](QFFilter_Tutorial.md)
+[Add filter in your App](QFFilter_Tutorial)
