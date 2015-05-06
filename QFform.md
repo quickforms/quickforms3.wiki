@@ -119,7 +119,7 @@ quickforms.parseForm( //formId*, app, fact*, callback
 ```
 
 ### Form elements ###
-Each type of form element can be picked from the library of the controls which has various options.[Controls](QFControls.md)
+Each type of form element can be picked from the library of the controls which has various options.[Controls](QFControls)
 
 Note: Each form element is a control and hence we need to add those controls to the "require function" which we saw above.
 
@@ -162,5 +162,5 @@ The controls we used here are - text, select, date and checkbox.
 
 To learn more about how to create a form for your application, follow the below tutorial:
 
-[Create a Form](QF3PlainForm.md)
+[Create a Form](QF3PlainForm)
 
