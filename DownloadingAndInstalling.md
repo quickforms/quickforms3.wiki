@@ -15,20 +15,23 @@
 # <u> Setup</u> #
 
 ### Setting up for App Development ###
-  1. Set up SQL Server (See [SQLSetup](SQLSetup.md) page, or [MySql Setup](SQLSetup#Setup_MySql.md))
+  1. Set up SQL Server (See [SQLSetup](SQLSetup.md) page, or [MySql Setup](SQLSetup#Setup_MySql))
   1. Configure JDBC Connection to database
     1. Navigate a file explorer to (tomcat directory)/conf
     1. Edit context.xml in a text editor (This file may be read only, may have to run text editor as administrator)
     1. Paste the following code under the `<context>` tag
-```
+
  For Microsoft SQL Server: 
 
+```XML
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver" maxActive="15" maxIdle="5" 
 maxWait="5000" name="jdbc/appname" password="examplePassword" type="javax.sql.DataSource" 
 url="jdbc:sqlserver://localhost:1433;autoReconnect=true" username="exampleUsername"/> 
+```
 
  For MySql:
 
+```XML
 <Resource driverClassName="com.mysql.jdbc.Driver" maxActive="15"  maxIdle="5" 
 maxWait="5000" name="jdbc/appname" password="examplePassword"  type="javax.sql.DataSource" 
 url="jdbc:mysql://localhost:3306/appname? useOldAliasMetadataBehavior=true" username="exampleUsername"/> 
@@ -45,7 +48,7 @@ url="jdbc:mysql://localhost:3306/appname? useOldAliasMetadataBehavior=true" user
 ### Setting up Quickforms API Development ###
   1. Make a folder on your machine where you will store all of the quickforms API files
   1. Right click on the folder and click on “SVN checkout”
-  1. It will ask for URL of the repository. Paste the following : https://quickforms3.googlecode.com/svn/
+  1. It will ask for URL of the repository. Paste the following : https://github.com/uoForms/quickforms3
   1. Enter the URL and click OK. Files will be downloaded.
   1. You can click SVN update to get latest version of files.
   1. Open Netbeans and click open project. Point it to the quickforms API svn folder.
