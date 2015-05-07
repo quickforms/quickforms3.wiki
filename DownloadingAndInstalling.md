@@ -36,8 +36,8 @@ url="jdbc:sqlserver://localhost:1433;autoReconnect=true" username="exampleUserna
 maxWait="5000" name="jdbc/appname" password="examplePassword"  type="javax.sql.DataSource" 
 url="jdbc:mysql://localhost:3306/appname? useOldAliasMetadataBehavior=true" username="exampleUsername"/> 
 ```
-    1. Edit the `appName` tag to the title of your application (database name) Eg. name="jdbc/rpp"
-    1. Edit the username and password to match the created username and password during database setup
+  1. Edit the `appName` tag to the title of your application (database name) Eg. name="jdbc/rpp"
+  1. Edit the username and password to match the created username and password during database setup
   1. Start the tomcat server.
     * If using the Tomcat msi windows installer, simply double click on Tomcat8.exe in the tomcat8.0/bin folder
     * If using the Tomcat zip folder, set your JAVA\_HOME and CATALINA\_HOME environment variables ([Instructions](http://stackoverflow.com/questions/14579661/how-to-set-catalina-home-variable-in-windows-7)), and then run startup.bat in tomcat8.0/bin
