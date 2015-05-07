@@ -16,7 +16,7 @@
   * [Application](QFApplication)
   * [Forms](QFform)
   * [Library](QFLibrary)
-  * Troubleshooting tips
+  * [Troubleshooting tips](QFTips)
   * [Controls](QFControls)
   * [Reports](QFReports)
   * [Debugging](QFDebugging)
@@ -24,8 +24,8 @@
     * [Tutorial: How to Create a Basic Quickforms App: helloWorld](QF3HelloWorld)
     * [Tutorial: Adding Navigation Options to your App](QF3Nav)
     * [Tutorial: How to Create a Form](QF3PlainForm)
-    * Tutorial: How to Create a Control
-    * Tutorial: How to Create a Report
+    * [Tutorial: How to Create a Control](QF3Control)
+    * [Tutorial: How to Create a Report](QF3Report)
     * [Tutorial: Creating a Login for your App](QF3Login)
     * [Tutorial: Using Fact and Lookup Tables in your Forms](QF3Database)
   * Assignments
