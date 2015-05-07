@@ -8,8 +8,8 @@
   * Cordova Mobile App
     * [Just Cordova](SetupCordova)
     * Cordova + Eclipse
-      * CordovaEclipseSetup
-      * CordovaSegCourseApp
+      * [Cordova Eclipse Setup](CordovaEclipseSetup)
+      * [Cordova SegCourse App](CordovaSegCourseApp)
 * [Quickforms Basics](QF)
   * [Quickforms](QF3Introduction)
   * [Environment](QFEnvironment)
@@ -21,7 +21,7 @@
   * [Reports](QFReports)
   * [Debugging](QFDebugging)
   * Tutorials Basics
-    * [Tutorial: How to Create a Basic Quikforms App: helloWorld](QF3HelloWorld)
+    * [Tutorial: How to Create a Basic Quickforms App: helloWorld](QF3HelloWorld)
     * [Tutorial: Adding Navigation Options to your App](QF3Nav)
     * [Tutorial: How to Create a Form](QF3PlainForm)
     * Tutorial: How to Create a Control
