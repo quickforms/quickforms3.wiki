@@ -19,6 +19,8 @@
   * [Troubleshooting tips](QFTips)
   * [Controls](QFControls)
   * [Reports](QFReports)
+  * [Filter](QFfilter_Concept)
+  * [App Checklist](QFChecklist)
   * [Debugging](QFDebugging)
   * Tutorials Basics
     * [Tutorial: How to Create a Basic Quickforms App: helloWorld](QF3HelloWorld)
