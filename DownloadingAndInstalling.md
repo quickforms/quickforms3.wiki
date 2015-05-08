@@ -5,7 +5,7 @@
   * Java JRE 7 [java](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
   * Application Server : [Tomcat8](http://tomcat.apache.org/download-80.cgi)
   * Quickforms war file : [quickforms](https://code.google.com/p/quickforms3/source/browse/BUILDS-Prod/latest/quickforms.war) (_This must go in the tomcat "webapps" folder_)
-  * QFDao jar file : [qfdao](https://code.google.com/p/quickforms3/source/browse/BUILDS-Prod/latest/qfdao-1.09.jar) (_This must go int the tomcat "lib" folder_)
+  * QFDao jar file : [qfdao](https://github.com/uoForms/quickforms3/blob/master/BUILDS-Prod/latest/qfdao-1.09.jar) (_This must go int the tomcat "lib" folder_)
   * Better text editor (Recommended) : [Notepad++](http://notepad-plus-plus.org/)
 
 #### For Quickforms API Development ####
