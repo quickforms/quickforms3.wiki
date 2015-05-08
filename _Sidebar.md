@@ -13,7 +13,7 @@
     * [App Checklist](QFChecklist)
   * [Library](QFLibrary)
   * [Controls](QFControls)
-  * [Debugging](Debugging)
+  * [Debugging](QFDebugging)
   * [Troubleshooting tips](QFTips)
   * Tutorials
     * Setup Tutorials
