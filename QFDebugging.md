@@ -3,15 +3,15 @@
   * To check whether Tomcat Server is up and running
     * On you browser search bar, enter localhost:8080 and on loading the following window should appear
 
-https://quickforms3.googlecode.com/svn/images/TomcatDebug.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/TomcatDebug.JPG)
 
   * To check successful deployment of your webapp. Enter localhost:8080/quickforms in your browser search bar and you will see the following. In the following example Segcourse is an example webapp name
 
-https://quickforms3.googlecode.com/svn/images/SuccessWebappDeploy.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/SuccessWebappDeploy.JPG)
 
 Or else you will see
 
-https://quickforms3.googlecode.com/svn/images/UnsuccessfulWebappDeploy.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/UnsuccessfulWebappDeploy.JPG)
 
   * Possible solution the above unsuccessful connection
     * Check your  Tomcat 8.0\conf\context.xml file. In that make sure you have give correct username and password . And also make sure the url is correct.
