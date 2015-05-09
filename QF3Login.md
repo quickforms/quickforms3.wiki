@@ -11,7 +11,7 @@ This tutorial will teach you how to create a Login for your sample application. 
 
 The auth.js file looks like this:
 
-```
+```javascript
 
 define(['helper/helper','dom/form/text'],
 function (){
@@ -64,7 +64,7 @@ function (){
 2. Create a new **index.html** file in your application folder in Tomcat webapp directory. Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\_**Application\_name**_\**index.html**.  This file is your login page file and will be the first page to be displayed when you run your application. It includes fields such as username, password and login button.
 
 The index.html file looks like this:
-```
+```HTML
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
 <head>
@@ -122,7 +122,7 @@ The index.html file looks like this:
 
 > <tt>Make sure to have a link to the main page of your application in the in index.html file (href="forms.html"), as shown in the line below (Already added)</tt>
 
-```
+```HTML
     <td><input type="button" onclick = "quickforms.currentLogin.logIn()" value="Log In" href="forms.html"/></td>
 ```
 
@@ -137,7 +137,7 @@ The index.html file looks like this:
 Example:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\js\_**config.js**_
 
 The config.js file looks like this:
-```
+```javascript
 define(function(){ 
 	var config = {};
 	config.app = 'sample'; 
@@ -154,7 +154,7 @@ Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\u
 
 The teamMember.js file looks like this:
 
-```
+```javascript
 define(['dom/form/form', 'server/getFactData'],function(){
 	window.verification=function(button){
 		if ($("#user_pass_confirm").val() != $("#password").val()) {
@@ -188,7 +188,7 @@ Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\u
 
 The index.html file looks like this:
 
-```
+```HTML
 
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
@@ -260,7 +260,7 @@ The index.html file looks like this:
 
 The nav.html file looks like this:
 
-```
+```HTML
 <div data-role="navbar">
 	<ul>
             <li qf-users = 'Administrator'><a href="../forms.html" rel="external">Students</a></li>
@@ -280,7 +280,7 @@ The nav.html file looks like this:
 
 The teamMember.html file  looks like this:
 
-```
+```HTML
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
 <head>
