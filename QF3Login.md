@@ -1,6 +1,6 @@
 ## **How to Create a Login Form for your App** ##
 
-[Back to table of Contents](sidebar.md)
+[Back to table of Contents](QF)
 
 This tutorial will teach you how to create a Login for your sample application. The Login screen will look like this:
 
@@ -363,4 +363,4 @@ The teamMember.html file  looks like this:
 
   * Now test your Login Page: localhost:8080/sample/
 
-  * Once you are authenticated into the app, the app will take you to the landing page you mention in your Application\_name\index.html file, in this case the landing page is forms.html. We will create this page in the next tutorial [Create a Basic Quikforms App](QF3HelloWorld.md).
+  * Once you are authenticated into the app, the app will take you to the landing page you mention in your Application\_name\index.html file, in this case the landing page is forms.html. We will create this page in the next tutorial [Create a Basic Quickforms App](QF3HelloWorld).
