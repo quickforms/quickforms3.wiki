@@ -1,11 +1,11 @@
 # Deploying sampleapp.zip #
 
-  * Download the sampleapp.zip file from [Software Sources](SoftwareSources.md) and save it to your computer
+  * Download the sampleapp.zip file from [Software Sources](SoftwareSources) and save it to your computer
   * Extract the zip file.
 
   * Copy the "sample" folder to the tomcat webapps folder as shown below
 
-![https://quickforms3.googlecode.com/svn/images/sampleapp1.png](https://quickforms3.googlecode.com/svn/images/sampleapp1.png)
+![https://github.com/uoForms/quickforms3/wiki/images/sampleapp1.png](https://github.com/uoForms/quickforms3/wiki/images/sampleapp1.png)
 
   * For the sample application to work on your localhost you need to create a resource for your application:
     1. Go to the conf folder inside your tomcat directory and edit context.xml file using your Notepad++ editor.
@@ -21,4 +21,4 @@
 
   * Using a browser, navigate to [http://localhost:8080/sample](http://localhost:8080/sample) to verify it is working. You should see the login page of the sample app as shown below
 
-![https://quickforms3.googlecode.com/svn/images/sampleapp2.png](https://quickforms3.googlecode.com/svn/images/sampleapp2.png)
+![https://github.com/uoForms/quickforms3/wiki/images/sampleapp2.png](https://github.com/uoForms/quickforms3/wiki/images/sampleapp2.png)
