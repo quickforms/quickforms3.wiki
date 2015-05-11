@@ -4,7 +4,7 @@ We continue working on the **reports.html** file from our previous tutorial **Cr
 
 1. Inside `<SCRIPT>` tag make a new addition as shown below:
 
-https://quickforms3.googlecode.com/svn/images/newFilterSampleApp.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/newFilterSampleApp.JPG)
 
 2. Create a new **filter.html** file in your application folder. This file is used to display the filter screen.
 
@@ -30,11 +30,11 @@ EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\*
 
 4. Now clear your cache or refresh your browser. Click on reports tab and you will see your filter.
 
-https://quickforms3.googlecode.com/svn/images/fullfilter.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/fullfilter.JPG)
 
 5. Click on Filter button and a filter pop will appear as shown below:
 
-https://quickforms3.googlecode.com/svn/images/filterPOPUP.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/filterPOPUP.JPG)
 
   * Try to filter your data by selecting different values from the dropdown lists and you will see the filtered results in your graph and corresponding table. Later on you can also clear the filter to see all the results from the query.
 
