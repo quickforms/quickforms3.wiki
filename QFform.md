@@ -126,35 +126,36 @@ Note: Each form element is a control and hence we need to add those controls to 
 The code for the different form elements looks like this:
 ```html
 <!--ADD FORM ELEMENTS HERE-->
-            <label for="FirstName" class ="ui-input-text">First Name</label>
-            <input type="text" id ="FirstName" name ="FirstName" />
+<label for="FirstName" class ="ui-input-text">First Name</label>
+<input type="text" id ="FirstName" name ="FirstName" />
+
 <!--Input Text-->
-            <label for="LastName" class ="ui-input-text">Last Name</label>
-            <input id ="LastName" name ="LastName" type ="text"/>
+<label for="LastName" class ="ui-input-text">Last Name</label>
+<input id ="LastName" name ="LastName" type ="text"/>
+
 <!--Date Picker-->
-            <label for="DateofBirth" class ="ui-input-text">Date of Birth</label>
-            <input name="DateofBirth" id="DateofBirth" type="text" class="date">
-            
-			<label for="Age" class ="ui-input-text">Age</label>
-            <input id ="Age" name ="Age" type ="text"/>
+<label for="DateofBirth" class ="ui-input-text">Date of Birth</label>
+<input name="DateofBirth" id="DateofBirth" type="text" class="date">
+<label for="Age" class ="ui-input-text">Age</label>
+<input id ="Age" name ="Age" type ="text"/>
+
 <!--Select-->
-            <label for="Gender" class ="ui-input-text">Gender</label>
-            <select id ="Gender" name ="Gender" data-native-menu="false" >
-            <option>Gender</option>     
-            </select>
-                       
-            <label for="Status" class ="ui-input-text">Status</label>
-            <select id ="Status" name ="Status" data-native-menu="false">
-            <option>Status</option>     
-            </select>
-                       
-            <label for="Department" class ="ui-input-text">Department</label>
-            <select id ="Department" name ="Department" data-native-menu="false">
-            <option>Department</option>     
-            </select>
+<label for="Gender" class ="ui-input-text">Gender</label>
+<select id ="Gender" name ="Gender" data-native-menu="false" >
+	<option>Gender</option>     
+</select>
+<label for="Status" class ="ui-input-text">Status</label>
+<select id ="Status" name ="Status" data-native-menu="false">
+	<option>Status</option>     
+</select>
+<label for="Department" class ="ui-input-text">Department</label>
+<select id ="Department" name ="Department" data-native-menu="false">
+	<option>Department</option>     
+</select>
+
 <!--Checkbox-->                                                               
-            <label for="Agreement">Register for the Term</label>
-            <input type="checkbox" name="Agreement" id="Agreement" value="1">
+<label for="Agreement">Register for the Term</label>
+<input type="checkbox" name="Agreement" id="Agreement" value="1">
 ```
 
 The controls we used here are - text, select, date and checkbox.
