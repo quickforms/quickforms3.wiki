@@ -12,7 +12,7 @@ Use Quickforms Sample Application and modify it accordingly to create a new simp
 
   * Set up the configuration file and template that is suitable for your application.
 
-Hints: Create the initial .html and .js files required to build the simple patient registration form._
+_Hints: Create the initial .html and .js files required to build the simple patient registration form._
 
   * Create a Login screen for your Patient Registration app as shown below.
 
