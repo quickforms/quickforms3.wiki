@@ -24,7 +24,7 @@ We see from above that the departments in the dropdown are the labels in the lku
 
 The html behind this form looks like this:
 
-```
+```html
 
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
@@ -106,14 +106,14 @@ The html behind this form looks like this:
 ```
 
 - The require function in the above html defines all the form element controls required to create the above form and looks like this:
-```
+```js
 require(['dom/form/checkbox','dom/form/select','dom/form/date','dom/form/text'],
 ```
 Here we see that we have used a checkbox, select, date and text controls for this form.
 
 -The form we create has to be parsed and hence we need two attributes in the function - the formId - which is the name of the form we define and fact: which is the table name of the fact in the database where you want all the fields submitted to go into.
 
-```
+```js
 quickforms.parseForm( //formId*, app, fact*, callback
                                                         {formId:'mainForm',fact:'Registration'  });
 ```
@@ -124,7 +124,7 @@ Each type of form element can be picked from the library of the controls which h
 Note: Each form element is a control and hence we need to add those controls to the "require function" which we saw above.
 
 The code for the different form elements looks like this:
-```
+```html
 <!--ADD FORM ELEMENTS HERE-->
             <label for="FirstName" class ="ui-input-text">First Name</label>
             <input type="text" id ="FirstName" name ="FirstName" />
