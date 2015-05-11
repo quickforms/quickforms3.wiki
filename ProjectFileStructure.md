@@ -16,7 +16,8 @@ Remember to add the resource code to the context file of your apache tomcat to m
 1. Inside your _**sample**_ folder create the following folders:
 
      * js
-   > > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Aplication\_name**_\\_**js**_
+
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Aplication\_name**_\\_**js**_
 
 1. Create the following file inside **js** folder
 
