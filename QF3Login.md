@@ -4,7 +4,7 @@
 
 This tutorial will teach you how to create a Login for your sample application. The Login screen will look like this:
 
-> https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG
+> ![](https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG)
 
 
 1. Inside your _**js**_ folder create a new **_auth.js_** file needed for login. This file is used to authenticate the user during the application login.
