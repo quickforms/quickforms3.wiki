@@ -1,10 +1,10 @@
 ## How to Create a Basic Quikforms App ##
 
-[Back to table of Contents](sidebar.md)
+[Back to table of Contents](sidebar)
 
 This tutorial will teach you how to create the first home page for the sample application. The home page will look like this:
 
-![https://quickforms3.googlecode.com/svn/images/Student%20Registration%20Dashboard.png](https://quickforms3.googlecode.com/svn/images/Student%20Registration%20Dashboard.png)
+![](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
 
 1. Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
 
@@ -58,18 +58,19 @@ The forms.html file looks like this:
 
 Some key elements of the above code are as follows:
 
-  * The require function for our sample app looks like this:~~https://quickforms3.googlecode.com/svn/images/ScripttagInfoSampleApp.JPG~~
+  * The require function for our sample app looks like this:
+![](https://github.com/uoForms/quickforms3/wiki/images/ScripttagInfoSampleApp.JPG)
 
 > - We see that in the require function above we have included the navigation (navControl) and table controls (tableControl).
 
 > - Next line defines the function used for the login.
 
-> - The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](QF3Nav.md).
+> - The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](QF3Nav).
 
 > - The quickforms.loadTable is to load the table summary into the homepage. The queryName is used to define the attributes we would like to see in the table summary. While we need this functionality of table control, we need to add the summaryTable.js to our js folder (Step 2).
 
 > - After `</script>` close tag, we have the following code:
-https://quickforms3.googlecode.com/svn/images/formsScreen.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/formsScreen.JPG)
 
 2. Create a new **summaryTable.js** file into your sample/js folder.
 
@@ -110,9 +111,9 @@ define([],function(){
 
 **Notes:**
 
-  * We are missing nav bar after the Header line. We will implement it in our next tutorial [Add Navigation to your App](QF3Nav.md).
+  * We are missing nav bar after the Header line. We will implement it in our next tutorial [Add Navigation to your App](QF3Nav).
 
-  * Also, in [Create a Form](QF3PlainForm.md) tutorial we will create the form called  **_registrationForm.html_** so that our 'New Registration Form' buttons become functional.
+  * Also, in [Create a Form](QF3PlainForm) tutorial we will create the form called  **_registrationForm.html_** so that our 'New Registration Form' buttons become functional.
 
   * Note that inside your form.html file you have:
 
