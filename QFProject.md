@@ -19,14 +19,15 @@ A patient diagnosed with a chronic condition by any of the healthcare providers 
 
 The health authority has identified two main user roles of the hospital app with levels of access and privilegies as follows:
 
-> a. _**Administrator**_: (Username: admin, Password: admin)
-    1. Have access to old patient records, report and team members.
-    1. Can add new patients.
-    1. Can add/edit new/existing team member.
-> b, _**Nurse**_: (Username: nurse, Password: nurse)
-    1. Have access to old patient records and team members.
-    1. Can add new patients.
-    1. Can edit only his/her user profile in team members.
+a. _**Administrator**_: (Username: admin, Password: admin)
+  1. Have access to old patient records, report and team members.
+  1. Can add new patients.
+  1. Can add/edit new/existing team member.
+
+b. _**Nurse**_: (Username: nurse, Password: nurse)
+  1. Have access to old patient records and team members.
+  1. Can add new patients.
+  1. Can edit only his/her user profile in team members.
 
 **Note:** The application database _**hospital**_ is already created in the server for this project. Add database changes as appropriate in your context.xml.
 
