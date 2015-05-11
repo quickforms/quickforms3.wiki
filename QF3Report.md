@@ -94,7 +94,7 @@ define([],function(){
 	var color7 = '#69c8ff';
 	var color8 = '#3e3e3e';
 	var color9 = '#4bb3d3';
-	config.height=450,
+	config.height=450;
         config.width= '100%';
 	config.vAxis= {maxValue: 100};
 	config.backgroundColor= backColor;
