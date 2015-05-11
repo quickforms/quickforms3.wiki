@@ -28,13 +28,12 @@ Remember to add the resource code to the context file of your apache tomcat to m
 
 > Add following configuration info to your config.js
 
-```
-  define(function(){ 
+```js
+define(function(){ 
 	var config = {};
 	config.app = 'sample';
 	config.loginLocation = 'index.html';
-        config.extraScripts=['js/auth.js'];
-	
+	config.extraScripts=['js/auth.js'];
 	config.dataTransferType = "text";
 	return config;
 });
