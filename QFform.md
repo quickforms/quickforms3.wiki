@@ -115,7 +115,7 @@ Here we see that we have used a checkbox, select, date and text controls for thi
 
 ```js
 quickforms.parseForm( //formId*, app, fact*, callback
-                                                        {formId:'mainForm',fact:'Registration'  });
+                     {formId:'mainForm',fact:'Registration'  });
 ```
 
 ### Form elements ###
