@@ -42,5 +42,5 @@ Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Appl
   * In the above, make sure the app name is the same as the folder name you created, i.e. config.app = '**Application\_name**' as well as the database name we use.
   * The config.loginLocation is the first page we see when we login into the application which is generally the index.html.
   * The config.extraScripts is for any additional js files we use. In this case, for the login functionality we use an auth.js file.
-  * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp.md)
-We will be looking more into the js needed for login in the [Create a Login/Team members for your App](QF3Login.md) tutorial.
+  * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp)
+We will be looking more into the js needed for login in the [Create a Login/Team members for your App](QF3Login) tutorial.
