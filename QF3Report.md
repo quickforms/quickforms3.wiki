@@ -49,7 +49,7 @@ EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\*
 
   * **NOTE:** Graph, table report and navigation controls needed to generate the Department report in our sample application are listed inside the `<SCRIPT>` tag as follows:
 
-![https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
+![](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
 3. Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
 
