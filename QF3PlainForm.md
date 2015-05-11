@@ -4,7 +4,7 @@
 
 This tutorial will teach you how to create the 'New Registration Form' for our sample application. The form will look like this:
 
-![https://quickforms3.googlecode.com/svn/images/New%20Registration%20Form.png](https://quickforms3.googlecode.com/svn/images/New%20Registration%20Form.png)
+![](https://github.com/uoForms/quickforms3/wiki/images/New%20Registration%20Form.png)
 
 1. Inside your application folder create a new **registrationForm.html** file
 
@@ -95,9 +95,9 @@ The sample application registrationForm.html file looks like this:
 ```
 
 
-  * **NOTE** - The following snapshot of your `<SCRIPT>` tag will give you important info about your quickform form creation:
+  * **NOTE** - The following snapshot of your `<script>` tag will give you important info about your quickform form creation:
 
-![https://quickforms3.googlecode.com/svn/images/Script%20NewRegistrationFormV6.png](https://quickforms3.googlecode.com/svn/images/Script%20NewRegistrationFormV6.png)
+![](https://github.com/uoForms/quickforms3/wiki/images/Script%20NewRegistrationFormV6.png)
 
 The form has the following element controls: date, select, text and checkbox which are added to the require function. The labels with select controls are mapped to the respective names of lookup tables in a database which gives us the dropdown list on the front-end.
 
