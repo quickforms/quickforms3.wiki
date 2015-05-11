@@ -27,7 +27,7 @@ In the above nav.html, we have added qf-user="Administrator". This is what admin
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
 
-You can also set qf-users="User1" or qf-users="User2" to create tabs that only user1 and user2 accounts will see, respectively. If you want to customize the nav bar so that more than one type of account sees the tab, you can seperate the accounts by commas, such as qf-users="Administrator,User1". If you want everyone to be able to see the tab, don't include qf-users at all. So the html would simply be:
+You can also set qf-users="User1" or qf-users="User2" to create tabs that only user1 and user2 accounts will see, respectively. (Capitalize User1 and User2). If you want to customize the nav bar so that more than one type of account sees the tab, you can seperate the accounts by commas, such as qf-users="Administrator,User1". If you want everyone to be able to see the tab, don't include qf-users at all. So the html would simply be:
 
 `<li> <a href="forms.html" rel="external">Students</a></li>`
 
