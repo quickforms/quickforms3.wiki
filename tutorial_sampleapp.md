@@ -8,8 +8,8 @@
 ![https://github.com/uoForms/quickforms3/wiki/images/sampleapp1.png](https://github.com/uoForms/quickforms3/wiki/images/sampleapp1.png)
 
   * For the sample application to work on your localhost you need to create a resource for your application:
-    1. Go to the conf folder inside your tomcat directory and edit context.xml file using your Notepad++ editor.
-    1. Add this piece of code inside the Context tag
+    1. Go to the conf folder inside your tomcat directory, i.e. _C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf_, and edit context.xml file using your Notepad++ editor.
+    1. Add this piece of code inside the \<Context> tag 
 
 ```
     <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
