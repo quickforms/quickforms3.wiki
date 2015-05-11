@@ -21,9 +21,12 @@ To develop apps, you will need the following tools (all available from the [Soft
 ## Tutorials ##
 
 The following tutorials explain how to setup all of the above on your computer:
+
 > _Notes:_
-    1. _You will need admin access on your computer to properly install the tools._
-    1. _You may download all the software from their respective websites. However, the tutorials assume that you have downloaded the tools from the link provided above._
+
+> 1. _You will need admin access on your computer to properly install the tools._
+
+> 1. _You may download all the software from their respective websites. However, the tutorials assume that you have downloaded the tools from the link provided above._
 
   * [uOttawa VPN setup tutorial](tutorial_uovpn)
   * [Notepad++ setup tutorial](tutorial_notepad)
