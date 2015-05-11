@@ -61,7 +61,7 @@ function (){
 });
 ```
 
-2. Create a new **index.html** file in your application folder in Tomcat webapp directory. Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\_**Application\_name**_\**index.html**.  This file is your login page file and will be the first page to be displayed when you run your application. It includes fields such as username, password and login button.
+2. Create a new **index.html** file in your application folder in Tomcat webapp directory. Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_\\_**index.html**_.  This file is your login page file and will be the first page to be displayed when you run your application. It includes fields such as username, password and login button.
 
 The index.html file looks like this:
 ```HTML
@@ -134,7 +134,7 @@ The index.html file looks like this:
 
   * **config.js**
 
-Example:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\js\_**config.js**_
+Example:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\js\\_**config.js**_
 
 The config.js file looks like this:
 ```javascript
@@ -150,7 +150,7 @@ define(function(){
 
   * **teamMember.js**
 
-Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\js\**_teamMember.js_**
+Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\js\\_**teamMember.js**_
 
 The teamMember.js file looks like this:
 
@@ -184,7 +184,7 @@ define(['dom/form/form', 'server/getFactData'],function(){
 
   * **index.html** file.  Please note that this is a new index.html file inside users folder which verifies that if, and only if, admin is logged into your application then only he/she can create a new team member.
 
-Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\_**index.html**_
+Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\users\\_**index.html**_
 
 The index.html file looks like this:
 
