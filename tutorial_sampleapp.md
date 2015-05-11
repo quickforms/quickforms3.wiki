@@ -11,10 +11,10 @@
     1. Go to the conf folder inside your tomcat directory, i.e. _C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf_, and edit context.xml file using your Notepad++ editor.
     1. Add this piece of code inside the \<Context> tag 
 
-```
-    <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
-    maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
-    url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
+```xml
+<Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
+maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
+url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
 ```
 
   * The above piece of code represents the name of the database you wish to connect your application to, the username and password to connect to it and the url which defines the IP you would like to connect to.
