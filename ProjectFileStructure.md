@@ -9,7 +9,7 @@ Remember to add the resource code to the context file of your apache tomcat to m
 
 1. Create your application folder in Tomcat webapps directory. Use sample as your application name.
 
-   Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_
 
    **Aplication\_name=sample**
 
