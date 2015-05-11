@@ -35,7 +35,7 @@ User profiles are as follow:
 | **Username** | **Password** | **Role** |
 |:-------------|:-------------|:---------|
 | admin| admin | Administrator |
-| user1 | user1 | User |
+| user1 | user1 | User1 |
 
 
 _Note: The Home page and Team Members page must be user specific._
