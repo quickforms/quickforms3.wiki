@@ -16,11 +16,11 @@ Use Quickforms Sample Application and modify it accordingly to create a new simp
 
   * Create a Login screen for your Patient Registration app as shown below.
 
-> https://quickforms3.googlecode.com/svn/images/patientRegistrationLogin.PNG
+> https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationLogin.PNG
 
 ### **Related Tutorials** ###
-  * [Get Started](ProjectFileStructure.md)
-  * [Create a Login/Team members for your App](QF3Login.md)
+  * [Get Started](ProjectFileStructure)
+  * [Create a Login/Team members for your App](QF3Login)
 
 ## Part 2: Home Page and Team Members ##
 
@@ -47,18 +47,18 @@ The Home Page for your application should look like this:
 
 | **Patient Registration Home Page - Users View -** | **Patient Registration Home Page - Administrator View -** |
 |:--------------------------------------------------|:----------------------------------------------------------|
-| https://quickforms3.googlecode.com/svn/images/patregUser.JPG  | https://quickforms3.googlecode.com/svn/images/patRegAdmin.JPG |
+| ![](https://github.com/uoForms/quickforms3/wiki/images/patregUser.JPG)  | ![](https://github.com/uoForms/quickforms3/wiki/images/patRegAdmin.JPG) |
 
 The Team Members page should look like this:
 
 | **Team Member Page - Users View -** | **Team Member Page - Administrator View -** |
 |:------------------------------------|:--------------------------------------------|
-|   https://quickforms3.googlecode.com/svn/images/teamMembersUser1.JPG| https://quickforms3.googlecode.com/svn/images/teamMemmbersAdmin.JPG |
+|  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG) |
 
 ### **Related Tutorials** ###
 
-  * [Create a Basic Quikforms App](QF3HelloWorld.md)
-  * [Add Navigation to your App](QF3Nav.md)
+  * [Create a Basic Quikforms App](QF3HelloWorld)
+  * [Add Navigation to your App](QF3Nav)
 
 ## Part 3: Patient Registration Form ##
 
@@ -80,19 +80,19 @@ The Team Members page should look like this:
 
 Your Patient Registration Form should look like this:
 
-https://quickforms3.googlecode.com/svn/images/FinalPatientRegistrationform.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/FinalPatientRegistrationform.JPG)
 
 ### **Related Tutorials** ###
 
-  * [Create a Form](QF3PlainForm.md)
+  * [Create a Form](QF3PlainForm)
 
 ### **Database Schema** ###
 
-> ![https://quickforms3.googlecode.com/svn/images/patientRegistrationDatabaseDiagram.png](https://quickforms3.googlecode.com/svn/images/patientRegistrationDatabaseDiagram.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 ## **Related Tutorials** ##
-  * [Get Started](ProjectFileStructure.md)
-  * [Create a Login/Team members for your App](QF3Login.md)
-  * [Create a Basic Quikforms App](QF3HelloWorld.md)
-  * [Add Navigation to your App](QF3Nav.md)
-  * [Create a Form](QF3PlainForm.md)
+  * [Get Started](ProjectFileStructure)
+  * [Create a Login/Team members for your App](QF3Login)
+  * [Create a Basic Quikforms App](QF3HelloWorld)
+  * [Add Navigation to your App](QF3Nav)
+  * [Create a Form](QF3PlainForm)
