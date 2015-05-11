@@ -9,16 +9,16 @@ Remember to add the resource code to the context file of your apache tomcat to m
 
 1. Create your application folder in Tomcat webapps directory. Use sample as your application name.
 
-Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_
+   Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_
 
-**Aplication\_name=sample**
+   **Aplication\_name=sample**
 
-2. Inside your _**sample**_ folder create the following folders:
+1. Inside your _**sample**_ folder create the following folders:
 
-  * js
-> > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Aplication\_name**_\\_**js**_
+     * js
+   > > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Aplication\_name**_\\_**js**_
 
-3. Create the following file inside **js** folder
+1. Create the following file inside **js** folder
 
   * config.js - This file contains important application configuration information like application name, extra script info etc.
 
@@ -39,7 +39,7 @@ Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Appl
 });
 ```
 **Notes:**
-  * In the above, make sure the app name is the same as the folder name you created, i.e. config.app = '**Application\_name**' as well as the database name we use.
+  * In the above, make sure the **app name** is the **SAME** as the **folder name** you created, i.e. config.app = '**Application\_name**' **AS WELL AS** the **database name** we use, i.e. name="jdbc/**Application\_name**" in the code we added in the Context tag in context.xml file of Tomcat.
   * The config.loginLocation is the first page we see when we login into the application which is generally the index.html.
   * The config.extraScripts is for any additional js files we use. In this case, for the login functionality we use an auth.js file.
   * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp)
