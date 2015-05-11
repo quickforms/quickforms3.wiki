@@ -22,6 +22,7 @@ The sample application nav.html looks like this:
 ```
 
 **NOTE** - In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when logs in to the application. The admin will see 3 tabs
+
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
 
