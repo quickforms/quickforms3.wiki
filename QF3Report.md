@@ -1,14 +1,14 @@
 # Adding Reporting feature to your Sample App #
 
-[Back to table of Contents](sidebar.md)
+[Back to table of Contents](sidebar)
 
 This tutorial will teach you how to create a report in Quickforms. We will recreate the Department report in our sample application by using two main controls, report graph and table summary, as shown below.
 
-![https://quickforms3.googlecode.com/svn/images/SampleApp_Report2.png](https://quickforms3.googlecode.com/svn/images/SampleApp_Report2.png)
+![](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
 
 1. Create a new **reports.html** file in your application folder.
 
-> EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
+EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
 
 2. Copy the following code into your **reports.html** file:
 ```
@@ -49,7 +49,7 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
   * **NOTE:** Graph, table report and navigation controls needed to generate the Department report in our sample application are listed inside the `<SCRIPT>` tag as follows:
 
-![https://quickforms3.googlecode.com/svn/images/SCRIPT%20DepartmentReport5.png](https://quickforms3.googlecode.com/svn/images/SCRIPT%20DepartmentReport5.png)
+![https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
 3. Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
 
@@ -139,6 +139,8 @@ The main elements of the above code are:
 ```
 
 **NOTE** - In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when logs in to the application. The admin will see 3 tabs
-> |Students|Reports|Team Members|
+
+|Students|Reports|Team Members|
 |:-------|:------|:-----------|
-7. Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](QFFilter_Tutorial.md) we will add a filter control for graph and corresponding table.
+
+7. Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](QFFilter_Tutorial) we will add a filter control for graph and corresponding table.
