@@ -33,7 +33,7 @@ b. _**Nurse**_: (Username: nurse, Password: nurse)
 
 Screenshot of the Hospital login page:
 
-![](https://quickforms3.googlecode.com/svn/images/LoginCapture.JPG)
+https://quickforms3.googlecode.com/svn/images/LoginCapture.JPG
 
 
 ### **(B) Patient Referrals** ###
