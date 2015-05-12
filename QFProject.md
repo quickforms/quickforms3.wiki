@@ -33,7 +33,7 @@ b. _**Nurse**_: (Username: nurse, Password: nurse)
 
 Screenshot of the Hospital login page:
 
-https://quickforms3.googlecode.com/svn/images/LoginCapture.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/LoginCapture.JPG)
 
 
 ### **(B) Patient Referrals** ###
@@ -42,7 +42,7 @@ When a CCAC nurse receives a new patient referral or patient status update, the 
 
 1. On successful login, the admin or nurse have access to old patients records. Use _**getTableDisplay**_ to show records in the table summary as shown below.
 
-![https://quickforms3.googlecode.com/svn/images/New%20Patient%20Form.png](https://quickforms3.googlecode.com/svn/images/New%20Patient%20Form.png)
+![https://github.com/uoForms/quickforms3/wiki/images/New%20Patient%20Form.png](https://github.com/uoForms/quickforms3/wiki/images/New%20Patient%20Form.png)
 
 **Note:** Make sure to define the navigation bar according to each user role level of access.
 
@@ -64,7 +64,7 @@ When a CCAC nurse receives a new patient referral or patient status update, the 
 
 Screenshot of the New Patient Form:
 
-https://quickforms3.googlecode.com/svn/images/FormCapture.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/FormCapture.JPG)
 
 **Note:** Make sure to use fact table **referrals** to save patient's data submitted through the form into the database.
 
@@ -74,13 +74,13 @@ https://quickforms3.googlecode.com/svn/images/FormCapture.JPG
 
 Screenshot of Team Members-Admin:
 
-> ![https://quickforms3.googlecode.com/svn/images/Team%20Member%20Hospital-Admin.png](https://quickforms3.googlecode.com/svn/images/Team%20Member%20Hospital-Admin.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png](https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png)
 
 2. Users assigned to a **nurse** user role can view team members table summary and edit their own user accounts.
 
 Screenshot of Team Members-Nurse:
 
-![https://quickforms3.googlecode.com/svn/images/Team%20Member%20Hospital-Nurse.png](https://quickforms3.googlecode.com/svn/images/Team%20Member%20Hospital-Nurse.png)
+![https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Nurse.png](https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Nurse.png)
 
 
 ### Part 2 ###
@@ -93,7 +93,7 @@ The administrator at the regional health authority will run frequent reports to 
 
 Screenshot of Referral Facility Report:
 
-![https://quickforms3.googlecode.com/svn/images/Referral%20Facility%20Report.png](https://quickforms3.googlecode.com/svn/images/Referral%20Facility%20Report.png)
+![https://github.com/uoForms/quickforms3/wiki/images/Referral%20Facility%20Report.png](https://github.com/uoForms/quickforms3/wiki/images/Referral%20Facility%20Report.png)
 
 **Notes:**
 
@@ -104,4 +104,4 @@ Screenshot of Referral Facility Report:
 
 Screenshot of report Filter:
 
-https://quickforms3.googlecode.com/svn/images/FilterCapture.JPG
+![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
