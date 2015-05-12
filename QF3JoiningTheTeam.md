@@ -1,4 +1,6 @@
-# Getting Lab Access #
+# Joining the Team #
+
+###  Getting Lab Access ###
 1. Go to Office 5105 in SITE (close to the west elevator). Ask for the forms to get access to Lab 4010 and Conference Room 4004, and tell them you are working with Prof Liam Peyton. They will give you 3 forms and instruct you on how to fill them out. **Make sure Prof Peyton signs the forms where instructed.** The 3 forms can also be accessed here:    
    - [Key Access Form](http://www.engineering.uottawa.ca/downloads/pdf/KeyRequest.pdf)  
    - [Card Access Form](http://www.engineering.uottawa.ca/downloads/pdf/AccessCard_.pdf)
@@ -12,3 +14,12 @@
 
 Once you go to the above links click on the "Go to workshop" link on the page, and look for a "Quiz" or "Take the Quiz" link. For your convenience the answers to the above tests are located here (Yes we are awesome):
   - [Answers to Tests](https://www.dropbox.com/sh/dl69gvqtp4edzaw/AABCw3e48GN5qvicouPNUuPWa?dl=0)
+
+### Getting Connected ###
+Please make an account on the following sites, if you don't already have them.
+
+1. **Dropbox** - to access the quickForms folder
+2. **Facebook** - to help each other with assignments and projects
+3. **Trello** - to organize and divide our responsibilities and to do list
+4. **GitHub** - the quickForms project + wiki for quickForms
+
