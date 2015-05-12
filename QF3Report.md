@@ -8,7 +8,7 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
 1 . Create a new **reports.html** file in your application folder.
 
-> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\\_**reports.html**_
 
 2 . Copy the following code into your **reports.html** file:
 ```html
@@ -138,7 +138,7 @@ The main elements of the above code are:
 </div><!-- /navbar -->
 ```
 
-**NOTE** - In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when logs in to the application. The admin will see 3 tabs
+**NOTE** : In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when logs in to the application. The admin will see 3 tabs
 
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
