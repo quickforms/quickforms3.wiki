@@ -8,7 +8,7 @@ This tutorial will teach you how to create a navigation bar for your application
 
 In order to add navigation to the sample application, we need to create a new **nav.html** file inside sample folder.
 
-> Example:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**sample\nav.html**_
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**sample\nav.html**_
 
 The sample application nav.html looks like this:
 ```html
@@ -16,7 +16,7 @@ The sample application nav.html looks like this:
 	<ul>
             <li  qf-users = 'Administrator'><a href="forms.html" rel="external">Students</a></li>
             <li  qf-users = 'Administrator'><a href="reports.html" rel="external" >Reports</a></li>
-	    <li  qf-users = 'Administrator'><a href="users/index.html" rel="external">Team Members</a>  </li>        
+	    <li  qf-users = 'Administrator'><a href="users/index.html" rel="external">Team Members</a></li>        
 	</ul>
 </div><!-- /navbar -->
 ```
@@ -29,7 +29,7 @@ In the above nav.html, we have added qf-user="Administrator". This is what admin
 
 You can also set qf-users="User1" or qf-users="User2" to create tabs that only user1 and user2 accounts will see, respectively. (Capitalize User1 and User2). If you want to customize the nav bar so that more than one type of account sees the tab, you can seperate the accounts by commas, such as qf-users="Administrator,User1". If you want everyone to be able to see the tab, don't include qf-users at all. So the html would simply be:
 
-`<li> <a href="forms.html" rel="external">Students</a></li>`
+`<li><a href="forms.html" rel="external">Students</a></li>`
 
 This navigation file is used for the application. Also, we have different navigation html files defining the various linked pages respectively.
 
