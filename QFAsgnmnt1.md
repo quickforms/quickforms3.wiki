@@ -88,7 +88,7 @@ Your Patient Registration Form should look like this:
 
 ### **Database Schema** ###
 
-> ![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
+![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 ## **Related Tutorials** ##
   * [Get Started](ProjectFileStructure)
