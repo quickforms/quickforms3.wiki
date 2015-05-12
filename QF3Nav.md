@@ -21,15 +21,16 @@ The sample application nav.html looks like this:
 </div><!-- /navbar -->
 ```
 
-**NOTE** : _qf-user_ -
-In the above nav.html, we have added qf-user="Administrator". This is what admin will see when logs in to the application. The admin account will see 3 tabs
+**NOTE** : In the above nav.html, we have added qf-user="Administrator". This is what admin will see when logs in to the application. The admin account will see 3 tabs
 
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
 
 You can also set qf-users="User1" or qf-users="User2" to create tabs that only user1 and user2 accounts will see, respectively. (Capitalize User1 and User2). If you want to customize the nav bar so that more than one type of account sees the tab, you can seperate the accounts by commas, such as qf-users="Administrator,User1". If you want everyone to be able to see the tab, don't include qf-users at all. So the html would simply be:
 
-`<li><a href="forms.html" rel="external">Students</a></li>`
+```html
+<li><a href="forms.html" rel="external">Students</a></li>
+```
 
 This navigation file is used for the application. Also, we have different navigation html files defining the various linked pages respectively.
 
@@ -43,7 +44,7 @@ For example, under the users folder, we have previously created another nav.html
 	</ul>
 </div><!-- /navbar -->
 ```
-**NOTE** - In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when he logs into the application. The admin will see 3 tabs
+**NOTE** : In the above nav.html, we have added _qf-user_ as **Administrator**. This is what admin will see when he logs into the application. The admin will see 3 tabs
 
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
