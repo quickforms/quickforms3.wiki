@@ -16,6 +16,7 @@
   * [Debugging](QFDebugging)
   * [Troubleshooting tips](QFTips)
   * Tutorials
+    * [Getting Started](QF3GettingStarted)
     * Setup Tutorials
       * [uOttawa VPN Setup](tutorial_uovpn)
       * [Notepad++ Setup](tutorial_notepad)
