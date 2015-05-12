@@ -4,7 +4,7 @@
 
 This tutorial will teach you how to create a Login for your sample application. The Login screen will look like this:
 
-> ![](https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG)
+ ![](https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG)
 
 
 1. Inside your _**js**_ folder create a new **_auth.js_** file needed for login. This file is used to authenticate the user during the application login.
@@ -123,7 +123,7 @@ The index.html file looks like this:
 > <tt>Make sure to have a link to the main page of your application in the in index.html file (href="forms.html"), as shown in the line below (Already added)</tt>
 
 ```HTML
-    <td><input type="button" onclick = "quickforms.currentLogin.logIn()" value="Log In" href="forms.html"/></td>
+<td><input type="button" onclick = "quickforms.currentLogin.logIn()" value="Log In" href="forms.html"/></td>
 ```
 
 3. After you have completed the above steps you need to create a folder called **users** to add team members functionality to your application. Create this folder inside **sample** folder.
@@ -189,7 +189,6 @@ Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\u
 The index.html file looks like this:
 
 ```HTML
-
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
 <head>
