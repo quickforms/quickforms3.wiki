@@ -45,13 +45,13 @@ _Hints: Use resources provided in the Quickforms library to create the form elem
 
 The Home Page for your application should look like this:
 
-| **Patient Registration Home Page - Users View -** | **Patient Registration Home Page - Administrator View -** |
+| **Patient Registration Home Page - Users View** | **Patient Registration Home Page - Administrator View** |
 |:--------------------------------------------------|:----------------------------------------------------------|
 | ![](https://github.com/uoForms/quickforms3/wiki/images/patregUser.JPG)  | ![](https://github.com/uoForms/quickforms3/wiki/images/patRegAdmin.JPG) |
 
 The Team Members page should look like this:
 
-| **Team Member Page - Users View -** | **Team Member Page - Administrator View -** |
+| **Team Member Page - Users View** | **Team Member Page - Administrator View** |
 |:------------------------------------|:--------------------------------------------|
 |  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG) |
 
