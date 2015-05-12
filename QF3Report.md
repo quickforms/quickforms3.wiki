@@ -6,12 +6,12 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
 
-1. Create a new **reports.html** file in your application folder.
+1 . Create a new **reports.html** file in your application folder.
 
-EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
+> EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
 
-2. Copy the following code into your **reports.html** file:
-```
+2 . Copy the following code into your **reports.html** file:
+```html
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
 <head>
@@ -51,11 +51,11 @@ EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\*
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
-3. Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
+3 . Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
 
-4. Copy the following code into your departmentGenderTable.js file. Try changing width percentages for **config.columnWidths**  (columns are separated by a comma) and notice the changes in your table structure.
+4 . Copy the following code into your departmentGenderTable.js file. Try changing width percentages for **config.columnWidths**  (columns are separated by a comma) and notice the changes in your table structure.
 
-```
+```js
 define([],function(){
 	var config = {};
         config.bProcessing= true;
@@ -71,13 +71,11 @@ define([],function(){
 });
 ```
 
-
-
-5. Create a new **departmentGender.js** javascript file in your application **js** folder. This file is specified in your loadGraphReport graphParamFile and allows for basic customization of your graph. For example: Display report title, x-axis title and y-axis title, graph type etc.  EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGender
+5 . Create a new **departmentGender.js** javascript file in your application **js** folder. This file is specified in your loadGraphReport graphParamFile and allows for basic customization of your graph. For example: Display report title, x-axis title and y-axis title, graph type etc.  > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGender
 
 Add the following content to your file:
 
-```
+```js
 define([],function(){
 	var config = {};
 	config.title="Department Gender Report";
@@ -107,8 +105,8 @@ define([],function(){
 });
 ```
 
-6. Now in our **reports.html** file, we have to place the navigation bar, graph and table. We add the following in below `</SCRIPT>` tag
-```
+6 . Now in our **reports.html** file, we have to place the navigation bar, graph and table. We add the following in below `</SCRIPT>` tag
+```html
 <div data-role="header"><h1>SAMPLE APP</h1></div>
 	<div id = "nav"></div>
 	<div data-role="content">
@@ -128,7 +126,7 @@ The main elements of the above code are:
   * Inside `<form id="tableTemplate">`, we add the graph using `<div id="chart"></div>` and the table report using `<table id ="mainData"></table>`
   * Note: In our **Add navigation to your app** tutorial we already have added reports.html as shown below in nav.html
 
-```
+```html
   <div data-role="navbar">
 	<ul>
             <li qf-users = 'Administrator'><a href="forms.html" rel="external">Students</a></li>
@@ -143,4 +141,4 @@ The main elements of the above code are:
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
 
-7. Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](QFFilter_Tutorial) we will add a filter control for graph and corresponding table.
+7 . Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](QFFilter_Tutorial) we will add a filter control for graph and corresponding table.
