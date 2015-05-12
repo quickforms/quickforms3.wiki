@@ -102,7 +102,7 @@ The form has the following element controls: date, select, text and checkbox whi
 
 In order to create your own form, you have to describe the elements you would like to use in the require function and add the appropriate fact table name to which the values of this form go to.
 
-In this case it says **fact:registration** which is the table name where the values of this form go to. The fact table looks like this:
+In this case it says **fact_registration** which is the table name where the values of this form go to. The fact table looks like this:
 
 ![http://imgur.com/L6ryJoJ.png](http://imgur.com/L6ryJoJ.png)
 
