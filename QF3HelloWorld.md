@@ -6,7 +6,7 @@ This tutorial will teach you how to create the first home page for the sample ap
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
 
-1. Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
+1 . Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
 
 > EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\\_**forms.html**_
 
@@ -71,7 +71,7 @@ Some key elements of the above code are as follows:
   * After `</script>` close tag, we have the following code:
 ![](https://github.com/uoForms/quickforms3/wiki/images/formsScreen.JPG)
 
-2. Create a new **summaryTable.js** file into your sample/js folder.
+2 . Create a new **summaryTable.js** file into your sample/js folder.
 
 > EXAMPLE:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**sample\js\summaryTable.js**_
 
