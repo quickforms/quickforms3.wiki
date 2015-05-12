@@ -16,8 +16,7 @@ Or else you will see
   * Possible solution the above unsuccessful connection
     * Check your  Tomcat 8.0\conf\context.xml file. In that make sure you have give correct username and password . And also make sure the url is correct.
 
-```
-
+```xml
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver" maxActive="15" maxIdle="5"
 maxWait="5000" name="jdbc/segcourse" password="segcourse" type="javax.sql.DataSource"
 url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse"/>
