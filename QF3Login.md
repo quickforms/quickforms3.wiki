@@ -7,7 +7,7 @@ This tutorial will teach you how to create a Login for your sample application. 
  ![](https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG)
 
 
-1. Inside your _**js**_ folder create a new **_auth.js_** file needed for login. This file is used to authenticate the user during the application login.
+1 . Inside your _**js**_ folder create a new **_auth.js_** file needed for login. This file is used to authenticate the user during the application login.
 
 The auth.js file looks like this:
 
@@ -61,7 +61,7 @@ function (){
 });
 ```
 
-2. Create a new **index.html** file in your application folder in Tomcat webapp directory. Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_\\_**index.html**_.  This file is your login page file and will be the first page to be displayed when you run your application. It includes fields such as username, password and login button.
+2 . Create a new **index.html** file in your application folder in Tomcat webapp directory. Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_\\_**index.html**_.  This file is your login page file and will be the first page to be displayed when you run your application. It includes fields such as username, password and login button.
 
 The index.html file looks like this:
 ```HTML
@@ -126,11 +126,11 @@ The index.html file looks like this:
 <td><input type="button" onclick = "quickforms.currentLogin.logIn()" value="Log In" href="forms.html"/></td>
 ```
 
-3. After you have completed the above steps you need to create a folder called **users** to add team members functionality to your application. Create this folder inside **sample** folder.
+3 . After you have completed the above steps you need to create a folder called **users** to add team members functionality to your application. Create this folder inside **sample** folder.
 
-4. Inside **users** folder create a new **js** folder.
+4 . Inside **users** folder create a new **js** folder.
 
-5. Inside **js** folder create the following files:
+5 . Inside **js** folder create the following files:
 
   * **config.js**
 
@@ -180,7 +180,7 @@ define(['dom/form/form', 'server/getFactData'],function(){
 });
 ```
 
-6. Now go back to **users** folder and create the following files:
+6 . Now go back to **users** folder and create the following files:
 
   * **index.html** file.  Please note that this is a new index.html file inside users folder which verifies that if, and only if, admin is logged into your application then only he/she can create a new team member.
 
