@@ -120,7 +120,7 @@ The index.html file looks like this:
 
 
 
-> <tt>Make sure to have a link to the main page of your application in the in index.html file (href="forms.html"), as shown in the line below (Already added)</tt>
+<tt>Make sure to have a link to the main page of your application in the in index.html file (href="forms.html"), as shown in the line below (Already added)</tt>
 
 ```HTML
 <td><input type="button" onclick = "quickforms.currentLogin.logIn()" value="Log In" href="forms.html"/></td>
