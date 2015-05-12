@@ -1,6 +1,6 @@
 # Software Sources #
 
-Here you can download all the required software to setup your environment as described in the [Environment](QFEnvironment.md) page
+Here you can download all the required software to setup your environment as described in the [Environment](QFEnvironment) page
 
 > _IMPORTANT NOTE: The following links are accessible only if you are connected to the University network, i.e. from a lab computer or from your personal laptop using the uOttawa VPN. If you are working on your laptop, and do not have the VPN client set up already, then you will need to download the appropriate client below from a lab computer and copy the setup file to your laptop using a CD or a USB flash drive. The files are also small enough to e-mail it to yourself as an attachment. Alternatively, you may get the VPN client from the uOttawa Support Site  [here](http://www.uottawa.ca/support)_
 
