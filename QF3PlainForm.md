@@ -8,12 +8,11 @@ This tutorial will teach you how to create the 'New Registration Form' for our s
 
 1. Inside your application folder create a new **registrationForm.html** file
 
-EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\_**registrationForm.html**_
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\\_**registrationForm.html**_
 
 The sample application registrationForm.html file looks like this:
 
-
-```
+```html
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
   <head>
