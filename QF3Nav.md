@@ -8,10 +8,10 @@ This tutorial will teach you how to create a navigation bar for your application
 
 In order to add navigation to the sample application, we need to create a new **nav.html** file inside sample folder.
 
-EXAMPLE:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\**_sample\nav.html_**
+> Example:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**sample\nav.html**_
 
 The sample application nav.html looks like this:
-```
+```html
 <div data-role="navbar">
 	<ul>
             <li  qf-users = 'Administrator'><a href="forms.html" rel="external">Students</a></li>
@@ -34,7 +34,7 @@ You can also set qf-users="User1" or qf-users="User2" to create tabs that only u
 This navigation file is used for the application. Also, we have different navigation html files defining the various linked pages respectively.
 
 For example, under the users folder, we have previously created another nav.html (tutorial Create a Login/Team members for your App, step 7) which looks like this:
-```
+```html
 <div data-role="navbar">
 	<ul>
             <li  qf-users = 'Administrator'><a href="../forms.html" rel="external">Students</a></li>
