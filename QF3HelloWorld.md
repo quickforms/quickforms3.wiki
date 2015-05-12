@@ -8,12 +8,11 @@ This tutorial will teach you how to create the first home page for the sample ap
 
 1. Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
 
-EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\_**forms.html**_
+> EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\\_**forms.html**_
 
 The forms.html file looks like this:
 
-```
-
+```html
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 <html class = "ui-mobile-rendering">
 <head>
@@ -61,24 +60,24 @@ Some key elements of the above code are as follows:
   * The require function for our sample app looks like this:
 ![](https://github.com/uoForms/quickforms3/wiki/images/ScripttagInfoSampleApp.JPG)
 
-> - We see that in the require function above we have included the navigation (navControl) and table controls (tableControl).
+  * We see that in the require function above we have included the navigation (navControl) and table controls (tableControl).
 
-> - Next line defines the function used for the login.
+  * Next line defines the function used for the login.
 
-> - The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](QF3Nav).
+  * The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](QF3Nav).
 
-> - The quickforms.loadTable is to load the table summary into the homepage. The queryName is used to define the attributes we would like to see in the table summary. While we need this functionality of table control, we need to add the summaryTable.js to our js folder (Step 2).
+  * The quickforms.loadTable is to load the table summary into the homepage. The queryName is used to define the attributes we would like to see in the table summary. While we need this functionality of table control, we need to add the summaryTable.js to our js folder (Step 2).
 
-> - After `</script>` close tag, we have the following code:
+  * After `</script>` close tag, we have the following code:
 ![](https://github.com/uoForms/quickforms3/wiki/images/formsScreen.JPG)
 
 2. Create a new **summaryTable.js** file into your sample/js folder.
 
-EXAMPLE:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\**_sample\js\summaryTable.js_**
+> EXAMPLE:C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**sample\js\summaryTable.js**_
 
 The summaryTable.js file looks like this:
 
-```
+```js
 define([],function(){
 	var config = {};
         config.sDom='<"top"lfi>rt<"bottom"ip<"clear">';
@@ -117,6 +116,8 @@ define([],function(){
 
   * Note that inside your form.html file you have:
 
-`<a href="registrationForm.html	" data-theme="b" data-icon="plus" data-role="button" rel="external">New Registration Form</a>`
+```xml
+<a href="registrationForm.html	" data-theme="b" data-icon="plus" data-role="button" rel="external">New Registration Form</a>
+```
 
 > In the above code we have defined a hyperlink to the button. It means when a user clicks on 'New Registration Form' button then registrationForm.html page gets loaded for the user to fill out the form.
