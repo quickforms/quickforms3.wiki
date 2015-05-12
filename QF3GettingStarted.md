@@ -1,0 +1,11 @@
+# Getting Lab Access #
+1. Go to Office 5105 in SITE (close to the west elevator). Ask for the forms to get access to Lab 4010 and Conference Room 4004, and tell them you are working with Prof Liam Peyton. They will give you 3 forms and instruct you on how to fill them out. **Make sure Prof Peyton signs the forms where instructed.** The 3 forms can also be accessed here:    
+   - [Key Access Form](http://www.engineering.uottawa.ca/downloads/pdf/KeyRequest.pdf)  
+   - [Card Access Form](http://www.engineering.uottawa.ca/downloads/pdf/AccessCard_.pdf)
+   - [Orientation for Lab Personnel Form](http://www.engineering.uottawa.ca/downloads/pdf/LabOrientation_en.pdf)
+
+
+2. You will also need to complete the following tests to get lab access. You'll need to login using your uoZone account. Once you complete the tests, you will get a certificate (one for each). You can either print these certificates out and take them back to the office at Room 5105, or simply email the certificates to: **siterec@uottawa.ca**
+   1. [WHMIS Test](https://web30.uottawa.ca/hr/web/en/node/1511)
+   2. [Supervisor Health and Safety Awareness Test](https://web30.uottawa.ca/hr/web/en/node/2082)
+   3. [Worker Health and Safety Awareness Test](https://web30.uottawa.ca/hr/web/en/node/1481)
