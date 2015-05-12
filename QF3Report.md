@@ -8,7 +8,7 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
 1 . Create a new **reports.html** file in your application folder.
 
-> EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\**_reports.html_**
 
 2 . Copy the following code into your **reports.html** file:
 ```html
@@ -51,7 +51,8 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
-3 . Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. EXAMPLE: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
+3 . Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. 
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
 
 4 . Copy the following code into your departmentGenderTable.js file. Try changing width percentages for **config.columnWidths**  (columns are separated by a comma) and notice the changes in your table structure.
 
@@ -71,7 +72,8 @@ define([],function(){
 });
 ```
 
-5 . Create a new **departmentGender.js** javascript file in your application **js** folder. This file is specified in your loadGraphReport graphParamFile and allows for basic customization of your graph. For example: Display report title, x-axis title and y-axis title, graph type etc.  > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGender
+5 . Create a new **departmentGender.js** javascript file in your application **js** folder. This file is specified in your loadGraphReport graphParamFile and allows for basic customization of your graph. For example: Display report title, x-axis title and y-axis title, graph type etc.  
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGender
 
 Add the following content to your file:
 
