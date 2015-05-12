@@ -3,7 +3,7 @@
   * **If you already have uOttawa VPN installed or you are working on a lab computer, you may skip this tutorial**
   * Download the appropriate (32/64 bit) uOttawa VPN setup zip file from [Software Sources](SoftwareSources) and save it to your computer
   * Extract the zip file.
-  * Install using the vpnclient%5007.exe file using default options.
+  * Install using the vpnclient_5007.exe file using default options.
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/uovpn1.png)
 ![](https://github.com/uoForms/quickforms3/wiki/images/uovpn2.png)
