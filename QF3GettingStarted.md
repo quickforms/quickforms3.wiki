@@ -8,4 +8,7 @@
 2. You will also need to complete the following tests to get lab access. You'll need to login using your uoZone account. Once you complete the tests, you will get a certificate (one for each). You can either print these certificates out and take them back to the office at Room 5105, or simply email the certificates to: **siterec@uottawa.ca**
    1. [WHMIS Test](https://web30.uottawa.ca/hr/web/en/node/1511)
    2. [Supervisor Health and Safety Awareness Test](https://web30.uottawa.ca/hr/web/en/node/2082)
-   3. [Worker Health and Safety Awareness Test](https://web30.uottawa.ca/hr/web/en/node/1481)
+   3. [Worker Health and Safety Awareness Test](https://web30.uottawa.ca/hr/web/en/node/1481)   
+
+Once you go to the above links click on the "Go to workshop" link on the page, and look for a "Quiz" or "Take the Quiz" link. For your convenience the answers to the above tests are located here (Yes we are awesome):
+  - [Answers to Tests](https://www.dropbox.com/sh/dl69gvqtp4edzaw/AABCw3e48GN5qvicouPNUuPWa?dl=0)
