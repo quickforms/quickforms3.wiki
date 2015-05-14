@@ -16,7 +16,7 @@ Once you go to the above links click on the "Go to workshop" link on the page, a
   - [Answers to Tests](https://www.dropbox.com/sh/dl69gvqtp4edzaw/AABCw3e48GN5qvicouPNUuPWa?dl=0)
 
 ### Getting Connected ###
-Please make an account on the following sites, if you don't already have them.
+Please make an account on the following sites, if you don't already have them. You'll need to send your account name for the sites, so you can granted request to the Github repository, Trello board, etc. Ask around in your first meeting to know who to send the information to.
 
 1. **Dropbox** - to access the quickForms folder
 2. **Facebook** - to help each other with assignments and projects
