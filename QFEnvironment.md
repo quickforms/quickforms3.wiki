@@ -15,6 +15,7 @@ To develop apps, you will need the following tools (all available from the [Soft
   * **Java JRE:** The runtime environment for Java applications. You need this for Apache Tomcat (below) which is a Java application.
   * **Apache Tomcat:** The "web container" in which your app will live and allows the app to communicate with the Quickforms Server.
   * **SQL Server Management Studio:** A nice graphical user interface (GUI) application that allows you to connect to the database (that your app is reading from and writing to) and see the data.
+  * **QFDao.jar:** 
   * **quickforms.war:** The quickforms JS library packaged as an archive. You need this to develop your app.
   * **sampleapp.zip:** A simple quickforms app in a zip file that we will use to illustrate concepts and play around with.
 
@@ -33,6 +34,7 @@ The following tutorials explain how to setup all of the above on your computer:
   * [Java JRE setup tutorial](tutorial_jre)
   * [Tomcat setup tutorial](tutorial_tomcat)
   * [SQL Server Management Studio setup tutorial](tutorial_SQLstudio)
+  
   * [Deploying quickforms.war tutorial](tutorial_quickformswar)
   * [Deploying sampleapp tutorial](tutorial_sampleapp)
 
