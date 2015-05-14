@@ -1,0 +1,1 @@
+ * QFDao jar file : [qfdao](https://github.com/uoForms/quickforms3/blob/master/BUILDS-Prod/latest/qfdao-1.09.jar) (_This must go int the tomcat "lib" folder_)
