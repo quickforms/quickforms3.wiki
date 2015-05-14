@@ -34,7 +34,7 @@ The following tutorials explain how to setup all of the above on your computer:
   * [Java JRE setup tutorial](tutorial_jre)
   * [Tomcat setup tutorial](tutorial_tomcat)
   * [SQL Server Management Studio setup tutorial](tutorial_SQLstudio)
-  
+  * [QFDao Setup](tutorial_QFDao)
   * [Deploying quickforms.war tutorial](tutorial_quickformswar)
   * [Deploying sampleapp tutorial](tutorial_sampleapp)
 
