@@ -23,6 +23,7 @@
       * [Java JRE Setup](tutorial_jre)
       * [Tomcat Setup](tutorial_tomcat)
       * [SQL Server Management Studio Setup](tutorial_SQLstudio)
+      * [QFDao Setup](tutorial_QFDao)
       * [Deploying quickforms.war](tutorial_quickformswar)
       * [Deploying sampleapp](tutorial_sampleapp)
     * App Development Tutorials
