@@ -1,4 +1,4 @@
-<img src='https://quickforms3.googlecode.com/svn/images/qfdb.png' align='center' width='700'></img>
+<img src='https://github.com/uoForms/quickforms3/wiki/images/qfdb.png' align='center' width='700'></img>
 # Fact table naming requirements #
   * The name of the table must start with “fact\_”. The Quickforms API automatically appends the prefix to all DAO calls, so all references to the fact table must omit the “fact\_” prefix.
   * There must be a key column named “`<factname>`Key” where `<factname>` is the name of the fact without the prefix. This column must be an integer, and must auto increment.
