@@ -7,20 +7,23 @@
   1. Type password and confirm password
   1. Uncheck enforce password policy
   1. Click OK
-<img src='https://quickforms3.googlecode.com/svn/images/dbCreateUser.png' width='400'></img>
+
+![](https://github.com/uoForms/quickforms3/wiki/images/dbCreateUser.png)
+
+
 ### Allow for remote connection ###
   1. Right click on the current database connection (Eg. "(local) (SQL Server 11.0.2100")
   1. Click properties
   1. Click Security on the "Select a page" menu
   1. Click SQL Server and Windows Authentication mode
-<img src='https://quickforms3.googlecode.com/svn/images/dbAllowRemote.png' width='400'></img>
+<img src='https://github.com/uoForms/quickforms3/wiki/images/dbAllowRemote.png' width='400'></img>
   * Restart the database
     1. Open the start menu and type "run". Click on the first program that is displayed
     1. Type SQLServerManager11.msc and press enter (or in the start menu type SQL Server Configuration Manager)
     1. Click "SQL Server Services"
     1. Right click SQL Server (SERVICENAME)
     1. Click restart
-<img src='https://quickforms3.googlecode.com/svn/images/dbRestartService.png' width='550'></img>
+<img src='https://github.com/uoForms/quickforms3/wiki/images/dbRestartService.png' width='550'></img>
   * Verify Connection
     1. Open an new instance of SQL Server Management Studio
     1. Click the drop down next to Authentication, select Sql Server Authentication
