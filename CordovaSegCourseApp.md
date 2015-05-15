@@ -4,35 +4,35 @@
   * Name the project as segCourse
   * Follow the steps mentioned in the snapshot until a new empty project is created on your workspace
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse1.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse1.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse1.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse1.png)
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse2.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse2.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse2.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse2.png)
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse3.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse3.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse3.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse3.png)
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse4.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse4.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse4.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse4.png)
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse5.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse5.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse5.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse5.png)
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse6.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse6.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse6.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse6.png)
 
 2    Now after the project is created we have three files that has to be added to the project folder in respective places
   * First,  create a folder named www under the asset folder of the created blank project
 > Paste cordova.js file from the extracted Cordova folder.  The cordova.js file is present in the folder Cordova/libs/android/cordova.js
 > Copy and paste the cordova.js into the asset/www/ folder in the project folder of eclipse
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse7.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse7.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse7.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse7.png)
 
   * Second, paste cordova-2,9,0.jar file into the lib folder of the project as seen the snapshot
 > You will find cordova-2,9,0.jar in the extracted Cordova folder at Cordova/libs/android folder
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse8.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse8.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse8.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse8.png)
 
   * Third, create a folder named xml inside the folder res of the project in eclipse
 > Paste the file config.xml into the xml folder of the project
 > config.xml folder can be obtained from the Cordova folder Cordova/libs/android/xml/config.xml
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse9.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse9.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse9.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse9.png)
 
   * After configuring the above three process
 > > Delete all the auto-generated code in main activity and paste the following code.
@@ -70,7 +70,7 @@
 > > Follow the snapshot
 
 
-> ![https://quickforms3.googlecode.com/svn/images/CordovaEclipse10.png](https://quickforms3.googlecode.com/svn/images/CordovaEclipse10.png)
+> ![https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse10.png](https://github.com/uoForms/quickforms3/wiki/images/CordovaEclipse10.png)
 
   * Running the created android application
 > > Run the code on android device or emulator as an android application
