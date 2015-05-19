@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.serverQueries = [];
 quickforms.ServerQuery = function(params)
