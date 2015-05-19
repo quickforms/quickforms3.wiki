@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.domElements = [];
 quickforms.DomElement = function(dom) // Create one of these for every control
