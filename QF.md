@@ -13,15 +13,17 @@
     * [App Checklist](QFChecklist)
   * [Library](QFLibrary)
   * [Controls](QFControls)
-  * [Debugging](Debugging)
+  * [Debugging](QFDebugging)
   * [Troubleshooting tips](QFTips)
   * Tutorials
+    * [Joining the Team](QF3JoiningTheTeam)
     * Setup Tutorials
       * [uOttawa VPN Setup](tutorial_uovpn)
       * [Notepad++ Setup](tutorial_notepad)
       * [Java JRE Setup](tutorial_jre)
       * [Tomcat Setup](tutorial_tomcat)
       * [SQL Server Management Studio Setup](tutorial_SQLstudio)
+      * [QFDao Setup](tutorial_QFDao)
       * [Deploying quickforms.war](tutorial_quickformswar)
       * [Deploying sampleapp](tutorial_sampleapp)
     * App Development Tutorials
