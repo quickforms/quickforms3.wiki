@@ -1,5 +1,5 @@
 
-```
+```javascript
 define([],function(){
 	var config = {};
         config.bProcessing= true;
