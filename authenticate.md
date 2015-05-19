@@ -11,7 +11,7 @@
 **quickforms.logout()**
 > Removes the userid cookie, and redirects the user back to the login page.
 
-```
+```javascript
 define(['helper/helper','dom/form/text'],
 function (){
 	
