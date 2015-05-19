@@ -1,5 +1,5 @@
 
-```
+```javascript
 define([],function(){
 	var config = {};
         config.sDom='<"top"lfi>rt<"bottom"ip<"clear">';
