@@ -1,5 +1,5 @@
 Related DAO Code
-```
+```javascript
 void updateLookup(String app, String lookup, HashMap<String,HashMap<String,String>> jsonHashMap,
             ArrayList<LookupPair> filter) throws Exception{
         StringBuilder filterWhereClause = new StringBuilder();
