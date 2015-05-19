@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 //$('html').addClass('ui-mobile-rendering');
 quickforms.loadNav = function(url,divId, callback)
