@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['dom/form/form','dom/form/text',
 	'jquery/jquery-ui-1.10.4.custom.min'],
 function (){
