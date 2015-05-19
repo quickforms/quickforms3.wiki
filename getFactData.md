@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['server/server'],function(){
 quickforms.getFakeFactData = '[{"id":1,"form":"test","Car Type":"Mazda","My Rating":"80%"},{"id":2,"form":"test","Car Type":"Volvo","My Rating":"90%"},{"id":3,"form":"test","Car Type":"Audi","My Rating":"40%"}]';
 quickforms.getFactData = function (params) { // appName*, queryName, params*,whereclause*, callback
