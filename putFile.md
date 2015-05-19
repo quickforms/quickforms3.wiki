@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.putFile = function(data,callback){
 	var me = this; // caller
