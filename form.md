@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['server/putFact','server/getFactData'],function(){
 quickforms.form = {
 	domParsers : []
