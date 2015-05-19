@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.getFieldSelection = function(app,fact,field,id,callback){
 	var me = this; // caller
