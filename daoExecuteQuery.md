@@ -1,5 +1,5 @@
 Related DAO Code
-```
+```javascript
         connect();
         String preparedQuery = getQuery(app,queryLabel); ///// Get query from database
 
