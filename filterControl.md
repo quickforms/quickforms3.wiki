@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['dom/form/form','dom/form/range'],function(){
 quickforms.filterControl = function(url,divId){ // AJAX in the filter HTML, fills the sql whereclause
     this.url = url;
