@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['dom/form/form'],function(){
 	quickforms.TabPopupElement = function(dom,formObj) // AJAX in popup html, summarizes inputted data
 	{
