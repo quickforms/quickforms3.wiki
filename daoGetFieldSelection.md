@@ -1,5 +1,5 @@
 Related DAO Code
-```
+```javascript
         List<LookupPair> map = new ArrayList<LookupPair>();
 
         connect();
