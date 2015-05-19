@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.updateLookupServer = function(app,lookup,values,callback){
 	var me = this; // caller
