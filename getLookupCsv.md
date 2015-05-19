@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.getLookupCsv = function(app,field, filter){
 	var me = this; // caller
