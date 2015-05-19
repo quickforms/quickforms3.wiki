@@ -4,6 +4,8 @@
 
 This tutorial will teach you how to create a report in Quickforms. We will recreate the Department report in our sample application by using two main controls, report graph and table summary, as shown below.
 
+
+<img src="https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png" width="1000">
 ![](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
 
 1 . Create a new **reports.html** file in your application folder.
