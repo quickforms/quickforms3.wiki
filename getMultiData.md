@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.getMultiData = function (appName,fact, field, lookup,updateId, callback) {
 	var me = this; // caller
