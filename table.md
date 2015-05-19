@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['jquery/jquery.dataTables','server/getFactData'],function(){
 quickforms.tableControl = quickforms.tableControl || {list:{}};
 quickforms.loadTableReport = function(params) //appName, queryName*, crossTabs , parameterList, callback,whereclause, domId, configFile
