@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['dom/form/form','server/getMultiData', 'server/getLookupCsv','server/updateLookup'],
 function(){
 	quickforms.designer = {
