@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['google/google-jsapi','server/getFactData'],function(){
 quickforms.tableControl = quickforms.tableControl || {list:{}};
 quickforms.loadGraphReport = function(params) //appName , queryName*, parameterList, divId ,callback, whereclause, graphParamFile
