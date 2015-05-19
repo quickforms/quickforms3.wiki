@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(function(){
 quickforms.putFactServer = function(data,callback){
 	var me = this; // caller
