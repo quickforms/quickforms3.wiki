@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['server/server'],function(){
 quickforms.executeQuery = function (appName, queryLab, prms, callback) {
 	var me = this; // caller
