@@ -21,7 +21,7 @@
 **quickforms.form.updateRadios(formObj, name)**
 > Updates the form model based on the state of the DOM.
 
-```
+```javascript
 define(['dom/form/form'],
 function (){
 	quickforms.CheckboxElement = function(dom,formObj,label) // Monitors checkbox activity
