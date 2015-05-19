@@ -1,12 +1,11 @@
 # Adding Reporting feature to your Sample App #
 
-[Back to table of Contents](sidebar)
+[Back to Table of Contents](QF)
 
 This tutorial will teach you how to create a report in Quickforms. We will recreate the Department report in our sample application by using two main controls, report graph and table summary, as shown below.
 
-
-<img src="https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png" width="1000">
-![](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
+![Sample App Report](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
 
 1 . Create a new **reports.html** file in your application folder.
 
@@ -52,6 +51,7 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
   * **NOTE:** Graph, table report and navigation controls needed to generate the Department report in our sample application are listed inside the `<SCRIPT>` tag as follows:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
 3 . Create a new **departmentGenderTable.js** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. 
 > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable.js
