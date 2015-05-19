@@ -51,8 +51,8 @@ This tutorial will teach you how to create a report in Quickforms. We will recre
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/SCRIPT%20DepartmentReport5.png)
 
-3 . Create a new **departmentGenderTable** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. 
-> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable
+3 . Create a new **departmentGenderTable.js** javascript file in your application **js** folder. This file is specified in your loadTableReport configFile and is used for table customization. 
+> Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\sample\js\departmentGenderTable.js
 
 4 . Copy the following code into your departmentGenderTable.js file. Try changing width percentages for **config.columnWidths**  (columns are separated by a comma) and notice the changes in your table structure.
 
