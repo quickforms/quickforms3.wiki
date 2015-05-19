@@ -1,5 +1,5 @@
 
-```
+```javascript
 define(['dom/form/form'],
 function (){
     quickforms.RangeElement = function(dom,formObj)
