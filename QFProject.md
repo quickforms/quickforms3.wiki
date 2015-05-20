@@ -17,7 +17,7 @@ A patient diagnosed with a chronic condition by any of the healthcare providers 
 
 ### **(A) Hospital App User Roles and Navigation Options** ###
 
-The health authority has identified two main user roles of the hospital app with levels of access and privilegies as follows:
+The health authority has identified two main user roles of the hospital app with levels of access and privileges as follows:
 
 a. _**Administrator**_: (Username: admin, Password: admin)
   1. Have access to old patient records, report and team members.
@@ -105,3 +105,6 @@ Screenshot of Referral Facility Report:
 Screenshot of report Filter:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
+
+
+You can refer to the QFChecklist page to confirm that you have created all the required files.
