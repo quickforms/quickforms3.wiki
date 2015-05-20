@@ -74,7 +74,7 @@ Screenshot of the New Patient Form:
 
 Screenshot of Team Members-Admin:
 
-> ![https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png](https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png)
+![https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png](https://github.com/uoForms/quickforms3/wiki/images/Team%20Member%20Hospital-Admin.png)
 
 2. Users assigned to a **nurse** user role can view team members table summary and edit their own user accounts.
 
