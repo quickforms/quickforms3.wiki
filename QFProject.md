@@ -107,4 +107,4 @@ Screenshot of report Filter:
 ![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
 
 
-You can refer to the QFChecklist page to confirm that you have created all the required files.
+You can refer to the App Checklist page to confirm that you have created all the required files.
