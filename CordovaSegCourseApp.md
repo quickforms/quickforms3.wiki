@@ -37,8 +37,8 @@
   * After configuring the above three process
 > > Delete all the auto-generated code in main activity and paste the following code.
 
-```
-        package com.example.segcours;
+```java
+    package com.example.segcours;
 	import org.apache.cordova.DroidGap;
 	import android.os.Bundle;
 	import android.app.Activity;
