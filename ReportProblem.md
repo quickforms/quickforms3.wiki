@@ -18,7 +18,7 @@ Since this functionality is app-specific, `<appname>` above refers to the name o
 
 As of the time of writing, this functionality has been implemented in RPP. Sample configuration for RPP (with fake email addresses to prevent harvesting by spam-bots) looks as follows:
 
-```
+```xml
 <Environment name="rpp.reportProblem.fromAddress" value="abc@abc.com" type="java.lang.String"/>
 <Environment name="rpp.reportProblem.emailPassword" value="12345678" type="java.lang.String"/>
 <Environment name="rpp.reportProblem.toAddresses" value="abc@abc.com,user@site.com,someone@somewhere.com" type="java.lang.String"/>
