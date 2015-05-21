@@ -2,7 +2,7 @@
 
 ## quickforms.js Functions ##
 
-  * [quickforms.extendClass(className, extender)](qfFunctions#quickforms.extendClass(className,_extender).md)
+  * [quickforms.extendClass(className, extender)](qfFunctions#quickforms.extendClass(className,_extender))
   * [quickforms.hideLoadingGif()](qfFunctions#quickforms.hideLoadingGif().md)
   * [quickforms.initLoadingGif(maxTime)](qfFunctions#quickforms.initLoadingGif(maxTime).md)
   * [quickforms.loadCss(url)](qfFunctions#quickforms.loadCss(url).md)
@@ -20,7 +20,7 @@
 
 # Module List #
   * App Modules
-    * [authenticate.js](authenticate.md)
+    * [authenticate.js](authenticate)
     * [config.js](config.md)
     * [dom.js](dom.md)
     * [filterControl.js](filterControl.md)
