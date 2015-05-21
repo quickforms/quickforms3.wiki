@@ -15,7 +15,7 @@
 # <u> Setup</u> #
 
 ### Setting up for App Development ###
-  1. Set up SQL Server (See [SQLSetup](SQLSetup.md) page, or [MySql Setup](SQLSetup#Setup_MySql))
+  1. Set up SQL Server (See [SQLSetup](SQLSetup) page, or [MySql Setup](SQLSetup#Setup_MySql))
   1. Configure JDBC Connection to database
     1. Navigate a file explorer to (tomcat directory)/conf
     1. Edit context.xml in a text editor (This file may be read only, may have to run text editor as administrator)
