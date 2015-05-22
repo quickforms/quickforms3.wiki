@@ -1,5 +1,5 @@
 Related DAO Code
-```javascript
+```java
 public String getResultSet(String app,String queryLabel, List<LookupPair> params, String whereclause) throws Exception {
         connect();
         String jsonRS="";
