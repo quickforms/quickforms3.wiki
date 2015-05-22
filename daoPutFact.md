@@ -1,5 +1,5 @@
 Related DAO Code
-```javascript
+```java
 int putFact(Map<String, String[]> params, String app, String fact, List<LookupPair> multiKeys) throws Exception
     {
         connect();
