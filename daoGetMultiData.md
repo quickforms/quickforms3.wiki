@@ -1,5 +1,5 @@
 Related DAO Code
-```javascript
+```java
         List<List<LookupPair>> map = new ArrayList<List<LookupPair>>();
         StringBuilder catAndClause = new StringBuilder();
         if(category != null)
