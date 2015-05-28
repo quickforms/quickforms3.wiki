@@ -35,6 +35,11 @@ Screenshot of the Hospital login page:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/LoginCapture.JPG)
 
+### **Related Tutorials** ###
+  * [Get Started](ProjectFileStructure)
+  * [Create a Login/Team members for your App](QF3Login)
+  * [Create a Basic Quickforms App](QF3HelloWorld)
+  * [Add Navigation to your App](QF3Nav)
 
 ### **(B) Patient Referrals** ###
 
