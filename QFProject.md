@@ -2,7 +2,7 @@
 
 ## Overview ##
 
-This project is about a BI Application for monitoring patient care delivery across the community. The health authority in your region has set up a committee responsible for developing and accountable palliative care system across the region. A key priority for the committee is to maximize access to palliative care services  by different healthcare facilities -hospitals, family health teams, community services, etc.- To monitor this goal the committee has requested you to develop a BI application that allows for tracking of all patient referrals by healthcare facility so appropriate management of palliative care cases across the community can be provided.
+This project is about a BI Application for monitoring patient care delivery across the community. The health authority in your region has set up a committee responsible for developing an accountable palliative care system across the region. A key priority for the committee is to maximize access to palliative care services  by different healthcare facilities -hospitals, family health teams, community services, etc.- To monitor this goal the committee has requested you to develop a BI application that allows for tracking of all patient referrals by healthcare facility so appropriate management of palliative care cases across the community can be provided.
 
 ### Part 1 ###
 
