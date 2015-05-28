@@ -73,6 +73,9 @@ Screenshot of the New Patient Form:
 
 **Note:** Make sure to use fact table **referrals** to save patient's data submitted through the form into the database.
 
+### **Related Tutorial** ###
+  * [Create a Form](QF3PlainForm)
+
 ### **(C) Managing Application Team Members** ###
 
 1. Users assigned to an **admin** role can view team members table summary and will be able to add/edit team members user accounts.
@@ -110,6 +113,10 @@ Screenshot of Referral Facility Report:
 Screenshot of report Filter:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
+
+### **Related Tutorials** ###
+  * [Create a Report](QF3Report)
+  * [Add filter in your App](QFFilter_Tutorial)  
 
 
 You can refer to the App Checklist page to confirm that you have created all the required files.
