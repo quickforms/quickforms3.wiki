@@ -19,3 +19,6 @@ The purpose of this assignment is to add report and filter capabilities to the P
   * Once you have successfully added filter function to your app you will see a filter button in your Department Report as shown below:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Assignmnt2_PatRegistration.JPG)
+
+### **Related Tutorial** ###
+  * [Add filter in your App](QFFilter_Tutorial)
