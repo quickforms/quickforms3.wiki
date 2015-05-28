@@ -7,7 +7,7 @@ Use Quickforms Sample Application and modify it accordingly to create a new simp
   * Navigation control for 'Registered Patients' and 'Team Members'
   * A simple patient registration form
 
-**Note**: Don't forget name of database connection in context.xml should use the same name as the app name "patientRegistration"
+**Note**: Don't forget the name of database connection in context.xml should use the same name as the app name "patientRegistration"
 
 ## Part 1: Configuration & Login ##
 
