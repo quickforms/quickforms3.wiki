@@ -11,7 +11,7 @@ Remember to add the resource code to the context file of your apache tomcat to m
 
 > Example: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\\_**Application\_name**_
 
-   **Aplication\_name=sample**
+   **Application\_name=sample**
 
 1. Inside your _**sample**_ folder create the following folders:
 
@@ -40,6 +40,7 @@ define(function(){
 ```
 **Notes:**
   * In the above, make sure the **app name** is the **SAME** as the **folder name** you created, i.e. config.app = '**Application\_name**' **AS WELL AS** the **database name** we use, i.e. name="jdbc/**Application\_name**" in the code we added in the Context tag in context.xml file of Tomcat.
+  *Please not that the application\name = the name of the application you are working on. Therefore, for the       assignment, the application\name= patientRegistration and for the project; hospital
   * The config.loginLocation is the first page we see when we login into the application which is generally the index.html.
   * The config.extraScripts is for any additional js files we use. In this case, for the login functionality we use an auth.js file.
   * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp)
