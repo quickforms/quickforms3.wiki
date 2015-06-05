@@ -17,6 +17,7 @@
   * [Troubleshooting tips](QFTips)
   * Tutorials
     * [Joining the Team](QF3JoiningTheTeam)
+    * [Source Control (Git) Tutorial](tutorial_git)
     * Setup Tutorials
       * [uOttawa VPN Setup](tutorial_uovpn)
       * [Notepad++ Setup](tutorial_notepad)
