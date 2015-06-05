@@ -4,3 +4,5 @@ From the git webpage, Git is "a free and open source distributed version control
 
 # Installing git 
 Go to [this site](https://git-scm.com/downloads). Choose your OS, and you'll download the git installer. Run the installer and follow the instructions.
+
+--Page in construction--
