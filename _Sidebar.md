@@ -1,4 +1,4 @@
-* [Wiki Overview](QF)  
+* [Wiki Overview](Table of Contents)  
 * [Home](Home)
 * [To Do List](TODO)
 * Quickforms Basics
