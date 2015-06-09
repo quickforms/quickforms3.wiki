@@ -14,7 +14,7 @@ Or else you will see
 ![](https://github.com/uoForms/quickforms3/wiki/images/UnsuccessfulWebappDeploy.JPG)
 
   * Possible solution the above unsuccessful connection
-    * Check your  Tomcat 8.0\conf\context.xml file. In that make sure you have give correct username and password . And also make sure the url is correct.
+    * Check your  Tomcat 8.0\conf\context.xml file. In that make sure you have given correct username and password . And also make sure the url is correct.
 
 ```xml
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver" maxActive="15" maxIdle="5"
