@@ -35,7 +35,7 @@
       * [Create a Report](QF3Report)
       * [Add filter in your App](QFFilter_Tutorial)
   * Assignments
-    * [Assignment1](QFAsgnmnt1)
+    * [Assignment1](QFAssignment1)
     * [Assignment2](QFAsgnmnt2)
   * Project
     * [HealthApp](QFProject)
