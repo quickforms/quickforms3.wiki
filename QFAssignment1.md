@@ -54,7 +54,7 @@ The Team Members page should look like this:
 
 | **Team Member Page - Users View** | **Team Member Page - Administrator View** |
 |:------------------------------------|:--------------------------------------------|
-|  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JP) |
+|  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)|
 
 ### **Related Tutorials** ###
 
