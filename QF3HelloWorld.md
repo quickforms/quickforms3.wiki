@@ -5,7 +5,7 @@
 This tutorial will teach you how to create the first home page for the sample application. The home page will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
-[See a bigger version of this image](github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
 
 1 . Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
 
