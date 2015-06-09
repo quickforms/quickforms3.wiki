@@ -1,3 +1,5 @@
+# Navigation #
+
 ## Introduction ##
 
 Adding navigation to your application is a priority because this decides what pages you would like to navigate through your app.
