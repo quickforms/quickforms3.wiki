@@ -5,6 +5,7 @@
 This tutorial will teach you how to create a navigation bar for your application. The navigation bar will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Navigation_Bar%20TIFF.png)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/Navigation_Bar%20TIFF.png)
 
 In order to add navigation to the sample application, we need to create a new **nav.html** file inside sample folder.
 
