@@ -1,6 +1,5 @@
 * [Table of Contents](Table of Contents)  
 * [Home](Home)
-* [To Do List](TODO)
 * Quickforms Basics
   * [Quickforms](QF3Introduction) 
   * [Environment](QFEnvironment)
