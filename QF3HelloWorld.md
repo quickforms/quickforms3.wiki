@@ -5,6 +5,7 @@
 This tutorial will teach you how to create the first home page for the sample application. The home page will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
+[See a bigger version of this image](github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
 
 1 . Inside your  sample app folder, create a new **forms.html** file.This is the first page you will see when you successfully login to sample application.
 
@@ -59,6 +60,7 @@ Some key elements of the above code are as follows:
 
   * The require function for our sample app looks like this:
 ![](https://github.com/uoForms/quickforms3/wiki/images/ScripttagInfoSampleApp.JPG)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/ScripttagInfoSampleApp.JPG)
 
   * We see that in the require function above we have included the navigation (navControl) and table controls (tableControl).
 
@@ -70,6 +72,7 @@ Some key elements of the above code are as follows:
 
   * After `</script>` close tag, we have the following code:
 ![](https://github.com/uoForms/quickforms3/wiki/images/formsScreen.JPG)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/formsScreen.JPG)
 
 2 . Create a new **summaryTable.js** file into your sample/js folder.
 
