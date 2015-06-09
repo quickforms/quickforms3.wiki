@@ -32,6 +32,7 @@ We continue working on the **reports.html** file from our previous tutorial **Cr
 4 . Now clear your cache or refresh your browser. Click on reports tab and you will see your filter.
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/fullfilter.JPG)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/fullfilter.JPG)
 
 5 . Click on Filter button and a filter pop will appear as shown below:
 
