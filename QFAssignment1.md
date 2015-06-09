@@ -48,7 +48,7 @@ The Home Page for your application should look like this:
 
 | **Patient Registration Home Page - Users View** | **Patient Registration Home Page - Administrator View** |
 |:--------------------------------------------------|:----------------------------------------------------------|
-| ![](https://github.com/uoForms/quickforms3/wiki/images/patregUser.JPG)  | ![](https://github.com/uoForms/quickforms3/wiki/images/patRegAdmin.JPG) |
+| ![](https://github.com/uoForms/quickforms3/wiki/images/patregUser.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/patregUser.JPG) | ![](https://github.com/uoForms/quickforms3/wiki/images/patRegAdmin.JPG) [See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/patRegAdmin.JPG)|
 
 The Team Members page should look like this:
 
