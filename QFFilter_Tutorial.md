@@ -5,6 +5,7 @@ We continue working on the **reports.html** file from our previous tutorial **Cr
 1 . Inside `<SCRIPT>` tag make a new addition as shown below:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/newFilterSampleApp.JPG)
+[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/newFilterSampleApp.JPG)
 
 2 . Create a new **filter.html** file in your application folder. This file is used to display the filter screen.
 
