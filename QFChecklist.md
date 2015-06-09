@@ -15,7 +15,7 @@ Here is a checklist of all the items you need to have in order to complete each 
 | **Users Folder:** | js folder, index.html, nav.html, teamMember.html |
 | **Js Folder under Users:** | config.js, teamMember.js |
 
-**Assignment2**:
+**Assignment 2**:
 
 ---
 
