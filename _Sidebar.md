@@ -18,7 +18,7 @@
     * [Joining the Team](Joining\ the\ Team)
     * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * Setup Tutorials
-      * [uOttawa VPN Setup](tutorial_uovpn)
+      * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](tutorial_notepad)
       * [Java JRE Setup](tutorial_jre)
       * [Tomcat Setup](tutorial_tomcat)
