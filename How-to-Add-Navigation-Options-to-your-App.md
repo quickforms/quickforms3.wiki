@@ -1,5 +1,3 @@
-[Back to table of Contents](sidebar)
-
 This tutorial will teach you how to create a navigation bar for your application. The navigation bar will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Navigation_Bar%20TIFF.png)
@@ -52,4 +50,4 @@ When comparing the above two nav.html files, we see that links to the tabs are d
 
   * Now you can test your application.
 
-  * In our next tutorial [Create a Form](QF3PlainForm), a student registration form will be created. This form will be accessed when you click on **New Registration form** button.
+  * In our next tutorial [Create a Form](How\ to\ Create\ a\ Form ), a student registration form will be created. This form will be accessed when you click on **New Registration form** button.
