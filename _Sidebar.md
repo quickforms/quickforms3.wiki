@@ -30,7 +30,7 @@
       * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
       * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
-      * [Add Navigation to your App](QF3Nav)
+      * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
       * [Create a Form](QF3PlainForm)
       * [Create a Report](QF3Report)
       * [Add filter in your App](QFFilter_Tutorial)
