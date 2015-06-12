@@ -2,7 +2,7 @@
 * [Home](Home)
 * Quickforms Basics
   * [About Quickforms](About\ Quickforms) 
-  * [Environment](QFEnvironment)
+  * [Quickforms Environment](Quickforms\ Environment)
   * [Application](QFApplication)
     * [Login/Team Members](QFLogin)
     * [Navigation](QFNav)
