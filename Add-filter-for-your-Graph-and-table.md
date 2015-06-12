@@ -1,5 +1,3 @@
-## Add filter for your Graph and table ##
-
 We continue working on the **reports.html** file from our previous tutorial **Create a Report**
 
 1 . Inside `<SCRIPT>` tag make a new addition as shown below:
