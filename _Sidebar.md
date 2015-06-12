@@ -16,7 +16,7 @@
   * [Troubleshooting tips](Troubleshooting\ Tips)
   * Tutorials
     * [Joining the Team](Joining\ the\ Team)
-    * [Source Control (Git) Tutorial](tutorial_git)
+    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * Setup Tutorials
       * [uOttawa VPN Setup](tutorial_uovpn)
       * [Notepad++ Setup](tutorial_notepad)
