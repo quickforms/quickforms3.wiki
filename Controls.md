@@ -1,5 +1,3 @@
-# Controls #
-
 Controls take care of the flow from page to page when there are huge listings involved within the table.  It dynamically creates the number of flow depending on the data set. There are different types of control embedded in Quickforms.
 
 Before you start, get a basic understanding of `JavaScript`. A basic example is shown in `W3Schools` : http://www.w3schools.com/html/html_scripts.asp
