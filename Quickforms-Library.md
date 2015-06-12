@@ -1,4 +1,3 @@
-## Quickforms Library ##
 
 Quickforms library is a vast collection of elements and the configuration details required to develop an application on Quickforms. Quickforms library includes all the templates and the configuration steps required to build an application reducing the code complexity and configuration.
 
