@@ -32,4 +32,4 @@ Note: Since we can define different levels of access in Quickforms applications 
 
 To learn more about how to create a report, follow the below tutorial:
 
-[Create a Report](QF3Report)
+[Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
