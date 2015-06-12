@@ -1,5 +1,3 @@
-[Back to table of Contents](sidebar.md)
-
 This tutorial will teach you how to create the 'New Registration Form' for our sample application. The form will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/New%20Registration%20Form.png)
