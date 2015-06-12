@@ -18,8 +18,8 @@ _Hints: Create the initial .html and .js files required to build the simple pati
 ![](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationLogin.PNG)
 
 ### **Related Tutorials** ###
-  * [Get Started](ProjectFileStructure)
-  * [Create a Login/Team members for your App](QF3Login)
+  * [Get Started](Get\ Started)
+  * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
 
 ## Part 2: Home Page and Team Members ##
 
@@ -56,8 +56,9 @@ The Team Members page should look like this:
 
 ### **Related Tutorials** ###
 
-  * [Create a Basic Quikforms App](QF3HelloWorld)
-  * [Add Navigation to your App](QF3Nav)
+      * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
+      * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
+
 
 ## Part 3: Patient Registration Form ##
 
@@ -83,15 +84,16 @@ Your Patient Registration Form should look like this:
 
 ### **Related Tutorials** ###
 
-  * [Create a Form](QF3PlainForm)
+    * [Create a Form](How\ to\ Create\ a\ Form )
 
 ### **Database Schema** ###
 
 ![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 ## **Related Tutorials** ##
-  * [Get Started](ProjectFileStructure)
-  * [Create a Login/Team members for your App](QF3Login)
-  * [Create a Basic Quikforms App](QF3HelloWorld)
-  * [Add Navigation to your App](QF3Nav)
-  * [Create a Form](QF3PlainForm)
+  * [Get Started](Get\ Started)
+  * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
+  * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
+  * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
+  * [Create a Form](How\ to\ Create\ a\ Form )
+
