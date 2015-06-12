@@ -36,10 +36,10 @@ Screenshot of the Hospital login page:
 ![](https://github.com/uoForms/quickforms3/wiki/images/LoginCapture.JPG)
 
 ### **Related Tutorials** ###
-  * [Get Started](ProjectFileStructure)
-  * [Create a Login/Team members for your App](QF3Login)
-  * [Create a Basic Quickforms App](QF3HelloWorld)
-  * [Add Navigation to your App](QF3Nav)
+   * [Get Started](Get\ Started)
+   * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
+   * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
+   * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
 
 ### **(B) Patient Referrals** ###
 
@@ -74,7 +74,7 @@ Screenshot of the New Patient Form:
 **Note:** Make sure to use fact table **referrals** to save patient's data submitted through the form into the database.
 
 ### **Related Tutorial** ###
-  * [Create a Form](QF3PlainForm)
+   * [Create a Form](How\ to\ Create\ a\ Form )
 
 ### **(C) Managing Application Team Members** ###
 
@@ -115,8 +115,9 @@ Screenshot of report Filter:
 ![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
 
 ### **Related Tutorials** ###
-  * [Create a Report](QF3Report)
-  * [Add filter in your App](QFFilter_Tutorial)  
+  * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
+  * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
+ 
 
 
 You can refer to the App Checklist page to confirm that you have created all the required files.
