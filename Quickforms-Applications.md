@@ -38,4 +38,4 @@ We will guide you through creating and enhancing on each section as you proceed 
 
 ## Tutorials ##
 
-  * [Get Started](ProjectFileStructure)
+  * [Get Started](Get\ Started)
