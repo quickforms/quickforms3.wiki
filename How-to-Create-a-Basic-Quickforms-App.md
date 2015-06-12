@@ -1,5 +1,3 @@
-[Back to table of Contents](sidebar)
-
 This tutorial will teach you how to create the first home page for the sample application. The home page will look like this:
 
 ![](https://github.com/uoForms/quickforms3/wiki/images/Student%20Registration%20Dashboard.png)
