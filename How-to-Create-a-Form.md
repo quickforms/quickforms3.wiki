@@ -1,5 +1,3 @@
-## How to Create a Form ##
-
 [Back to table of Contents](sidebar.md)
 
 This tutorial will teach you how to create the 'New Registration Form' for our sample application. The form will look like this:
