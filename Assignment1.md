@@ -55,9 +55,8 @@ The Team Members page should look like this:
 |  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)|
 
 ### **Related Tutorials** ###
-
-      * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
-      * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
+   * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
+   * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
 
 
 ## Part 3: Patient Registration Form ##
@@ -83,8 +82,7 @@ Your Patient Registration Form should look like this:
 ![](https://github.com/uoForms/quickforms3/wiki/images/FinalPatientRegistrationform.JPG)
 
 ### **Related Tutorials** ###
-
-    * [Create a Form](How\ to\ Create\ a\ Form )
+   * [Create a Form](How\ to\ Create\ a\ Form )
 
 ### **Database Schema** ###
 
