@@ -1,5 +1,5 @@
   * **If you already have a recent version of Java installed, you may skip this tutorial**
-  * Download the appropriate (32/64 bit) Java JRE setup zip file from [Software Sources](SoftwareSources) and save it to your computer
+  * Download the appropriate (32/64 bit) Java JRE setup zip file from [Software Sources](Software\ Sources) and save it to your computer
   * Extract the zip file.
   * Install using the jre-7u60-windows-%.exe file using default options.
 
