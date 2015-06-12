@@ -33,7 +33,7 @@
       * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
       * [Create a Form](How\ to\ Create\ a\ Form )
       * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
-      * [Add filter in your App](QFfilter_Tutorial)
+      * [Add filter in your App](QFFilter_Tutorial)
   * Assignments
     * [Assignment1](QFAssignment1)
     * [Assignment2](QFAsgnmnt2)
