@@ -15,7 +15,7 @@
   * [Debugging](Debugging)
   * [Troubleshooting tips](Troubleshooting\ Tips)
   * Tutorials
-    * [Joining the Team](QFJoiningTheTeam)
+    * [Joining the Team](Joining\the\ Team)
     * [Source Control (Git) Tutorial](tutorial_git)
     * Setup Tutorials
       * [uOttawa VPN Setup](tutorial_uovpn)
