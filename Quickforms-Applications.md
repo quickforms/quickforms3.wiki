@@ -1,5 +1,3 @@
-# Quickforms Applications #
-
 ## Introduction ##
 
 Quickforms applications are BI apps built over the Quickforms application framework.The apps use form-based interfaces to collect data and a star-schema multi-dimensional database that is optimized for reporting. The BI app is defined by linking the user interfaces to the reporting database. A set of controls and templates defined in the Quickforms application framework [library](QFLibrary) is used to build the apps. We will use the following simple sample application to learn how to create an application in Quickforms.
