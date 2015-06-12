@@ -27,7 +27,7 @@
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
     * App Development Tutorials
-      * [Get Started](ProjectFileStructure)
+      * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](QF3Login)
       * [Create a Basic Quickforms App](QF3HelloWorld)
       * [Add Navigation to your App](QF3Nav)
