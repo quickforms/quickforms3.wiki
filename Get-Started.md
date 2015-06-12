@@ -43,5 +43,5 @@ define(function(){
   * Please not that the application\_name = the name of the application you are working on. Therefore, for the       assignment, the application\_name= patientRegistration and for the project; hospital
   * The config.loginLocation is the first page we see when we login into the application which is generally the index.html.
   * The config.extraScripts is for any additional js files we use. In this case, for the login functionality we use an auth.js file.
-  * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](tutorial_sampleapp)
-We will be looking more into the js needed for login in the [Create a Login/Team members for your App](QF3Login) tutorial.
+  * Make sure you create a resource for your application. See [Deploying sampleapp tutorial](Deploying\ sampleapp\ zip)
+We will be looking more into the js needed for login in the [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App) tutorial.
