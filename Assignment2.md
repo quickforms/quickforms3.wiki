@@ -1,5 +1,3 @@
-## **Assignment 2** ##
-
 The purpose of this assignment is to add report and filter capabilities to the Patient Registration app you have built on Assignment 1.
 
 ## Part 1: Create a Department Status Report ##
