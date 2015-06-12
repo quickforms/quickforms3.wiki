@@ -1,5 +1,3 @@
-## How to Add Navigation Options to your App ##
-
 [Back to table of Contents](sidebar)
 
 This tutorial will teach you how to create a navigation bar for your application. The navigation bar will look like this:
