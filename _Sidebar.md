@@ -19,7 +19,7 @@
     * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
-      * [Notepad++ Setup](Notepad\ Plus\ Plus\ Setup)
+      * [Notepad Plus Plus Setup](Notepad\ Plus\ Plus\ Setup)
       * [Java JRE Setup](tutorial_jre)
       * [Tomcat Setup](tutorial_tomcat)
       * [SQL Server Management Studio Setup](tutorial_SQLstudio)
