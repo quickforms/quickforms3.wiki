@@ -1,5 +1,3 @@
-# Filter #
-
 ## Introduction ##
 
   * The ability to filter and report based on the content of an app lets you keep control over the data you see in your apps.
