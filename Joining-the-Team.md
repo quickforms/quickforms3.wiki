@@ -1,5 +1,3 @@
-# Joining the Team #
-
 ###  Getting Lab Access ###
 1. Go to Office 5105 in SITE (close to the west elevator). Ask for the forms to get access to Lab 4010 and Conference Room 4004, and tell them you are working with Prof Liam Peyton. They will give you 3 forms and instruct you on how to fill them out. **Make sure Prof Peyton signs the forms where instructed.** The 3 forms can also be accessed here:    
    - [Key Access Form](http://www.engineering.uottawa.ca/downloads/pdf/KeyRequest.pdf)  
