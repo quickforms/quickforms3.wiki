@@ -1,5 +1,3 @@
-# Deploying quickforms.war #
-
   * Download the quickforms.war file from [Software Sources](SoftwareSources) and save it to your computer
   * Copy it to the tomcat webapps folder as shown below
 
