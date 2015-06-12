@@ -29,7 +29,7 @@
     * App Development Tutorials
       * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
-      * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quikforms\ App)
+      * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
       * [Add Navigation to your App](QF3Nav)
       * [Create a Form](QF3PlainForm)
       * [Create a Report](QF3Report)
