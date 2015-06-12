@@ -1,5 +1,3 @@
-# Quickforms Environment #
-
 ## Server ##
 The Quickforms Server has Quickforms REST service that reads the values (for dropdown lists and reports) from the database and saves information (entered into forms) to the database. The client (i.e. the quickforms app) connects to the server via HTTP using the Quickforms JS library.
 
