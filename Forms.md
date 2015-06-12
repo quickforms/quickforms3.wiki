@@ -118,7 +118,7 @@ quickforms.parseForm( //formId*, app, fact*, callback
 ```
 
 ### Form elements ###
-Each type of form element can be picked from the library of the controls which has various options.[Controls](QFControls)
+Each type of form element can be picked from the library of the controls which has various options.[Controls](Controls)
 
 Note: Each form element is a control and hence we need to add those controls to the "require function" which we saw above.
 
