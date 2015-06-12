@@ -1,5 +1,3 @@
-## **Assignment 1** ##
-
 Use Quickforms Sample Application and modify it accordingly to create a new simple custom app with the name "patientRegistration" that includes:
   * A login screen
   * Patient registration home page
