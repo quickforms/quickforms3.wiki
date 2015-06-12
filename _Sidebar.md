@@ -5,7 +5,7 @@
   * [Quickforms Environment](Quickforms\ Environment)
   * [Applications](Quickforms\ Applications)
     * [Login/Team Members](Login/Team\ Members)
-    * [Navigation](QFNav)
+    * [Navigation](Navigation)
     * [Forms](QFform)
     * [Reports](QFReports)
     * [Filter](QFfilter_Concept)
