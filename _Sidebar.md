@@ -35,10 +35,10 @@
       * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
       * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
   * Assignments
-    * [Assignment1](QFAssignment1)
-    * [Assignment2](QFAsgnmnt2)
+    * [Assignment1](Assignment1)
+    * [Assignment2](Assignment2)
   * Project
-    * [HealthApp](QFProject)
+    * [HealthApp](Project)
   * Resources
     * [Software Sources](SoftwareSources)
     * [Resources](QFResources)
