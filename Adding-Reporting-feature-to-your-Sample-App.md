@@ -1,5 +1,3 @@
-# Adding Reporting feature to your Sample App #
-
 [Back to Table of Contents](QF)
 
 This tutorial will teach you how to create a report in Quickforms. We will recreate the Department report in our sample application by using two main controls, report graph and table summary, as shown below.
