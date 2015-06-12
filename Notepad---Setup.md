@@ -1,4 +1,3 @@
-# Notepad++ Setup #
 
   * Download the notepad++ setup zip file from [Software Sources](SoftwareSources) and save it to your computer
   * Extract the zip file.
