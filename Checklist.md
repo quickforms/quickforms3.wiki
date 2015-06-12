@@ -1,4 +1,3 @@
-#Checklist#
 
 In Progress (Pilar)
 
