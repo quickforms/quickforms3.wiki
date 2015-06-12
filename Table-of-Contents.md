@@ -1,9 +1,9 @@
-* [Wiki Overview](QF)  
+* [Table of Contents](QF)  
 * [Home](Home)
 * Quickforms Basics
-  * [Quickforms](QF3Introduction) 
-  * [Environment](QFEnvironment)
-  * [Application](QFApplication)
+  * [About Quickforms](About Quickforms) 
+  * [Environment](Quickforms\Environment)
+  * [Application](Qucikforms Application)
     * [Login/Team Members](QFLogin)
     * [Navigation](QFNav)
     * [Forms](QFform)
