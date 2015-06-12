@@ -21,7 +21,7 @@
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](Notepad\ Plus\ Plus\ Setup)
       * [Java JRE Setup](Java\ JRE\ Setup)
-      * [Tomcat Setup](tutorial_tomcat)
+      * [Tomcat Setup](Tomcat Setup)
       * [SQL Server Management Studio Setup](tutorial_SQLstudio)
       * [QFDao Setup](tutorial_QFDao)
       * [Deploying quickforms.war](tutorial_quickformswar)
