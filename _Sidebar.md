@@ -24,7 +24,7 @@
       * [Tomcat Setup](Tomcat Setup)
       * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [QFDao Setup](QFDao Tutorial)
-      * [Deploying quickforms.war](tutorial_quickformswar)
+      * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp](tutorial_sampleapp)
     * App Development Tutorials
       * [Get Started](ProjectFileStructure)
