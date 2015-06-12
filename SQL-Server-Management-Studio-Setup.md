@@ -1,6 +1,6 @@
 ### _Note: This is only required to see the data in the database. This is NOT required for doing the assignments since the databases should already be available for you_ ###
 
-  * Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Software Sources](SoftwareSources) and save it to your computer
+  * Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Software Sources](Software\ Sources) and save it to your computer
   * Extract the zip file.
   * Start the installation using the SQLManagementStudio_%_ENU.exe file.
 
