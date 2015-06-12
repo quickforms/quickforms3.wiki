@@ -62,7 +62,7 @@ Some key elements of the above code are as follows:
 
   * Next line defines the function used for the login.
 
-  * The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](QF3Nav).
+  * The quickforms.loadNav is to load the navigation bar that will be created in our next tutorial [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App).
 
   * The quickforms.loadTable is to load the table summary into the homepage. The queryName is used to define the attributes we would like to see in the table summary. While we need this functionality of table control, we need to add the summaryTable.js to our js folder (Step 2).
 
@@ -109,9 +109,9 @@ define([],function(){
 
 **Notes:**
 
-  * We are missing nav bar after the Header line. We will implement it in our next tutorial [Add Navigation to your App](QF3Nav).
+  * We are missing nav bar after the Header line. We will implement it in our next tutorial [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App).
 
-  * Also, in [Create a Form](QF3PlainForm) tutorial we will create the form called  **_registrationForm.html_** so that our 'New Registration Form' buttons become functional.
+  * Also, in [Create a Form](How\ to\ Create\ a\ Form ) tutorial we will create the form called  **_registrationForm.html_** so that our 'New Registration Form' buttons become functional.
 
   * Note that inside your form.html file you have:
 
