@@ -1,5 +1,3 @@
-# Login/Team Members #
-
 ## Introduction ##
 
 The login page is the first page of most of the Quickforms apps. It is used to verify the account username and password and grant access to different functions of the app depending on the user profile.
