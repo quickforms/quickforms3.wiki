@@ -358,4 +358,4 @@ The teamMember.html file  looks like this:
 
   * Now test your Login Page: localhost:8080/sample/
 
-  * Once you are authenticated into the app, the app will take you to the landing page you mention in your Application\_name\index.html file, in this case the landing page is forms.html. We will create this page in the next tutorial [Create a Basic Quickforms App](QF3HelloWorld).
+  * Once you are authenticated into the app, the app will take you to the landing page you mention in your Application\_name\index.html file, in this case the landing page is forms.html. We will create this page in the next tutorial [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App).
