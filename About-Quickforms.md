@@ -3,7 +3,7 @@
 ![Quickforms Diagram](https://github.com/uoForms/quickforms3/wiki/images/quickformsScale.png)
 
 
-  * Quickforms is a Business Intelligence (BI) application framework that seamlessly integrates mobile forms apps and BI dashboards. It provides the ability to integrate data collection and reporting in a single mobile app. BI apps that integrate mobile forms data could be developed with less effort, less complexity, more consistency, and better ease of use.
+  * Quickforms is a Business Intelligence (BI) application framework that seamlessly integrates mobile forms apps and BI dashboards. It provides the ability to integrate data collection and reporting in a single mobile app. BI apps that integrate mobile forms data could be developed with less effort, less complexity, more consistency, and better ease of use. It seeks to increase developer throughput by automatically connecting the view with the reporting database.
 
 ## The Need ##
 
