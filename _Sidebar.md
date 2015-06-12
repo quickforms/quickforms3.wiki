@@ -20,7 +20,7 @@
     * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](Notepad\ Plus\ Plus\ Setup)
-      * [Java JRE Setup](tutorial_jre)
+      * [Java JRE Setup](Java\ JRE\ Setup)
       * [Tomcat Setup](tutorial_tomcat)
       * [SQL Server Management Studio Setup](tutorial_SQLstudio)
       * [QFDao Setup](tutorial_QFDao)
