@@ -6,7 +6,7 @@
   * [Applications](Quickforms\ Applications)
     * [Login/Team Members](Login/Team\ Members)
     * [Navigation](Navigation)
-    * [Forms](QFform)
+    * [Forms](Forms)
     * [Reports](QFReports)
     * [Filter](QFfilter_Concept)
     * [App Checklist](QFChecklist)
