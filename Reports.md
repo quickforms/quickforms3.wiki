@@ -1,5 +1,3 @@
-# Reports #
-
 ## Introduction ##
 
 Business intelligence provide historical, present as well as predictive views of your data.  There are many functions and tools involved in BI being the most common functions report generation and analysis. Reporting means collection and presenting data for analysis.
