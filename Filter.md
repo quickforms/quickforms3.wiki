@@ -23,4 +23,4 @@ Now if we want to see full time Male/Female comparison only for **Electronics** 
 
 To learn more about how to create a filter, follow the below tutorial:
 
-[Add filter in your App](QFFilter_Tutorial)
+[Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
