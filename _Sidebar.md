@@ -25,7 +25,7 @@
       * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [QFDao Setup](QFDao Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
-      * [Deploying sampleapp](tutorial_sampleapp)
+      * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
     * App Development Tutorials
       * [Get Started](ProjectFileStructure)
       * [Create a Login/Team members for your App](QF3Login)
