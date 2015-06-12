@@ -40,8 +40,8 @@
   * Project
     * [HealthApp](Project)
   * Resources
-    * [Software Sources](SoftwareSources)
-    * [Resources](QFResources)
+    * [Software Sources](Software\ Sources)
+    * [Resources](Resources\ for\ tutorials)
     * [CONFIG_JS](tutorialConfig)
     * [Context_XML](tutorialContextFile)
 * Quickforms Advanced
