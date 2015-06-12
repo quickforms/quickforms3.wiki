@@ -6,8 +6,8 @@ The purpose of this assignment is to add report and filter capabilities to the P
 ![](https://github.com/uoForms/quickforms3/wiki/images/Asgnmnt2(NoFilter).JPG)
 
 ### **Related Tutorial** ###
-  * [Create a Report](QF3Report)
-
+   * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
+      
 ## Part 2: Add a filter to your report page ##
 
   * Create a filter screen that allows users to report patient registrations by department and/or status.
@@ -19,4 +19,4 @@ The purpose of this assignment is to add report and filter capabilities to the P
 ![](https://github.com/uoForms/quickforms3/wiki/images/Assignmnt2_PatRegistration.JPG)
 
 ### **Related Tutorial** ###
-  * [Add filter in your App](QFFilter_Tutorial)
+  * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
