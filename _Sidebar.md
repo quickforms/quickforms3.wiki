@@ -1,7 +1,7 @@
 * [Table of Contents](Table of Contents)  
 * [Home](Home)
 * Quickforms Basics
-  * [About Quickforms](QFIntroduction) 
+  * About Quickforms 
   * [Environment](QFEnvironment)
   * [Application](QFApplication)
     * [Login/Team Members](QFLogin)
