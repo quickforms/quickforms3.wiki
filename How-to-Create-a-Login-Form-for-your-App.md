@@ -1,5 +1,3 @@
-[Back to table of Contents](QF)
-
 This tutorial will teach you how to create a Login for your sample application. The Login screen will look like this:
 
  ![](https://github.com/uoForms/quickforms3/wiki/images/sampleAppLogin.JPG)
