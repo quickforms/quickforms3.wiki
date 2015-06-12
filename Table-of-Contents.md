@@ -1,6 +1,5 @@
 * [Wiki Overview](QF)  
 * [Home](Home)
-* [To Do List](TODO)
 * Quickforms Basics
   * [Quickforms](QF3Introduction) 
   * [Environment](QFEnvironment)
