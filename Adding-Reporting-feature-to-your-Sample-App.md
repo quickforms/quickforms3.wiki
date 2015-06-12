@@ -1,5 +1,3 @@
-[Back to Table of Contents](QF)
-
 This tutorial will teach you how to create a report in Quickforms. We will recreate the Department report in our sample application by using two main controls, report graph and table summary, as shown below.
 
 ![Sample App Report](https://github.com/uoForms/quickforms3/wiki/images/SampleApp_Report2.png)
@@ -143,4 +141,4 @@ The main elements of the above code are:
 |Students|Reports|Team Members|
 |:-------|:------|:-----------|
 
-7 . Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](QFFilter_Tutorial) we will add a filter control for graph and corresponding table.
+7 . Now test your report: Clear your cache in the browser or refresh your Sample app and click on Reports tab. In our next tutorial [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table) we will add a filter control for graph and corresponding table.
