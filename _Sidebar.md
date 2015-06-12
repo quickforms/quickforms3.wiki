@@ -10,7 +10,7 @@
     * [Reports](Reports)
     * [Filter](Filter)
     * [App Checklist](Checklist)
-  * [Library](library)
+  * [Library](Quickforms\ Library)
   * [Controls](Controls)
   * [Debugging](Debugging)
   * [Troubleshooting tips](Troubleshooting\ Tips)
