@@ -28,7 +28,7 @@
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
     * App Development Tutorials
       * [Get Started](Get\ Started)
-      * [Create a Login/Team members for your App](QF3Login)
+      * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
       * [Create a Basic Quickforms App](QF3HelloWorld)
       * [Add Navigation to your App](QF3Nav)
       * [Create a Form](QF3PlainForm)
