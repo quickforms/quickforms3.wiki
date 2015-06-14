@@ -19,11 +19,11 @@
     * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
-      * [Notepad++ Setup](Notepad\ plus\ plus\ Setup)
+      * [Notepad++ Setup](Notepad\ Setup)
       * [Java JRE Setup](Java\ JRE\ Setup)
-      * [Tomcat Setup](Tomcat Setup)
+      * [Tomcat Setup](Tomcat\ Setup)
       * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
-      * [QFDao Setup](QFDao Tutorial)
+      * [QFDao Setup](QFDao\ Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
     * App Development Tutorials
