@@ -3,6 +3,15 @@
 From the git webpage, Git is "a free and open source distributed version control system". This means that it helps you control different versions of your project, and easily jump to an older version if something goes wrong. It is better than having a files called 'project.c' , 'project_newer.c' , project_newer_2.c" to try to keep different versions of your project. While there are graphic user interfaces for using git, we will use the command line.
 
 # Installing git 
-Go to [this site](https://git-scm.com/downloads). Choose your OS, and you'll download the git installer. Run the installer and follow the instructions. Keep all the options default. After git is installed, search forand use Git Bash to open the command line. There are also GUIs for git, but its good to know the command line.
+Go to [this site](https://git-scm.com/downloads). Choose your OS, and you'll download the git installer. Run the installer and follow the instructions. Keep all the options default. After git is installed, search for and use Git Bash to open the command line. There are also GUIs for git, but its good to know the command line. 
 
---Page in construction--
+# Common Commands
+
+You can use various commands to pull/push and commit changes to a git repository.
+
+1. `git clone [url]` This commands clones a repository onto your local computer. To clone the quickforms repository you would enter `git clone https://github.com/uoForms/quickforms3.git`
+
+2. `git add [fileName]` This command stages the given file, which means that  the next time you commit, this file will be updated in the repository. If you modify a file after adding it, make sure to add the file again or only the original changes will be updated. Ex `git add READ_ME.txt`
+
+3. `git status` This command will tell you the current 'status' of your project. It lists all the files you have staged to be committed, as well as any files you modified but haven't committed. Use this often.
+
