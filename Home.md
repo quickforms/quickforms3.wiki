@@ -6,6 +6,6 @@ This wiki will give you an introduction to mobile compatible web application tha
 
 Please go through the content to learn more about quickforms. To get you set on building your own application, go through the Setup tutorial and App Development tutorial section of the Quickforms wiki. 
 
-If in the process of creating your apps; you encounter a difficulty, there are is a list of helpful websites which have tutorials on HTML, JavaScript, CSS, etc. [here](Resources\ for\ tutorials)
+If in the process of creating your apps; you encounter a difficulty, there is a list of helpful websites which have tutorials on HTML, JavaScript, CSS, etc. [here](Resources\ for\ tutorials)
 
 
