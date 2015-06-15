@@ -15,3 +15,4 @@ You can use various commands to pull/push and commit changes to a git repository
 
 3. `git status` This command will tell you the current 'status' of your project. It lists all the files you have staged to be committed, as well as any files you modified but haven't committed. Use this often.
 
+4. `git commit -m "message"` This command records the changes to your repository. After you `add` the modified file(s), you should commit the changes. The "message" is a description of the changes your made.
