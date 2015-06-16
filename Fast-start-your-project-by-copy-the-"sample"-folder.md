@@ -3,13 +3,14 @@ Below is the detailed process to help you finish assignment 1 quickly and effici
 
 **Related Assignment**  *[Assignment 1]
 
-**Step 1**: Copy the "sample" folder and paste it under the “webapps” folder.
+**Step 1: Copy the "sample" folder and paste it under the “webapps” folder.**
 ![image 1](https://cloud.githubusercontent.com/assets/11786576/8195275/7bf32670-144f-11e5-8556-bd9018f3dcfe.gif)
  
 **Step 2: Change the folder name to the project name: “patientRegistration”.** 
 ![image 2](https://cloud.githubusercontent.com/assets/11786576/8195288/9c67e044-144f-11e5-9b1b-5bbb405274fd.png)
 
-**Step 3:  Change the application configuration settings inside config.js** 
+**Step 3:  Change the application configuration settings inside config.js.** 
+
 1. Change the config.js file under the application folder (*C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\patientRegistration\js*): Change the config.app value from “sample” to “patientRegistration”.
 ![image 3](https://cloud.githubusercontent.com/assets/11786576/8195289/9c759f9a-144f-11e5-812a-29929409bb55.png)
 ![image 4](https://cloud.githubusercontent.com/assets/11786576/8195290/9c784010-144f-11e5-9a53-9b2c58dd6dde.png)
@@ -20,7 +21,7 @@ Below is the detailed process to help you finish assignment 1 quickly and effici
 ![image 6](https://cloud.githubusercontent.com/assets/11786576/8195311/da8e095c-144f-11e5-93f3-538b48b27dc4.png)
 
 
-### **Step 4: Design your app layout based on the “sample” layout:** ###
+**Step 4: Design your app layout based on the “sample” layout:**
 
 1. Change Homepage Title (forms.html)
 ![image 7](https://cloud.githubusercontent.com/assets/11786576/8195314/da99fabe-144f-11e5-961a-a9e38237c67e.png)
