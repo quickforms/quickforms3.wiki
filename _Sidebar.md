@@ -33,6 +33,7 @@
       * [Create a Form](How\ to\ Create\ a\ Form )
       * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
       * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
+      * [Fast start your project by copy the "sample" folder] (Fast start your project by copy the "sample" folder)
   * Assignments
     * [Assignment1](Assignment1)
     * [Assignment2](Assignment2)
