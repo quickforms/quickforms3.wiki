@@ -1,5 +1,6 @@
-As you're aware, after installing Tomcat 8.0, there is a “sample” folder under the “webapps” folder. You can use the “sample” folder to quickly start your project. All you need to do is copy the “sample” folder and modify it based on your own requirements: 
-Below is the detailed process to help you finish assignment 1 quickly and efficiently:
+As you're aware, after installing Tomcat 8.0, there is a “sample” folder under the “webapps” folder. You can use the “sample” folder to quickly start your project. All you need to do is copy the “sample” folder and modify it based on your own requirements.
+ 
+### Below is the detailed process to help you finish assignment 1 quickly and efficiently:
 
 **Related Assignment**  *[Assignment 1]
 
