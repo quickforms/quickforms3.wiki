@@ -94,5 +94,5 @@ Your Patient Registration Form should look like this:
   * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
   * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
   * [Create a Form](How\ to\ Create\ a\ Form )
-  * [Tips: Fast Start Assignment 1 by copy the "sample" folder](Fast start your project by copy the "sample" folder)
+  * [Tips: Fast start assignment 1 by copy the "sample" folder](Fast start your project by copy the "sample" folder)
 
