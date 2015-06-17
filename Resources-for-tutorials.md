@@ -10,6 +10,8 @@ Some other nice resources available for learning/practicing
 
 **Video tutorials (Subscription)** - http://www.lynda.com/
 
+**Another great place for learning programming** - http://www.codeschool.com/
+
 **Java code practice exercises** - http://codingbat.com/
 
 **Stack Overflow** (a programmer's best friend) -  http://stackoverflow.com/
