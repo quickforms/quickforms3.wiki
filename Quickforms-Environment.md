@@ -11,7 +11,7 @@ The Quickforms DAO (Data Access Object) is a predefined Java program that consis
 ## Quickforms Database ##
 The Quickforms Database is the data source for each Quickforms App. This is a standardized systematic star schema database with structured naming conventions and table relationships that is designed to optimize reporting functionality and flexibility.
 
-## What do you need to develop a Quickforms App ##
+## What do you need to develop an app? ##
 ### Tools ###
 To develop apps, you will need the following tools (all available from the [Software Sources](SoftwareSources
 ) page)
@@ -25,8 +25,7 @@ To develop apps, you will need the following tools (all available from the [Soft
   * **quickforms.war:** The Quickforms Service web application packaged as an archive. You need this to provide basic service for the Quickforms App you developed.
   * **sampleapp.zip:** A simple Quickforms App in a zip file that we will use to illustrate concepts and play around with.
 
-## W3C Schools Tutorials ##
-
+### Skills ###
 Quickforms applications are built using Hypertext Markup Language (HTML), Javascript (JS) and Cascading Style Sheets (CSS). The following are links to W3C Schools tutorials on these technologies.
 
   * HTML: [http://www.w3schools.com/html/](http://www.w3schools.com/html/)
