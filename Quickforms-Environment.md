@@ -11,7 +11,8 @@ The Quickforms DAO (Data Access Object) is a predefined Java program that consis
 ## Quickforms Database ##
 The Quickforms Database is the data source for each Quickforms App. This is a standardized systematic star schema database with structured naming conventions and table relationships that is designed to optimize reporting functionality and flexibility.
 
-
+## What do you need to develop a Quickforms App ##
+### Tools ###
 To develop apps, you will need the following tools (all available from the [Software Sources](SoftwareSources
 ) page)
 
@@ -21,27 +22,8 @@ To develop apps, you will need the following tools (all available from the [Soft
   * **Apache Tomcat:** The "web container" in which your app will live and allows the app to communicate with the Quickforms Server.
   * **SQL Server Management Studio:** A nice graphical user interface (GUI) application that allows you to connect to the database (that your app is reading from and writing to) and see the data.
   * **QFDao.jar:** An open source middleware, Quickforms Service-REST, simplifies the task of building such mobile apps and data marts in an integrated fashion.
-  * **quickforms.war:** The quickforms JS library packaged as an archive. You need this to develop your app.
-  * **sampleapp.zip:** A simple quickforms app in a zip file that we will use to illustrate concepts and play around with.
-
-## Tutorials ##
-
-The following tutorials explain how to setup all of the above on your computer:
-
-> _Notes:_
-
-> 1. _You will need admin access on your computer to properly install the tools._
-
-> 1. _You may download all the software from their respective websites. However, the tutorials assume that you have downloaded the tools from the link provided above._
-
-  * [uOttawa VPN setup tutorial](tutorial_uovpn)
-  * [Notepad++ setup tutorial](tutorial_notepad)
-  * [Java JRE setup tutorial](tutorial_jre)
-  * [Tomcat setup tutorial](tutorial_tomcat)
-  * [SQL Server Management Studio setup tutorial](tutorial_SQLstudio)
-  * [QFDao Setup](tutorial_QFDao)
-  * [Deploying quickforms.war tutorial](tutorial_quickformswar)
-  * [Deploying sampleapp tutorial](tutorial_sampleapp)
+  * **quickforms.war:** The Quickforms Service web application packaged as an archive. You need this to provide basic service for the Quickforms App you developed.
+  * **sampleapp.zip:** A simple Quickforms App in a zip file that we will use to illustrate concepts and play around with.
 
 ## W3C Schools Tutorials ##
 
