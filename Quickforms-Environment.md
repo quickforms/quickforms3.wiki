@@ -1,9 +1,16 @@
-## Server ##
-The Quickforms Server has Quickforms REST service that reads the values (for dropdown lists and reports) from the database and saves information (entered into forms) to the database. The client (i.e. the quickforms app) connects to the server via HTTP using the Quickforms JS library.
+## Quickforms App ##
+The Quickforms App is a web application (henceforth known as the "app") that is built with quickforms controls, which are comprised of the forms (HTML and JavaScript code), and developed by the app developer (i.e. you). It could call the Quickforms Service, which is running in the same web server, to get and process data from database to display on quickforms controls. Also it gathers information from quickforms controls and input to database through Quickforms Service. 
+It lives on your computer during development and can be deployed to the server when ready to be launched.
 
-## Client ##
+## Quickforms Service ##
+The Quickforms Service is a web application that runs on a web server to provide basic service for Quickforms Apps. The service it provides include getting data, for quickform controls, from the database and storing information, from quickforms controls, to the database. The Quickforms App connects to the Quickforms Service via HTTP using the Quickforms JavaScript library.
 
-The client is the Quickforms app (henceforth known as the "app") that comprises of the forms (HTML and JS code) developed by the app developer (i.e. you). It lives on your computer during development and can be deployed to the server when ready to be launched.
+## Quickforms DAO ##
+The Quickforms DAO (Data Access Object) is a predefined Java program that consists several rigid methods for Quickfroms Service to access the database, each of which provide a unique view on the data or metadata within. The DAO service is a refinement or specialization of the DAO pattern with a special restricted set of interface calls (available by REST) that provide just the specific functionality will be needed by the Quickforms Service.
+
+## Quickforms Database ##
+The Quickforms Database is the data source for each Quickforms App. This is a standardized systematic star schema database with structured naming conventions and table relationships that is designed to optimize reporting functionality and flexibility.
+
 
 To develop apps, you will need the following tools (all available from the [Software Sources](SoftwareSources
 ) page)
