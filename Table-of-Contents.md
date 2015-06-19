@@ -15,8 +15,6 @@
   * [Debugging](Debugging)
   * [Troubleshooting tips](Troubleshooting\ Tips)
   * Tutorials
-    * [Joining the Team](Joining\ the\ Team)
-    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](Notepad\ Setup)
@@ -46,6 +44,8 @@
     * [CONFIG_JS](tutorialConfig)
     * [Context_XML](tutorialContextFile)
 * Quickforms Advanced
+    * [Joining the Team](Joining\ the\ Team)
+    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
   * Setup
     * [Downloading and Installing](DownloadingAndInstalling)
     * [Set up SQL Server for JDBC](SQLSetup)
