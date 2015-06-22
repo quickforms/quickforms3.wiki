@@ -56,6 +56,7 @@
     * Cordova + Eclipse
       * [Cordova Eclipse Setup](CordovaEclipseSetup)
       * [Cordova Seg Course App](CordovaSegCourseApp)
+  * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
   * [API Reference](apiHome)
   * Form Modules
     * [checkbox.js](checkbox)
