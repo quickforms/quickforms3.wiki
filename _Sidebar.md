@@ -58,6 +58,7 @@
       * [Cordova Seg Course App](CordovaSegCourseApp)
   * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
   * [API and Controls](apiHome)
+    * [How to put a control into your page](How to put a control into your page)
     * Form Controls
       * [checkbox.js](checkbox)
       * [date.js](date)
