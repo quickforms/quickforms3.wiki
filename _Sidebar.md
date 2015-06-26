@@ -58,7 +58,7 @@
       * [Cordova Seg Course App](CordovaSegCourseApp)
   * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
   * [API Reference](apiHome)
-  * [Controls](controls)
+  * [Controls Advanced](controls_advanced)
     * Form Controls
       * [checkbox.js](checkbox)
       * [date.js](date)
