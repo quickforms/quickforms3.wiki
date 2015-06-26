@@ -11,8 +11,8 @@ Here you can download all the required software to setup your environment as des
   * [Java JRE 7u60 (64-bit)](http://oslerbpm.site.uottawa.ca/jre-7u60-windows-x64.zip)
   * [Apache Tomcat 8.0.8](http://oslerbpm.site.uottawa.ca/tomcat-8.0.8.zip)
   * [SQL Server 2008 R2 Management Studio Express (32-bit)]
-(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPR_x64_ENU.exe)
+(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x64_ENU.exe)
   * [SQL Server 2008 R2 Management Studio Express (64-bit)]
-(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPR_x86_ENU.exe)
+(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
   * [quickforms.war](http://quickforms3.googlecode.com/svn/BUILDS-Prod/latest/quickforms.war)
   * [sampleapp.zip](http://oslerbpm.site.uottawa.ca/sampleapp.zip) _Updated: Saturday, 06/09/2014_
