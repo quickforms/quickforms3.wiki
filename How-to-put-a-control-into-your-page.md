@@ -1,7 +1,4 @@
-To make a Quickforms control running need three part:
-1. JavaScript Code
-2. HTML Code
-3. Database
+To make a Quickforms control running need three part: **JavaScript Code, HTML Code and Database**.
 
 Here is an example of putting a form with some controls into a webpage.
 We use the sample code that have been used in basic tutorial [How to Create a Form](How to Create a Form).
