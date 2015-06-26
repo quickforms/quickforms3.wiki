@@ -1,6 +1,6 @@
 # Quickforms API #
 
-## quickforms.js Functions ##
+## Here are the quickforms.js API Functions ##
 
   * [quickforms.extendClass(className, extender)](qfFunctions#quickforms.extendClass(className,_extender))
   * [quickforms.hideLoadingGif()](qfFunctions#quickforms.hideLoadingGif())
@@ -18,17 +18,8 @@
   * [window.isNumber(number)](qfFunctions#window.isNumber(number))
   * [window.setCookie(cookieName, value, numDays)](qfFunctions#window.setCookie(cookieName,_value,_numDays))
 
-# Module List #
-  * App Modules
-    * [authenticate.js](authenticate)
-    * [config.js](config)
-    * [dom.js](dom)
-    * [filterControl.js](filterControl)
-    * [login.js](login)
-    * [navControl.js](navControl)
-    * [tableConfig.js](tableConfig)
-    * [tableControl.js](tableControl)
-  * Form Modules
+# Control Modules List #
+  * Form Control Modules - these controls allow you to add form elements to your apps to get input from the user
     * [checkbox.js](checkbox)
     * [date.js](date)
     * [dateTime.js](dateTime)
@@ -40,7 +31,16 @@
     * [tabPopup.js](tabPopup)
     * [text.js](text)
     * [upload.js](upload)
-  * Report Modules
+  * App Control Modules - these control the app's configuration and actions itself
+    * [authenticate.js](authenticate)
+    * [config.js](config)
+    * [dom.js](dom)
+    * [filterControl.js](filterControl)
+    * [login.js](login)
+    * [navControl.js](navControl)
+    * [tableConfig.js](tableConfig)
+    * [tableControl.js](tableControl)
+  * Report Modules - these allow you to create reports from the data that's been collected
     * [graph.js](graph)
     * [graphConfig.js](graphConfig)
     * [table.js](table)
@@ -57,6 +57,7 @@
   * [putLookup.js](putLookup)
   * [server.js](server)
   * [updateLookup.js](updateLookup)
+
 # Quickforms DAO Reference #
   * [Execute Named Query (update, delete, insert)](daoExecuteQuery)
   * [List Lookup Values for Form Population](daoGetFieldSelection)
