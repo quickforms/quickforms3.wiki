@@ -57,8 +57,7 @@
       * [Cordova Eclipse Setup](CordovaEclipseSetup)
       * [Cordova Seg Course App](CordovaSegCourseApp)
   * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
-  * [API Reference](apiHome)
-  * [Controls Advanced](controls_advanced)
+  * [API and Controls](apiHome)
     * Form Controls
       * [checkbox.js](checkbox)
       * [date.js](date)
