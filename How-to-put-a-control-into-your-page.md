@@ -108,4 +108,16 @@ Note: The **name** attribute of the control must be the same as the **column nam
 
 ### 3. Database
 
-You can find all [Quickforms Control Template](http://quickforms3.eecs.uottawa.ca/quickforms/templates.html) here.
+The fact table structure in database is the following.
+
+![table structure](https://cloud.githubusercontent.com/assets/12395587/8369445/c451f8b2-1b87-11e5-8b49-d9c84f27c315.png)
+As we said before, the JavaScript code `quickforms.parseForm({formId:'mainForm',fact:'Registration' });` must use the right fact table name in database. 
+
+And the name attribute of control must be the same as column name of the table.
+
+For the select control 'Department' you must have a lookup table called LKUP_Department that store the data to populate the dropdown.
+![select](https://cloud.githubusercontent.com/assets/12395587/8369448/cdc922da-1b87-11e5-9826-65274f23e54a.png)
+
+### Reference
+You can find all Quickforms Control Template [here](http://quickforms3.eecs.uottawa.ca/quickforms/templates.html).
+For more information about RequireJS you could find it [here](http://requirejs.org/).
