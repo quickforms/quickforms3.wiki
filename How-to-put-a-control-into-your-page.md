@@ -3,7 +3,7 @@ To make a Quickforms control running need three part: **JavaScript Code, HTML Co
 Here is an example of putting a form with some controls into a webpage.
 We use the sample code that have been used in basic tutorial [How to Create a Form](How to Create a Form).
 
-**1. JavaScript Code**
+### 1. JavaScript Code
 
 In the header of a page these two lines must be added.
 ```html
@@ -37,7 +37,7 @@ The second `require()` function is loading all the Quickforms control that need 
 
 At last, we populate the form by calling the function `quickforms.parseForm({formId:'mainForm',fact:'Registration' });`. The formId will be the id attribute of the form in this page. The fact will be the fact table name in database.
 
-**2. HTML Code**
+### 2. HTML Code
 
 Here's the html code for the form.
 ```html
@@ -83,8 +83,29 @@ Here's the html code for the form.
 ```
 As we said, the id attribute `form id ="mainForm"` should be the same as in the JavaScript function `quickforms.parseForm`.
 
+The following are the key html codes for these controls. 
 
+**Text Input**
+```html
+<input type="text" id ="FirstName" name ="FirstName" />
+```
+**Date**
+```html
+<input name="DateofBirth" id="DateofBirth" type="text" class="date">
+```
+**Select**
+```html
+<select id ="Gender" name ="Gender" data-native-menu="false" >
+	<option>Gender</option>     
+</select>
+```
+**Checkbox**
+```html
+<input type="checkbox" name="Agreement" id="Agreement" value="1">
+```
 
+Note: The **name** attribute of the control must be the same as the **column name** of the **fact table** in the database, in this case is the FACT_Registration table. And if it's a **select** control the **name** attribute must be the same as the name of the **lookup table** in the database too, so that the content of the dropdown in the select control could be populated by Quickforms.
 
-**3. Database**
+### 3. Database
+
 You can find all [Quickforms Control Template](http://quickforms3.eecs.uottawa.ca/quickforms/templates.html) here.
