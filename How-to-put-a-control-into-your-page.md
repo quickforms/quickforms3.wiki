@@ -120,4 +120,5 @@ For the select control 'Department' you must have a lookup table called LKUP_Dep
 
 ### Reference
 You can find all Quickforms Control Template [here](http://quickforms3.eecs.uottawa.ca/quickforms/templates.html).
+
 For more information about RequireJS you could find it [here](http://requirejs.org/).
