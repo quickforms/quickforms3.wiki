@@ -41,6 +41,7 @@
   * Resources
     * [Software Sources](Software\ Sources)
     * [Resources](Resources\ for\ Learning\ the\ Basics)
+    * [BI Resources] (BI\ Resources)
     * [CONFIG_JS](tutorialConfig)
     * [Context_XML](tutorialContextFile)
 * Quickforms Advanced
