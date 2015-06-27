@@ -1,4 +1,4 @@
-This page provideS a list of resources that could help you in learning some business intelligence technologies.
+This page provides a list of resources that could help you in learning some business intelligence technologies.
 
 **IBM DATASTAGE**
 
