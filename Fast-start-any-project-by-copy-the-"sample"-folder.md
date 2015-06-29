@@ -22,15 +22,15 @@ Secondly, change the config.js file under the "users" folder (*C:\Program Files\
 
 **Step 4: Design your app layout based on the “sample” layout:**
 
-1. Change Homepage Title (forms.html)
+Firstly, change Homepage Title (forms.html)
 ![image 7](https://cloud.githubusercontent.com/assets/11786576/8195314/da99fabe-144f-11e5-961a-a9e38237c67e.png)
 ![image 8](https://cloud.githubusercontent.com/assets/11786576/8195312/da95a93c-144f-11e5-94e4-82cf1704baf3.png)
 
-2. Change Navigation Bar (nav.html)
+Secondly, change Navigation Bar (nav.html)
 ![image 9](https://cloud.githubusercontent.com/assets/11786576/8195313/da994038-144f-11e5-83dc-04fb078bda4a.png)
 ![image 10](https://cloud.githubusercontent.com/assets/11786576/8195329/e3ede71a-144f-11e5-9cbd-edca50500371.png)
 
-3. Change Registration Form Display (registrationForm.html)
+Thirdly, change Registration Form Display (registrationForm.html)
 ![image 11](https://cloud.githubusercontent.com/assets/11786576/8195328/e3e89f30-144f-11e5-9acb-9bf0c06f85d3.png)
 ![image 12](https://cloud.githubusercontent.com/assets/11786576/8195514/1f48444e-1451-11e5-9ece-9418bc84d604.png)
 ![image 13](https://cloud.githubusercontent.com/assets/11786576/8195327/e3de1df8-144f-11e5-896b-15760baf3e3a.png)
