@@ -10,11 +10,11 @@ Below is the detailed process to help you finish [assignment 1](Assignment1) qui
 
 **Step 3:  Change the application configuration settings inside config.js.** 
 
-1. Change the config.js file under the application folder (*C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\patientRegistration\js*): Change the config.app value from “sample” to “patientRegistration”.
+Firstly, change the config.js file under the application folder (*C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\patientRegistration\js*): Change the config.app value from “sample” to “patientRegistration”.
 ![image 3](https://cloud.githubusercontent.com/assets/11786576/8195289/9c759f9a-144f-11e5-812a-29929409bb55.png)
 ![image 4](https://cloud.githubusercontent.com/assets/11786576/8195290/9c784010-144f-11e5-9a53-9b2c58dd6dde.png)
 
-2. Change the config.js file under the "users" folder (*C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\patientRegistration\users\js*): Change the config.app value from “sample” to “patientRegistration”.
+Secondly, change the config.js file under the "users" folder (*C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\patientRegistration\users\js*): Change the config.app value from “sample” to “patientRegistration”.
 
 ![image 5](https://cloud.githubusercontent.com/assets/11786576/8195310/da8446b0-144f-11e5-98a9-fa71a8678253.png)
 ![image 6](https://cloud.githubusercontent.com/assets/11786576/8195311/da8e095c-144f-11e5-93f3-538b48b27dc4.png)
