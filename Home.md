@@ -8,4 +8,5 @@ Please go through the content to learn more about quickforms. To get you set on 
 
 If in the process of creating your apps; you encounter a difficulty, there is a list of helpful websites which have tutorials on HTML, JavaScript, CSS, etc. [here](Resources\ for\ tutorials)
 
+Please feel free to join our Facebook discussion group: https://www.facebook.com/uoquickforms
 
