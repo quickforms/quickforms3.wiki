@@ -14,8 +14,8 @@
   * [Controls](Controls)
   * [Debugging](Debugging)
   * [Troubleshooting tips](Troubleshooting\ Tips)
-  * Tutorials
-     * Setup Tutorials
+* Tutorials
+  * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](Notepad\ Setup)
       * [Java JRE Setup](Java\ JRE\ Setup)
@@ -24,7 +24,7 @@
       * [QFDao Setup](QFDao\ Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
-    * App Development Tutorials
+  * App Development Tutorials
       * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
       * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
