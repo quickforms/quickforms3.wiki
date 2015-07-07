@@ -1,6 +1,6 @@
 * [Table of Contents](Table of Contents)  
 * [Home](Home)
-* Quickforms Basics
+*##  Quickforms Basics
   * [About Quickforms](About\ Quickforms) 
   * [Quickforms Environment](Quickforms\ Environment)
   * [Applications](Quickforms\ Applications)
@@ -33,12 +33,12 @@
       * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
       * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
       * [Fast start your project by copy the "sample" folder] (Fast start your project by copy the "sample" folder)
-  * Assignments
+* Assignments
     * [Assignment1](Assignment1)
     * [Assignment2](Assignment2)
-  * Project
+* Project
     * [HealthApp](Project)
-  * Resources
+* Resources
     * [Software Sources](Software\ Sources)
     * [Resources](Resources\ for\ Learning\ the\ Basics)
     * [BI Resources] (BI\ Resources)
