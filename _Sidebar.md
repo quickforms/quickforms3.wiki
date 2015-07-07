@@ -1,6 +1,6 @@
 * [Table of Contents](Table of Contents)  
 * [Home](Home)
-*##  Quickforms Basics
+* Quickforms Basics
   * [About Quickforms](About\ Quickforms) 
   * [Quickforms Environment](Quickforms\ Environment)
   * [Applications](Quickforms\ Applications)
