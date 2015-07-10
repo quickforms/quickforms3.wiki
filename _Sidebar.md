@@ -81,6 +81,7 @@
       * [navControl.js](navControl)
       * [tableConfig.js](tableConfig)
       * [tableControl.js](tableControl)
+      * [About cookie](Cookie)
     * Report Controls
       * [graph.js](graph)
       * [graphConfig.js](graphConfig)
