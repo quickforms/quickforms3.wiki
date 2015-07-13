@@ -1,4 +1,4 @@
-##Welcome to Quickforms Wiki!!##
+##Welcome to QuickForms Wiki!!##
 
 QuickForms 3.0 is an Open Source Project created by Austin Chamney and managed by Professor Liam Peyton of the University of Ottawa since 2014.
 
