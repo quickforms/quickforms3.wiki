@@ -105,3 +105,4 @@
     * [Insert form entry into fact table](daoPutFact)
     * [Update lookup table from Excel file or Quickforms design control](daoPutLookup)
     * [Return result set from named query](daoGetFactData)
+  * [How to deploy an app to a server in Prof. Peyton's Intelligence Data Warehouse Lab](How-to-deploy-to-a-server-in-Prof.-Peyton's-Intelligence-Data-Warehouse-Lab)
