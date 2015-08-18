@@ -1,4 +1,4 @@
-So you are now at least a semi-guru of Quickforms and you want to deploy your app to one of our servers (most likely the DEV server). Congratulations! You are on the right page. This page will instruct you how to deploy your app while keeping our server, future app developers, server administrators, and also anyone who joins the lab and contributes to this project, sane (and not ridden with anxiousness like I am while writing this.)
+So you are now at least a semi-guru of Quickforms and you want to deploy your app to one of our servers (most likely the DEV server). Congratulations! You are on the right page. This page will instruct you how to deploy your app while keeping our server, future app developers, server administrators, and also anyone who joins the lab and contributes to this project, sane.
 
 # Deploying an App
 
