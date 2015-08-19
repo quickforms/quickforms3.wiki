@@ -30,17 +30,22 @@ The script will add all the tables and data into the hospital database.
 
 You'll need to rename and alter tables below.
 
-When I say 'rename a table':
+When I say 'Rename' a table:
  - Right-click on the table name in the Object Explorer and choose Rename.
 
-When I say 'alter the table columns':
+When I say 'Alter' a table:
  - Right-click on the table name in the Object Explorer and choose Design
 
-## FACT_refferals ##
+When I say 'Save' a table:
+ - Make sure you are on the correct window and CTRL-S or File->Save.
+
+## FACT_referrals ##
 
 If you remember, the hospital app had one form called the "Patient Info Form" which recorded referrals for patients. So we need a FACT table in our database that stores the fields from the form. Instead of creating a completely new table, we can just rename the already existing 'FACT_Registration' table. 
 
 Rename 'FACT_Registration' to  **'FACT_referrals'**.
+
+Alter the 'FACT_referrals' table. Rename the column 'RegisterationKey' to 'referralsKey'. This column is the primary key for the table, and it should *always* have the format `[FACT table name without FACT_]Key`
 
 Also remember from the Basic Project, the following fields are needed in the form:
 
@@ -57,10 +62,15 @@ Also remember from the Basic Project, the following fields are needed in the for
 | Register| Button| NA |
 | Back| Button| NA |
 
-I added another column that tells you the databast data type for each field. Notice that Select fields are stored as ints
-We need a column in the FACT_referrals that corresponds to each field (except the buttons). 
+Notice that Select fields are stored as int. We need a column in the FACT_referrals that corresponds to each field (except the buttons). 
 
 The FACT_referrals table will already have columns because we copied it from a sample app database. Delete these columns ***except for addedBy***. You can run a SQL query to do this, or you can right-click on the column name in the Object Explorer and chose Delete.
 
 Alter the FACT_referrals table. Add a new column for each field in the table above (except the buttons). Make sure the Data Type for the column is the same as the table above. Also make sure the names of the columns are correct. They should be the same as the table above and the 'name' attribute in your html code.
+
+***Save the FACT_referrals table***
+
+##FACT_teamMembers##
+
+To be continued...
 
