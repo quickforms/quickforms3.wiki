@@ -64,7 +64,7 @@ Also remember from the Basic Project, the following fields are needed in the for
 
 Notice that Select fields are stored as int. We need a column in the FACT_referrals that corresponds to each field (except the buttons). 
 
-The FACT_referrals table will already have columns because we copied it from a sample app database. Delete these columns ***except for addedBy***. You can run a SQL query to do this, or you can right-click on the column name in the Object Explorer and chose Delete.
+The FACT_referrals table will already have columns because we copied it from a sample app database. Delete these columns ***except for addedBy***. (The addedBy column records which account added the referral). You can run a SQL query to do this, or you can right-click on the column name in the Object Explorer and chose Delete.
 
 Alter the FACT_referrals table. Add a new column for each field in the table above (except the buttons). Make sure the Data Type for the column is the same as the table above. Also make sure the names of the columns are correct. They should be the same as the table above and the 'name' attribute in your html code.
 
@@ -72,5 +72,103 @@ Alter the FACT_referrals table. Add a new column for each field in the table abo
 
 ##FACT_teamMembers##
 
-To be continued...
+The FACT_teamMembers table stores the information about the logins for the app. For now there is only a Administrator account. When we have the app running we can add the nurse account from the app itself.
 
+##LKUP_userRole##
+
+This lookup tables stores the values for the different kinds of account.
+
+Edit the rows of the table. Right-click on the table name in the Object Explorer and choose 'Edit Top 200 Rows'.
+In the results that open up, the table will contain the different user roles. For the hospital app we need two types of users:
+
+a. **Administration** (Username: admin, Password: admin)
+b. **Nurse** (Username: nurse, Password: nurse)
+
+The table should already have a Administrator userRole. Edit the other row (you can just click on the cell and type) so the userRoleLabel = nurse. 
+
+##Other LKUP Tables##
+
+###Creating the LKUP Tables###
+
+We need a LKUP table for each column in the FACT_registration table that corresponds to a Select (drop-down list) field. There are four such fields (Diagnosis, Gender, RefSector, Status), so we need one LKUP table for each.
+
+As you might have noticed from the LKUP_userRole table and form the [Naming Conventions page](https://github.com/uoForms/quickforms3/wiki/dbConventions), LKUP tables should have three rows.
+
+Let's create a LKUP table for Diagnosis.
+
+In the Object Explorer expand your database, and right click on Tables. Select New Table. Add the following columns:
+
+| Column Name    | Data Type    | Allow Nulls |
+|----------------|--------------|-------------|
+| DiagnosisKey   | int          | No          |
+| DiagnosisLabel | varchar(100) | Yes         |
+| DiagnosisOrder | int          | No          |
+
+Then, right click on 'DiagnosisKey' and chose "Set Primary Key". Save the table by pressing CTRL-S or File->Save. Name the table 'LKUP_Diagnosis'.
+
+Create LKUP tables for RefSector using the same steps as above, but with using RefSector where ever you used Diagnosis. Save it as LKUP_RefSector.
+
+Note that you don't have to create new tables for Status and Gender, as those should already exist (since they existed in the sample database we copied from).
+
+###Editing the LKUP Tables###
+
+Now we need to add the rows to each LKUP table so they list the options we want in the form. 
+
+Right-click on the LKUP_Diagnosis table in the Object Explorer and choose 'Edit Top 200 Rows'. In the window that opens, you can add rows. Start the Key from 1 and increment by 1 for each new row. The Label is what is displayed in the drop-down on the form. For now just add three rows with the Labels: 'Not Selected', 'Flu', 'Bronchitis', 'Cardiac Arrest'. The Keys should go from 0 to 3. The Order column determines in which order the choices are displayed in the drop-down. Number them in the order you want the choices displayed, but make 'Not Selected' be the first choice so it is chosen by default. (You can put -1 if you don't want to display a choice).
+
+Edit the other three LKUP tables in the same way. 
+- For the LKUP_RefSector have the Labels: 'Not Selected', 'Glebe Center', 'East Ottawa Center', 'West Ottawa Center'. 
+- For the LKUP_Status table have the Labels: 'Not Selected', 'Active', 'Discharged', 'Deceased'. 
+- Make sure the LKUP_Gender table has the Labels: 'Not Selected', 'Male', 'Female'.
+
+### Delete Extra Tables ###
+
+Now that we have all the LKUP_Tables we need, delete the extra ones that were copied from the sample database. (Right-click on table and select delete.)
+
+You should have 8 tables in total: 3 FACT tables (queries, referrals, teamMembers) and 5 LKUP tables (Diagnosis, Gender, RefSector, Status, userRole).
+
+# (C) Changing the FACT_queries #
+
+Quickforms apps use the queries stored in the FACT_queries table to display the data in tables and graphs in the app. 
+
+Right-click on FACT_queries and chose Edit Top 200 Rows. Look at the row with the quertLabel = 'getTableDisplay'. This should be the query you are using to display the table on the forms.html. The query will not work as it is right now, since it is copied from sample database. We want the query to display the following table:
+
+![getTableDisplay for hospital app](https://github.com/uoForms/quickforms3/wiki/images/New%20Patient%20Form.png)
+
+The query needs to select five columns. The following query should do what we want:
+
+```SQL
+SELECT r.referralsKey as id, 'form' as form,
+r.ReferralDate as 'Referral Date', 
+r.PatientName as 'Patient', 
+a.DiagnosisLabel as 'Diagnosis',
+b.RefSectorLabel as 'Referral Facility',
+c.StatusLabel as 'Status'
+FROM FACT_referrals as r
+LEFT JOIN LKUP_Diagnosis as a on r.Diagnosis = a.DiagnosisKey
+LEFT JOIN LKUP_RefSector as b on r.RefSector = b.RefSectorKey
+LEFT JOIN LKUP_Status as c on r.Status = c.StatusKey
+%WHERECLAUSE% order by r.referralsKey desc;
+```
+
+Note the `LEFT JOIN` statements which show allow the labels for the drop-downs to be shown properly.
+
+You'll need to change and create new queries that the hospital app uses, so that they make sense with the hospital database tables and column names. For example you'll need to create getReferralsTable, and getReferralsGraph for the reports page.
+
+You'll also have to change the .js files in your js folders so that the tables and graphs are formatted properly.
+For example choosing the width of the columns.
+
+# (D) Change the context.xml #
+
+When you did the Basic Project, you'll have added a resource for the hospital app. Change it so it points to your local database. It should be like this:
+
+```xml
+    <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5"
+      maxWait="5000" name="jdbc/hospital" password="yourPass" type="javax.sql.DataSource"
+      url="jdbc:sqlserver://localhost:1433;autoReconnect=true" username="yourUser" />
+```
+
+Where:
+- name = "jdbc/hospital" (for other apps put the name of database and app here)
+- username = username for your local SQL Server Authentication
+- password = password for your local SQL Server Authentication
