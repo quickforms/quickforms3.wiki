@@ -45,22 +45,25 @@
     * [CONFIG_JS](tutorialConfig)
     * [Context_XML](tutorialContextFile)
 * Quickforms Advanced
-  * [Project With Database]
-    * [Advanced Setup]
+  * Project With Database
+    * Advanced Setup
       * [Downloading and Installing](DownloadingAndInstalling)
       * [Set up SQL Server for JDBC](SQLSetup)
       * [Database Naming Conventions](dbConventions)
       * [Report Problem Feature](ReportProblem)
     * [HealthApp with Database](HealthAppDatabase)
-    * [Source Control]
+    * Source Control
       * [SVN Source Control](sourceControlSVN)
       * [Deploy App To Server](How-to-deploy-to-a-server-in-Prof.-Peyton's-Intelligence-Data-Warehouse-Lab)
       * [Organization of App in Source Control](sourceControlOganization)
   * [Joining the Team](Joining\ the\ Team)
-  * [Cordova Native Application]
+  * Cordova Native Application
       * [Just Cordova](SetupCordova)   
       * [Cordova and Eclipse Setup](CordovaEclipseSetup)
         * [Cordova Seg Course App](CordovaSegCourseApp)
+  * Miscellaneous 
+    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
+    * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
 * [Quickforms Controls + API](apiHome)
     * [How to put a control into your page](How to put a control into your page)
     * Form Controls
@@ -108,7 +111,5 @@
     * [Insert form entry into fact table](daoPutFact)
     * [Update lookup table from Excel file or Quickforms design control](daoPutLookup)
     * [Return result set from named query](daoGetFactData)
-  * Miscellaneous 
-    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
-    * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
+
 
