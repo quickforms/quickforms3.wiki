@@ -12,9 +12,10 @@ Here you can download all the required software to setup your environment as des
   * [Apache Tomcat 8.0.8](http://oslerbpm.site.uottawa.ca/tomcat-8.0.8.zip)
   * [SQL Server 2008 R2 Management Studio Express (32-bit)]
 (http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x64_ENU.exe)
-  * [SQL Server 2008 R2 Management Studio Express (64-bit)]
+  * [SQL Server 2008 R2 Management Studio Express (64-bit)](http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
+
 The SQL version on the server and the one you use to create your own database (sign in with SITE login to download):
   * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8)
-(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
+
   * [quickforms.war](http://quickforms3.googlecode.com/svn/BUILDS-Prod/latest/quickforms.war)
   * [sampleapp.zip](http://oslerbpm.site.uottawa.ca/sampleapp.zip) _Updated: Saturday, 06/09/2014_
