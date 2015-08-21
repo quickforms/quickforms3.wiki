@@ -81,10 +81,11 @@ This lookup tables stores the values for the different kinds of account.
 Edit the rows of the table. Right-click on the table name in the Object Explorer and choose 'Edit Top 200 Rows'.
 In the results that open up, the table will contain the different user roles. For the hospital app we need two types of users:
 
-a. **Administration** (Username: admin, Password: admin)
+a. **Administrator** (Username: admin, Password: admin)
+
 b. **Nurse** (Username: nurse, Password: nurse)
 
-The table should already have a Administrator userRole. Edit the other row (you can just click on the cell and type) so the userRoleLabel = nurse. 
+The table should already have a Administrator userRole. Edit the other row (you can just click on the cell and type) so the userRoleLabel = 'Nurse'. 
 
 ##Other LKUP Tables##
 
