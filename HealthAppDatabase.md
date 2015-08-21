@@ -8,6 +8,7 @@ To follow the steps, you must have already:
 * installed SQL server and created a local database and account
   * You'll need SQL Server 2008 R2 Standard, which you can get [here](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8). Login using your SITE credentials and follow the download instructions.
 * completed the [HealthApp project in the Basic Tutorial](https://github.com/uoForms/quickforms3/wiki/Project)
+  * you can also get the hospital app from the repository though you should try to make your own as practice
 * know basic SQL
 
 # Getting Started #
