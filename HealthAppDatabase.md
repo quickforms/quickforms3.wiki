@@ -20,7 +20,7 @@ We use a star schema for our databases. We have FACT tables which store the actu
 
 # (A) Creating a database from a script #
 
-1. Open Microsoft SQL Server Management Studio and connect to your ***local** server (no seriously don't connect to the quickforms server).
+1. Open Microsoft SQL Server Management Studio and connect to your ***local*** server (no seriously don't connect to the quickforms server).
 2. On the right-hand side you should see the Object Explorer. Right click on the Folder titled Database and chose New Database. In the dialog that opens type the name of the new database which in this case is 'hospital'.
 3. Download and open this file: **[sample.sql](https://raw.githubusercontent.com/uoForms/quickforms3/master/QF3%20Apps/sample/databaseScript/sample.sql)**. That is the sql script for creating all the tables for the sample app database. We will later change these tables for our needs. 
 4. The first line of the script should be ` USE [sample] `. Change this to ` USE [hospital] `. If you create more databases, change it to the name of the database you created.
