@@ -1,7 +1,7 @@
 # <u> Program Requirements</u> #
 
 #### For Quickforms App Development ####
-  * Compatible databases : [MySql Community Edition](http://dev.mysql.com/downloads/mysql/), [SQL Server Express](http://www.microsoft.com/en-ca/download/details.aspx?id=29062)
+  * Compatible databases : [MySql Community Edition](http://dev.mysql.com/downloads/mysql/), [SQL Server Express](http://www.microsoft.com/en-ca/download/details.aspx?id=29062), [SQL Server 2008 R2 Standard (more powerful)](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8)
   * Java JRE 7 [java](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
   * Application Server : [Tomcat8](http://tomcat.apache.org/download-80.cgi)
   * Quickforms war file : [quickforms](https://code.google.com/p/quickforms3/source/browse/BUILDS-Prod/latest/quickforms.war) (_This must go in the tomcat "webapps" folder_)
