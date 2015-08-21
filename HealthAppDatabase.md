@@ -173,3 +173,9 @@ Where:
 - name = "jdbc/hospital" (for other apps put the name of database and app here)
 - username = username for your local SQL Server Authentication
 - password = password for your local SQL Server Authentication
+
+# (E) Create A Nurse Account 
+
+Open the app by using the html `http://localhost:8080/hospital/`
+
+Login using the admin account. Go to Team Members tab and add a user with the user role Nurse, and username=password='nurse'.
