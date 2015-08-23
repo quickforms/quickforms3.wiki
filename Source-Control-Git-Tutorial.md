@@ -9,7 +9,7 @@ Go to [this site](https://git-scm.com/downloads). Choose your OS, and you'll dow
 
 You can use various commands to pull/push and commit changes to a git repository.
 
-1. `git clone [url]` This commands clones a repository onto your local computer. To clone the quickforms repository you would enter `git clone https://github.com/uoForms/quickforms3.git`
+1. `git clone [url]` This commands clones a repository onto your local computer. (Make your way to the directory you want to the git repo to be in using the `cd [path]` command in command line.) To clone the quickforms repository you would enter `git clone https://github.com/uoForms/quickforms3.git`
 
 2. `git add [fileName]` This command stages the given file, which means that  the next time you commit, this file will be updated in the repository. If you modify a file after adding it, make sure to add the file again or only the original changes will be updated. Ex `git add READ_ME.txt`
 
