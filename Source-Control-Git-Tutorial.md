@@ -23,7 +23,7 @@ You can use various commands to pull/push and commit changes to a git repository
 
 5. `git remote show origin` This command displays information about the remote repo called origin (origin is the shortname for the repo set up when you cloned from github)
 
-6. `git pull` After you've cloned a remote repo (the one on github), this commands goes to the remote repo and pulls down any changes from the remote repo you don't have yet and merges them to your local repo. (You can also use `git fetch` which gets all the changes but doesn't merge them so you can look through and decide which to merge).
+6. `git pull` After you've cloned a remote repo (the one on github), this commands goes to that remote repo and pulls down any changes you don't yet have. It then merges them to your local repo. (You can also use `git fetch` which gets all the changes but doesn't merge them so you can look through them and decide which to merge).
 
-7. `git push origin master` This command pushes all the modifications you've made to the remote repo (the one on github). Note that `origin` is the name of the remote repo that was set up when you cloned, and `master` is the master branch of that repo. If you try to push while there have been changes on the remote repo that you *don't* have on your local repo, this command will fail.
+7. `git push origin master` This command pushes all the modifications you've made to the remote repo (the one on github). Note that `origin` is the name of the remote repo that was set up when you cloned, and `master` is the master branch of that repo. You can push to another repo by using its name instead. If you try to push while there are changes on the remote repo that you *don't* have on your local repo, this command will fail.
  
