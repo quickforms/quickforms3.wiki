@@ -8,7 +8,7 @@ Go to [TortoiseSVN download page](http://tortoisesvn.net/downloads.html). Choose
 
 # The way to get a repository
 
-1 Go to your Github page and find the repository you want.
+1. Go to your Github page and find the repository you want.
 
 ![http://i.imgur.com/hDKriO5.png?1]
 (http://i.imgur.com/hDKriO5.png?1)
