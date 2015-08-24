@@ -8,24 +8,24 @@ Go to [TortoiseSVN download page](http://tortoisesvn.net/downloads.html). Choose
 
 # The way to get a repository
 
-1. Go to your Github page and find the repository you want.
+1 Go to your Github page and find the repository you want.
 
 ![http://i.imgur.com/hDKriO5.png?1]
 (http://i.imgur.com/hDKriO5.png?1)
 
-2. There is a "Subversion" option on the right side toolbar, click it and copy the link by using the button after the URL.
+2 There is a "Subversion" option on the right side toolbar, click it and copy the link by using the button after the URL.
 
 ![http://i.imgur.com/Wi0D68F.png]
 (http://i.imgur.com/Wi0D68F.png)
 
-3. Go to the folder on your computer where you want to clone the repository to, right click and choose the "SVN Checkout".
+3 Go to the folder on your computer where you want to clone the repository to, right click and choose the "SVN Checkout".
 
 ![http://i.imgur.com/OFrWrfg.png?1]
 (http://i.imgur.com/OFrWrfg.png?1)
 ![http://i.imgur.com/obxIXr2.png]
 (http://i.imgur.com/obxIXr2.png)
 
-4. After choose "ok", the repository is finished to clone on your computer.
+4 After choose "ok", the repository is finished to clone on your computer.
 
 ![http://i.imgur.com/LQRGcLx.png]
 (http://i.imgur.com/LQRGcLx.png)
