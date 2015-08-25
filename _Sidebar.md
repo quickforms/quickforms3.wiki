@@ -2,7 +2,7 @@
 * [Home](Home)
 * Quickforms Basics
   * [About Quickforms](About\ Quickforms) 
-  * [Quickforms Environment](Quickforms\ Environment)
+  * [Getting Started](gettingStarted)
   * [Applications](Quickforms\ Applications)
     * [Login/Team Members](Login\ &\ Team\ Members)
     * [Navigation](Navigation)
@@ -38,12 +38,7 @@
     * [Assignment2](Assignment2)
 * Project
     * [HealthApp](Project)
-* Resources
-    * [Software Sources](Software\ Sources)
-    * [Resources](Resources\ for\ Learning\ the\ Basics)
-    * [BI Resources] (BI\ Resources)
-    * [CONFIG_JS](tutorialConfig)
-    * [Context_XML](tutorialContextFile)
+* [Resources](Resources\ for\ Learning\ the\ Basics)
 * Quickforms Advanced
   * Project With Database
     * Advanced Setup
@@ -64,6 +59,8 @@
   * Miscellaneous 
     * [Source Control (Git) Tutorial](Source Control Git Tutorial)
     * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
+    * [BI Resources] (BI\ Resources)
+    * [CONFIG_JS](tutorialConfig)
 * [Quickforms Controls + API](apiHome)
     * [How to put a control into your page](How to put a control into your page)
     * Form Controls
@@ -111,5 +108,4 @@
     * [Insert form entry into fact table](daoPutFact)
     * [Update lookup table from Excel file or Quickforms design control](daoPutLookup)
     * [Return result set from named query](daoGetFactData)
-
 
