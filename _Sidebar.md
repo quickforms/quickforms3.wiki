@@ -20,7 +20,6 @@
       * [Notepad++ Setup](Notepad\ Setup)
       * [Java JRE Setup](Java\ JRE\ Setup)
       * [Tomcat Setup](Tomcat\ Setup)
-      * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [QFDao Setup](QFDao\ Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
@@ -43,6 +42,7 @@
   * Project With Database
     * Advanced Setup
       * [Downloading and Installing](DownloadingAndInstalling)
+      * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [Set up SQL Server for JDBC](SQLSetup)
       * [Database Naming Conventions](dbConventions)
       * [Report Problem Feature](ReportProblem)
