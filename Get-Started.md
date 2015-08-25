@@ -6,7 +6,7 @@ The following tutorials will teach you how to recreate the sample application us
 
 _Note: One important aspect of Quickforms apps is that the **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name. For the purpose of these tutorials, sample database is provided to you, so you won't need to create the database for sample application._
 
-Remember to add the resource code to the context.xml file of your apache tomcat to make sure that you connect to your database. The context.xml file should be at C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf. Add the following inside the <Context> tag:
+Remember to add the resource code to the context.xml file of your apache tomcat to make sure that you connect to your database. The context.xml file should be at `C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf`. Add the following inside the <Context> tag:
 
 ```xml
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
