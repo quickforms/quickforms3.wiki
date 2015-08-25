@@ -34,3 +34,18 @@
 **Consistent Data collection**: Data consistency summarizes the validity, accuracy, usability and integrity of related data between applications and across an enterprise.
 
 **Rich Dynamic Reporting** : Complex dynamic reporting dashboards can be included in your application which provide the ability to visualize data.
+
+#The App
+
+## Quickforms App ##
+The Quickforms App is a web application (henceforth known as the "app") that is built with quickforms controls, which are comprised of the forms (HTML and JavaScript code), and developed by the app developer (i.e. you). It could call the Quickforms Service, which is running in the same web server, to get and process data from database to display on quickforms controls. Also it gathers information from quickforms controls and input to database through Quickforms Service. 
+It lives on your computer during development and can be deployed to the server when ready to be launched.
+
+## Quickforms Service ##
+The Quickforms Service is a web application that runs on a web server to provide basic service for Quickforms Apps. The service it provides include getting data, for quickform controls, from the database and storing information, from quickforms controls, to the database. The Quickforms App connects to the Quickforms Service via HTTP using the Quickforms JavaScript library.
+
+## Quickforms DAO ##
+The Quickforms DAO (Data Access Object) is a predefined Java program that consists several rigid methods for Quickfroms Service to access the database, each of which provide a unique view on the data or metadata within. The DAO service is a refinement or specialization of the DAO pattern with a special restricted set of interface calls (available by REST) that provide just the specific functionality will be needed by the Quickforms Service.
+
+## Quickforms Database ##
+The Quickforms Database is the data source for each Quickforms App. This is a standardized systematic star schema database with structured naming conventions and table relationships that is designed to optimize reporting functionality and flexibility.
