@@ -2,7 +2,7 @@
 * [Home](Home)
 * Quickforms Basics
   * [About Quickforms](About\ Quickforms) 
-  * [Quickforms Environment](Quickforms\ Environment)
+  * [Getting Started](gettingStarted)
   * [Applications](Quickforms\ Applications)
     * [Login/Team Members](Login\ &\ Team\ Members)
     * [Navigation](Navigation)
@@ -14,17 +14,16 @@
   * [Controls](Controls)
   * [Debugging](Debugging)
   * [Troubleshooting tips](Troubleshooting\ Tips)
-  * Tutorials
-    * Setup Tutorials
+* Tutorials
+  * Setup Tutorials
       * [uOttawa VPN Setup](uOttawa\ VPN\ Setup)
       * [Notepad++ Setup](Notepad\ Setup)
       * [Java JRE Setup](Java\ JRE\ Setup)
       * [Tomcat Setup](Tomcat\ Setup)
-      * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [QFDao Setup](QFDao\ Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
-    * App Development Tutorials
+  * App Development Tutorials
       * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
       * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
@@ -32,69 +31,76 @@
       * [Create a Form](How\ to\ Create\ a\ Form )
       * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
       * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
-      * [Fast start your project by copy the "sample" folder](Fast start your project by copy the "sample" folder)
-  * Assignments
+      * [Fast start your project by copy the "sample" folder] (Fast start your project by copy the "sample" folder)
+* Assignments
     * [Assignment1](Assignment1)
     * [Assignment2](Assignment2)
-  * Project
+* Project
     * [HealthApp](Project)
-  * Resources
-    * [Software Sources](Software\ Sources)
-    * [Resources](Resources\ for\ Learning\ the\ Basics)
+* [Resources](Resources\ for\ Learning\ the\ Basics)
+* Quickforms Advanced
+  * Project With Database
+    * Advanced Setup
+      * [Downloading and Installing](DownloadingAndInstalling)
+      * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
+      * [Set up SQL Server for JDBC](SQLSetup)
+      * [Database Naming Conventions](dbConventions)
+      * [Report Problem Feature](ReportProblem)
+    * [HealthApp with Database](HealthAppDatabase)
+    * Source Control
+      * [SVN Source Control](sourceControlSVN)
+      * [Deploy App To Server](How-to-deploy-to-a-server-in-Prof.-Peyton's-Intelligence-Data-Warehouse-Lab)
+      * [Organization of App in Source Control](sourceControlOganization)
+  * [Joining the Team](Joining\ the\ Team)
+  * Cordova Native Application
+      * [Just Cordova](SetupCordova)   
+      * [Cordova and Eclipse Setup](CordovaEclipseSetup)
+        * [Cordova Seg Course App](CordovaSegCourseApp)
+  * Miscellaneous 
+    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
+    * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
     * [BI Resources] (BI\ Resources)
     * [CONFIG_JS](tutorialConfig)
-    * [Context_XML](tutorialContextFile)
-* Quickforms Advanced
-    * [Joining the Team](Joining\ the\ Team)
-    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
-  * Setup
-    * [Downloading and Installing](DownloadingAndInstalling)
-    * [Set up SQL Server for JDBC](SQLSetup)
-    * [Database Naming Conventions](dbConventions)
-    * [Report Problem Feature](ReportProblem)
-    * Cordova Mobile App
-      * [Just Cordova](SetupCordova)
-    * Cordova + Eclipse
-      * [Cordova Eclipse Setup](CordovaEclipseSetup)
-      * [Cordova Seg Course App](CordovaSegCourseApp)
-  * [API Reference](apiHome)
-  * Form Modules
-    * [checkbox.js](checkbox)
-    * [date.js](date)
-    * [dateTime.js](dateTime)
-    * [design.js](design)
-    * [fillDiv.js](fillDiv)
-    * [form.js](form)
-    * [range.js](range)
-    * [select.js](select)
-    * [tabPopup.js](tabPopup)
-    * [text.js](text)
-    * [upload.js](upload)
-  * App Modules
-    * [authenticate.js](authenticate)
-    * [config.js](config)
-    * [dom.js](dom)
-    * [filterControl.js](filterControl)
-    * [login.js](login)
-    * [navControl.js](navControl)
-    * [tableConfig.js](tableConfig)
-    * [tableControl.js](tableControl)
-  * Report Modules
-    * [graph.js](graph)
-    * [graphConfig.js](graphConfig)
-    * [table.js](table)
-    * [tableConfigReport.js](tableConfigReport)
-  * Server Controls
-    * [executeQuery.js](executeQuery)
-    * [getFactData.js](getFactData)
-    * [getFieldSelection.js](getFieldSelection)
-    * [getLookupCsv.js](getLookupCsv)
-    * [getMultiData.js](getMultiData)
-    * [putFact.js](putFact)
-    * [putFile.js](putFile)
-    * [putLookup.js](putLookup)
-    * [server.js](server)
-    * [updateLookup.js](updateLookup)
+* [Quickforms Controls + API](apiHome)
+    * [How to put a control into your page](How to put a control into your page)
+    * Form Controls
+      * [checkbox.js](checkbox)
+      * [date.js](date)
+      * [dateTime.js](dateTime)
+      * [design.js](design)
+      * [fillDiv.js](fillDiv)
+      * [form.js](form)
+      * [range.js](range)
+      * [select.js](select)
+      * [tabPopup.js](tabPopup)
+      * [text.js](text)
+      * [upload.js](upload)
+    * App Controls
+      * [authenticate.js](authenticate)
+      * [config.js](config)
+      * [dom.js](dom)
+      * [filterControl.js](filterControl)
+      * [login.js](login)
+      * [navControl.js](navControl)
+      * [tableConfig.js](tableConfig)
+      * [tableControl.js](tableControl)
+      * [About cookie](Cookie)
+    * Report Controls
+      * [graph.js](graph)
+      * [graphConfig.js](graphConfig)
+      * [table.js](table)
+      * [tableConfigReport.js](tableConfigReport)
+    * Server Controls
+      * [executeQuery.js](executeQuery)
+      * [getFactData.js](getFactData)
+      * [getFieldSelection.js](getFieldSelection)
+      * [getLookupCsv.js](getLookupCsv)
+      * [getMultiData.js](getMultiData)
+      * [putFact.js](putFact)
+      * [putFile.js](putFile)
+      * [putLookup.js](putLookup)
+      * [server.js](server)
+      * [updateLookup.js](updateLookup)
   * Quickforms DAO
     * [Execute Named Query (update, delete, insert)](daoExecuteQuery)
     * [List Lookup Values for Form Population](daoGetFieldSelection)
