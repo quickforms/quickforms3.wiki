@@ -21,6 +21,23 @@ Go to [TortoiseSVN download page](http://tortoisesvn.net/downloads.html). Choose
 ![http://i.imgur.com/OFrWrfg.png?1](http://i.imgur.com/OFrWrfg.png?1)
 ![http://i.imgur.com/obxIXr2.png](http://i.imgur.com/obxIXr2.png)
 
-4 After choose "ok", the repository is finished to clone on your computer
+4 After choose "OK", the repository is finished to clone on your computer
 
 ![http://i.imgur.com/LQRGcLx.png](http://i.imgur.com/LQRGcLx.png)
+
+
+### The way to commit a file
+
+1 Right click the folder you want to commit and choose the "SVN commit..."
+
+![http://i.imgur.com/sQv75FX.png](http://i.imgur.com/sQv75FX.png)
+
+2 You can write the logs for your changes under the "Message"
+
+![http://i.imgur.com/c5Gw257.png](http://i.imgur.com/c5Gw257.png)
+
+3 After you finish the message, you can choose the files you want to commit and click "OK"
+
+![http://i.imgur.com/TDshaTR.png](http://i.imgur.com/TDshaTR.png)
+
+4 After choose "OK", the file is finished to commit to your repository
