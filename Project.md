@@ -1,4 +1,4 @@
-**Note: This is the basic version of the project. In this project you will connect to an already existing database for your app. If you want to also learn to create your own database for your apps then [click here](https://github.com/uoForms/quickforms3/wiki/HealthAppDatabase). Note though that you should still complete this basic project before you get started on the advanced one. Though there is a zip folder with the completed project on the linked page.**
+**Note: This is the basic version of the project. In this project you will connect to an already existing database for your app. If you want to also learn to create your own database for your apps then [click here](https://github.com/uoForms/quickforms3/wiki/HealthAppDatabase). Note though that you should still complete this basic project before you get started on the advanced one, so that you become proficient at creating apps. With that said, there is however, a zip folder with the completed project on the linked page.**
 
 ## Project: BI Application for Community Care Performance Monitoring ##
 
