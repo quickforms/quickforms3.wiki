@@ -28,16 +28,22 @@ Go to [TortoiseSVN download page](http://tortoisesvn.net/downloads.html). Choose
 
 ### The way to commit a file
 
-1 Right click the folder you want to commit and choose the "SVN commit..."
+1 **IMPORTANT!**
+
+****When you're committing, always do a pull before doing a commit in case of merge conflicts. ****
+
+The other reason is for you to test your code before committing if someone else made any changes. This hasn't happened much in the lab since people usually work on different files/part of projects but when you work more closely with others, this happens quite often.
+
+2 Right click the folder you want to commit and choose the "SVN commit..."
 
 ![http://i.imgur.com/sQv75FX.png](http://i.imgur.com/sQv75FX.png)
 
-2 You can write the logs for your changes under the "Message"
+3 You can write the logs for your changes under the "Message"
 
 ![http://i.imgur.com/c5Gw257.png](http://i.imgur.com/c5Gw257.png)
 
-3 After you finish the message, you can choose the files you want to commit and click "OK"
+4 After you finish the message, you can choose the files you want to commit and click "OK"
 
 ![http://i.imgur.com/TDshaTR.png](http://i.imgur.com/TDshaTR.png)
 
-4 After choose "OK", the file is finished to commit to your repository
+5 After choose "OK", the file is finished to commit to your repository
