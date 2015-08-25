@@ -48,4 +48,4 @@ Quickforms applications are built using Hypertext Markup Language (HTML), Javasc
 
 Continuing parts of this course assume basic knowledge of these technologies. For beginners, it is HIGHLY RECOMMENDED to go through the above tutorials to gain a basic understanding.
 
-#### [Link](https://github.com/uoForms/quickforms3/wiki/Get%20Started) to page to tutorial for making sample app yourself
+#### [Link](https://github.com/uoForms/quickforms3/wiki/Get%20Started) to tutorial for making sample app yourself
