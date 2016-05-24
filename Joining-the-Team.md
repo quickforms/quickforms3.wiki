@@ -21,10 +21,10 @@ Please make an account on the following sites, if you don't already have them. Y
 3. **Trello** - to organize and divide our responsibilities and to do list
 4. **GitHub** - the quickForms project + wiki for quickForms
 
-### Getting Access to the servers ###
+### Getting Access to the Servers ###
 
 1. Make sure you have a SITE account. You are entitled to a SITE account if you are taking any courses offered by Faculty of Engineering, but you need to activate it in order to use it. Follow this link to do so: https://www.site.uottawa.ca/autopass/
 Instructions and other general info: http://www.site.uottawa.ca/local/labinfo/accounts.shtml#graduate
-2. Ask Prof. Peyton for the resource person that will contact the technician in order to add you to the user group having access to our servers.
+2. Ask Prof. Peyton for the resource person that will contact the technician in order to add you to the user group having access to our servers. You will need to give your SITE account username to the resource person when asking him or her to help provide you server access.
 
 
