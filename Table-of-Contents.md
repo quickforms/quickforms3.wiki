@@ -42,6 +42,7 @@
 * Quickforms Advanced
   * Project With Database
     * Advanced Setup
+      * [Creating a database](Creatingadatabase)
       * [Downloading and Installing](DownloadingAndInstalling)
       * [SQL Server Management Studio Setup](SQL\ Server\ Management\ Studio\ Setup)
       * [Set up SQL Server for JDBC](SQLSetup)
