@@ -23,7 +23,6 @@
       * [QFDao Setup](QFDao\ Tutorial)
       * [Deploying quickforms.war](Deploying\ quickformswar)
       * [Deploying sampleapp]( Deploying\ sampleapp\ zip)
-      * [Creating your database](Creating\ your\ database]
   * App Development Tutorials
       * [Get Started](Get\ Started)
       * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
