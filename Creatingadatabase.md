@@ -1,4 +1,4 @@
-To proceed with this project, you need to create a database (no JDBC across the internet).
+To complete the health App project, you need to create a database (no JDBC across the internet).
 
 For database creation,you must have gone through the wiki and downloaded the required software from 
 [Downloading and Installing](DownloadingandInstalling).
