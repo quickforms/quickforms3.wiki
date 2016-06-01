@@ -1,8 +1,8 @@
 ##### Note: This is only required to see the data in the database. This is NOT required for doing the assignments since the databases should already be available for you_ ###
 
 ##### Note 2: If you want to create/edit your own databases than you need the [SQL Server 2008 R2 Standard version](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8) 
- ** important**
-  a different version of SQLserver installing may results you can not access your database properly.
+ ## important ##
+  A different version of SQLserver installing may results you can not access your database properly.
 
   * Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Software Sources](Software\ Sources) and save it to your computer
   * Extract the zip file.
