@@ -33,8 +33,8 @@ Download the appropriate  [**SQL Server Management Studio**]
 ![https://github.com/uoForms/quickforms3/wiki/images/sqlstudio7.png](https://github.com/uoForms/quickforms3/wiki/images/sqlstudio7.png)
   * Note: After installation, it is recommended to do a Windows Update check and install any SQL Server related updates
 Follow through with the other tutorials:
-[Set up SQL Server for JDBC](SetupSQLServerforJDBC)
-[Database Naming Convention](DatabaseNamingConvention)
-[HealthApp with database](HealthAppwithdatabase)
+[SetupSQLServerforJDBC](SetupSQLServerforJDBC)
+[DatabaseNamingConvention](DatabaseNamingConvention)
+[HealthAppwithdatabase](HealthAppwithdatabase)
 
 
