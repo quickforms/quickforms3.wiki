@@ -1,6 +1,6 @@
 To complete the health App project, you need to create a database (no JDBC across the internet).
 
-For database creation,you must have gone through the wiki and downloaded the required software from 
+For database creation, you must have gone through the wiki and downloaded the required software from 
 [Advanced Getting Started](AdvancedGettingStarted).
 
 * Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Advanced Getting Started](AdvancedGettingStarted) and save it to your computer
