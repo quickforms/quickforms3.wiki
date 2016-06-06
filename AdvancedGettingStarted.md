@@ -16,7 +16,12 @@ Needed to create new apps from scratch (that is creating the database as well):
   * [SQL Server 2008 R2 Management Studio Express (64-bit)](http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
   * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8) A more powerful version of SQL Server. It is free for students in Engineering at uOttawa. Use your SITE login to sign in and download.
 
-Note: One important aspect of Quickforms apps is that **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
-
 Remember to add the resource code to the context.xml file of your apache tomcat to make sure that you connect to your database. The context.xml file should be at `C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf`. Add the following inside the <Context> tag:
+```xml
+<Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
+maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
+url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
+
+Note: One important aspect of Quickforms apps is that **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
+In the above, the name of the database and password should be the one you created.
 
