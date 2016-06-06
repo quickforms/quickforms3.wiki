@@ -3,7 +3,7 @@ To complete the health App project, you need to create a database (no JDBC acros
 For database creation,you must have gone through the wiki and downloaded the required software from 
 [Advanced Getting Started](AdvancedGettingStarted).
 
-* Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Advanced Getting Started](AdvancedGettingStarted)and save it to your computer
+* Download the appropriate (32/64 bit) SQL Server Management Studio setup zip file from [Advanced Getting Started](AdvancedGettingStarted) and save it to your computer
   * Extract the zip file.
   * Start the installation using the SQLManagementStudio_%_ENU.exe file.
   * Click on "New installation or add features to an existing installation"
