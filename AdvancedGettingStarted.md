@@ -21,7 +21,7 @@ Remember to add the resource code to the context.xml file of your apache tomcat 
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
 maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
 url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
-
+```
 Note: One important aspect of Quickforms apps is that **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
 In the above, the name of the database and password should be the one you created.
 
