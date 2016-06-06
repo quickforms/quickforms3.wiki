@@ -16,5 +16,5 @@ Needed to create new apps from scratch (that is creating the database as well):
   * [SQL Server 2008 R2 Management Studio Express (64-bit)](http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
   * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8) A more powerful version of SQL Server. It is free for students in Engineering at uOttawa. Use your SITE login to sign in and download.
 
-_Note: One important aspect of Quickforms apps is that the **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
+Note: One important aspect of Quickforms apps is that **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
 
