@@ -9,3 +9,10 @@ To develop apps, you will need the following tools. Click on their name to open 
   * [**Apache Tomcat:**](https://github.com/uoForms/quickforms3/wiki/Tomcat%20Setup) The "web container" in which your app will live and allows the app to communicate with the Quickforms Server.
   * [**QFDao.jar:**](https://github.com/uoForms/quickforms3/wiki/QFDao%20Tutorial) An open source middleware, Quickforms Service-REST, simplifies the task of building such mobile apps and data marts in an integrated fashion.
   * [**quickforms.war:**](https://github.com/uoForms/quickforms3/wiki/Deploying%20quickformswar) The Quickforms Service web application packaged as an archive. You need this to provide basic service for the Quickforms App you developed.
+
+Needed to create new apps from scratch (that is creating the database as well):
+  * [SQL Server 2008 R2 Management Studio Express (32-bit)]
+(http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x64_ENU.exe)
+  * [SQL Server 2008 R2 Management Studio Express (64-bit)](http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
+  * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8) A more powerful version of SQL Server. It is free for students in Engineering at uOttawa. Use your SITE login to sign in and download.
+
