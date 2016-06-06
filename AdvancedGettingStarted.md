@@ -18,3 +18,5 @@ Needed to create new apps from scratch (that is creating the database as well):
 
 Note: One important aspect of Quickforms apps is that **name of the application** must be the **SAME** as the **name of the database**. Quickforms automatically access the database that corresponds to the application name.
 
+Remember to add the resource code to the context.xml file of your apache tomcat to make sure that you connect to your database. The context.xml file should be at `C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf`. Add the following inside the <Context> tag:
+
