@@ -14,7 +14,7 @@ Needed to create new apps from scratch (that is creating the database as well):
   * [SQL Server 2008 R2 Management Studio Express (32-bit)]
 (http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x64_ENU.exe)
   * [SQL Server 2008 R2 Management Studio Express (64-bit)](http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x86_ENU.exe)
-  * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8) A more powerful version of SQL Server. It is free for students in Engineering at uOttawa. Use your SITE login to sign in and download.
+  * [SQL Server 2008 RS Standard](https://www.microsoft.com/en-ca/download/details.aspx?id=26113) A more powerful version of SQL Server. It is free for students in Engineering at uOttawa. Use your SITE login to sign in and download.
 
 Remember to add the resource code to the context.xml file of your apache tomcat to make sure that you connect to your database. The context.xml file should be at `C:\Program Files\Apache Software Foundation\Tomcat 8.0\conf`. 
 This what it looks like:
