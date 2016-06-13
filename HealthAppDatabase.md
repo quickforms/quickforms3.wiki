@@ -23,7 +23,7 @@ We use a star schema for our databases. We have FACT tables which store the actu
 
 1. Open Microsoft SQL Server Management Studio and connect to your ***local*** server (no seriously don't connect to the quickforms server).
 2. On the right-hand side you should see the Object Explorer. Right click on the Folder titled Database and chose New Database. In the dialog that opens type the name of the new database which in this case is 'hospital'.
-3. Download and open this file: **[SQLQuery2.sql](https://raw.githubusercontent.com/uoForms/quickforms3/master/QF3%20Apps/sample/ SQLQuery2.sql)**. That is the sql script for creating all the tables for the sample app database. We will later change these tables for our needs. 
+3. Download and open this file: **[sample.sql](https://raw.githubusercontent.com/uoForms/quickforms3/master/QF3%20Apps/sample /sample.sql)**. That is the sql script for creating all the tables for the sample app database. We will later change these tables for our needs. 
 4. The first line of the script should be ` USE [sample] `. Change this to ` USE [hospital] `. If you create more databases, change it to the name of the database you created. Change "sample" for "hospital" wherever you can find it in the script.
 5. On lines 5 and 7 of the script, the location of your database is indicated, as well as its log file. Make sure that the location corresponds to how it is set up on your own computer. Chances are that the directory will be the same. The folder name "MSSQL10_50.MSSQLSERVER" might be different if your server  version differ or if you did not keep the default name when you installed it.
 6. Execute the script.
