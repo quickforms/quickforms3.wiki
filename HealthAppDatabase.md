@@ -143,7 +143,7 @@ Right-click on FACT_queries and chose Edit Top 200 Rows. Look at the row with th
 The query needs to select five columns. The following query should do what we want:
 
 ```SQL
-SELECT r.referralsKey as id, 'form' as form,
+SELECT r.referralsKey as id, 'registerationform' as form,
 r.ReferralDate as 'Referral Date', 
 r.PatientName as 'Patient', 
 a.DiagnosisLabel as 'Diagnosis',
