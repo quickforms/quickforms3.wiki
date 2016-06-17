@@ -1,6 +1,6 @@
 ## What do you need to develop an app? ##
 
-**Note**: If you want to take the quickforms course, these are the best instructions but If you are a developer who wants to take the course standalone please click [Advanced Getting Started] (AdvancedGettingStarted) for further instructions.
+**Note**: If you want to take the quickforms course, these are the best instructions but If you are a developer who wants to set up their machine so they can work completely standalone, this would require you to install and manage sql server on your own please click [Advanced Getting Started] (AdvancedGettingStarted) for further instructions. 
  
 ### Tools ###
 To develop apps, you will need the following tools. Click on their name to open the setup instructions page for that tool. Scroll down for the download links for these tools.
