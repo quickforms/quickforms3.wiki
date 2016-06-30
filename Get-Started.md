@@ -12,11 +12,13 @@ Remember to add the resource code to the context.xml file of your apache tomcat 
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
 maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
 url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
+
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
-maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
+maxWait="5000" name="jdbc/patientRegistration" password="segcourse" type="javax.sql.DataSource" 
 url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
+
 <Resource driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"  maxActive="15" maxIdle="5" 
-maxWait="5000" name="jdbc/sample" password="segcourse" type="javax.sql.DataSource" 
+maxWait="5000" name="jdbc/hospital" password="segcourse" type="javax.sql.DataSource" 
 url="jdbc:sqlserver://137.122.93.142:1433;autoReconnect=true" username="segcourse" />
 ```
 
