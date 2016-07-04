@@ -110,4 +110,7 @@
     * [Insert form entry into fact table](daoPutFact)
     * [Update lookup table from Excel file or Quickforms design control](daoPutLookup)
     * [Return result set from named query](daoGetFactData)
+ 
+  * Email Notification
+    * [Celebrate Creation Email Notification](Celebrate Creation Email Notification)
 
