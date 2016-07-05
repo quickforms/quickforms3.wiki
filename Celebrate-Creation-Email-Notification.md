@@ -14,6 +14,6 @@
   Two placeholders @@WeekNumber of the week number and @@Subscriber for the name of the subscriber has been added.
   Note that the subscriber name is Hardcoded as “Subscriber” since we don’t have subscriber user table.
 
-<img width="1396" alt="2nd" src="https://cloud.githubusercontent.com/assets/15662347/16573595/c0b958e2-4243-11e6-86f9-e0b1b39bcf08.png">
+<img width="1397" alt="3rd" src="https://cloud.githubusercontent.com/assets/15662347/16573631/385567f6-4244-11e6-8f49-bf2fcbf656c9.png">
 
 
