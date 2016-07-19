@@ -14,17 +14,17 @@ o   Destination folder: C:\Program Files\Apache Software Foundation\Tomcat 8.0\w
 
 o   Paste pregapp folder from Quickforms3 to Quickforms
 
-1. **Database**
+2. **Database**
 
 o   Create a new database called pregapp in Quickforms with all the data copied from Quickforms3
 
 o   Make sure username and password is correct in conf/context file under Tomcat folder
 
-1. **Email Notification**
+3. **Email Notification**
 
 o   Replace all the “quickforms3” with “quickforms” in Java code in pregappSME module (get the latest code from GitHub)
 
-1. **Dashboard(Klipfolio)**
+4. **Dashboard(Klipfolio)**
 
 o   REST API: no change needed as the program is totally migrated.
 
