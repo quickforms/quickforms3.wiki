@@ -6,15 +6,15 @@ Below are the changes to be made when migrating from Test to Production
 
 * **Program**
 
-o Webapps path on Quickforms3 server: **C:\Users\Public\Documents\Tomcat7\webapps**
+  * Webapps path on Quickforms3 server: **C:\Users\Public\Documents\Tomcat7\webapps**
 
-o   Copy folder pregapp
+  * Copy folder pregapp
 
-o   Connect to Quickforms server
+  * Connect to Quickforms server
 
-o   Destination folder: **C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps**
+  * Destination folder: **C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps**
 
-o   Paste pregapp folder from Quickforms3 to Quickforms
+  * Paste pregapp folder from Quickforms3 to Quickforms
 
 * **Database**
 
