@@ -22,11 +22,11 @@ Below are the changes to be made when migrating from Test to Production
 
   * Make sure username and password is correct in **conf/context file** under Tomcat folder
 
- * **Email Notification**
+* **Email Notification**
 
   * Replace all the “quickforms3” with “quickforms” in Java code in pregappSME module (get the latest code from GitHub)
 
- * **Dashboard(Klipfolio)**
+* **Dashboard(Klipfolio)**
 
   * REST API: no change needed as the program is totally migrated.
 
