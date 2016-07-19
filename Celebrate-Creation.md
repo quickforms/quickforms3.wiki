@@ -18,16 +18,16 @@ Below are the changes to be made when migrating from Test to Production
 
 * **Database**
 
-o   Create a new database called pregapp in Quickforms with all the data copied from Quickforms3
+  * Create a new database called pregapp in Quickforms with all the data copied from Quickforms3
 
-o   Make sure username and password is correct in **conf/context file** under Tomcat folder
+  * Make sure username and password is correct in **conf/context file** under Tomcat folder
 
  * **Email Notification**
 
-o   Replace all the “quickforms3” with “quickforms” in Java code in pregappSME module (get the latest code from GitHub)
+  * Replace all the “quickforms3” with “quickforms” in Java code in pregappSME module (get the latest code from GitHub)
 
  * **Dashboard(Klipfolio)**
 
-o   REST API: no change needed as the program is totally migrated.
+  * REST API: no change needed as the program is totally migrated.
 
-o   Klipfolio data source: change the URL from “**quickforms3**” to “**quickforms**”
+  * Klipfolio data source: change the URL from “**quickforms3**” to “**quickforms**”
