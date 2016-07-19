@@ -14,7 +14,7 @@ o   Destination folder: C:\Program Files\Apache Software Foundation\Tomcat 8.0\w
 
 o   Paste pregapp folder from Quickforms3 to Quickforms
 
-2. **Database**
+1. 2. **Database**
 
 o   Create a new database called pregapp in Quickforms with all the data copied from Quickforms3
 
