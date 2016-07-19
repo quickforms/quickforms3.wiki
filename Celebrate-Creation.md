@@ -1,4 +1,4 @@
-**Migrating Celebrate Creation to the Production Server**
+# Migrating Celebrate Creation to the Production Server
 
 Below are the changes to be made when migrating from Test to Production 
 
