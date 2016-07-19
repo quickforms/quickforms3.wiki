@@ -20,7 +20,7 @@ o   Paste pregapp folder from Quickforms3 to Quickforms
 
 o   Create a new database called pregapp in Quickforms with all the data copied from Quickforms3
 
-o   Make sure username and password is correct in **conf/context file **under Tomcat folder
+o   Make sure username and password is correct in **conf/context file** under Tomcat folder
 
  * **Email Notification**
 
