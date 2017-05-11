@@ -114,6 +114,6 @@
   * Email Notification
     * [Celebrate Creation Email Notification](Celebrate-Creation-Email-Notification)
 
- * [Migrating QuickForms3 to QuickForms](Production-Server)
+ * Migrating QuickForms3(Test Server) to QuickForms(Production-Server)
     * [Celebrate Creation Migration](Celebrate-Creation )
 
