@@ -1,4 +1,4 @@
-* [Table of Contents](Table of Contents)  
+* [Table of Contents](Table-of-Contents)  
 * [Home](Home)
 * Quickforms Basics
   * [About Quickforms](About-Quickforms) 
@@ -31,7 +31,7 @@
       * [Create a Form](How-to-Create-a-Form )
       * [Create a Report](Adding-Reporting-feature-to-your-Sample-App)
       * [Add filter in your App](Add-filter-for-your-Graph-and-table)
-      * [Fast start your project by copy the "sample" folder] (Fast start your project by copy the "sample" folder)
+      * [Fast start your project by copy the "sample" folder](Fast-start-your-project-by-copy-the-"sample"-folder)
 * Assignments
     * [Assignment1](Assignment1)
     * [Assignment2](Assignment2)
@@ -60,7 +60,7 @@
         * [Cordova Seg Course App](CordovaSegCourseApp)
   * Miscellaneous 
     * [Source Control Tutorial-GIT](Source-Control-Git-Tutorial)
-    * [Adjust Mobile Compatibility] (Adjust-Mobile-Compatibility)
+    * [Adjust Mobile Compatibility](Adjust-Mobile-Compatibility)
     * [BI Resources](BI-Resources)
     * [CONFIG_JS](tutorialConfig)
 * [Quickforms Controls + API](apiHome)
