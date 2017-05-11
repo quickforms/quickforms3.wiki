@@ -59,12 +59,12 @@
       * [Cordova and Eclipse Setup](CordovaEclipseSetup)
         * [Cordova Seg Course App](CordovaSegCourseApp)
   * Miscellaneous 
-    * [Source Control (Git) Tutorial](Source Control Git Tutorial)
-    * [Adjust Mobile Compatibility] (Adjust Mobile Compatibility)
-    * [BI Resources] (BI-Resources)
+    * [Source Control Tutorial-GIT](Source-Control-Git-Tutorial)
+    * [Adjust Mobile Compatibility] (Adjust-Mobile-Compatibility)
+    * [BI Resources](BI-Resources)
     * [CONFIG_JS](tutorialConfig)
 * [Quickforms Controls + API](apiHome)
-    * [How to put a control into your page](How to put a control into your page)
+    * [How to put a control into your page](How-to-put-a-control-into-your-page)
     * Form Controls
       * [checkbox.js](checkbox)
       * [date.js](date)
@@ -112,8 +112,8 @@
     * [Return result set from named query](daoGetFactData)
  
   * Email Notification
-    * [Celebrate Creation Email Notification](Celebrate Creation Email Notification)
+    * [Celebrate Creation Email Notification](Celebrate-Creation-Email-Notification)
 
- * Migrating QuickForms3(Test Server) to QuickForms(Production Server)
-    * [Celebrate Creation Migration](Celebrate Creation )
+ * [Migrating QuickForms3 to QuickForms](Production-Server)
+    * [Celebrate Creation Migration](Celebrate-Creation )
 
