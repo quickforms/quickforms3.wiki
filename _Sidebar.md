@@ -38,7 +38,7 @@
 * Project
     * [HealthApp](Project)
 * Applications
-    * [CWS] CWS - Notes
+    * [CWS] (CWS - Notes)
 * [Resources](Resources-for-Learning-the-Basics)
 * Quickforms Advanced
   * Project With Database
