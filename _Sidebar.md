@@ -38,8 +38,6 @@
 * Project
     * [HealthApp](Project)
 * [Resources](Resources-for-Learning-the-Basics)
-* Quickforms Apps
-    * [CWS](CWS)
 * Quickforms Advanced
   * Project With Database
     * Advanced Setup
