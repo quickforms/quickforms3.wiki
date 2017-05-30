@@ -1,4 +1,4 @@
-  * Download the sampleapp.zip file from [Software Sources](Software\ Sources) and save it to your computer
+  * Download the sampleapp.zip file from [Software Sources](https://github.com/uoForms/quickforms3/wiki/Software-Sources) and save it to your computer
   * Extract the zip file.
 
   * Copy the "sample" folder to the tomcat webapps folder as shown below
