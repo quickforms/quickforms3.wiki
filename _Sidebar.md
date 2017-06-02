@@ -1,6 +1,6 @@
 * [Table of Contents](Table-of-Contents)  
 * [Home](Home)
-* [POMMe's Meetings](Meetings)
+* [POMMe's Meetings](POMMe'S-Meeting-Minutes)
 * Quickforms Basics
   * [About Quickforms](About-Quickforms) 
   * [Getting Started](gettingStarted)
