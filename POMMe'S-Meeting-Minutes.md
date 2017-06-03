@@ -13,5 +13,6 @@
 
 ---
 # Files 
-[Project Presentation](https://github.com/uoForms/quickforms3/wiki/POMMEFiles/Usability_Group_Charter.docx)
-
+* [Project Presentation](https://github.com/uoForms/quickforms3/wiki/POMMEFiles/Usability_Group_Charter.docx)
+* [Sample Data Entry](https://github.com/uoForms/quickforms3/wiki/POMMEFiles/SampleDataEntry.pptx)
+* [Project Presentation](https://github.com/uoForms/quickforms3/wiki/POMMEFiles/ClinicalScenarioforTestingMay23.xlsx)
