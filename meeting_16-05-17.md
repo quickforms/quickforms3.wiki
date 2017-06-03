@@ -1,3 +1,5 @@
+# Meeting Notes, Tuesday May 16 2017
+
 1. Conducted a kick-off meeting to introduce working group members, provide background on the POMMe-health concept, demonstrate the app prototype and discuss mutual goals for the validation exercise.
 1. The POMMe-health concept is to provide solutions to operationalize interdisciplinary collaborative care (including patient engagement) via an IT platform based on a common language and standardized functional scoring.  See the handout for additional background information.
 1. Fall 2017 is the target date to begin preliminary clinical engagement and validation of the app concept and design.  See the handout for goals and objectives of the validation exercise.
