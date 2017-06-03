@@ -14,4 +14,4 @@
 ---
 # Files 
 
-* [Project Presentation](POMMEFiles/https://github.com/uoForms/quickforms3/wiki/POMMEFiles/Usability Group Charter.docx)
+* [Project Presentation](https://github.com/uoForms/quickforms3/wiki/POMMEFiles/Usability Group Charter.docx)
