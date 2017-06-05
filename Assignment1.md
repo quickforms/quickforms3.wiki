@@ -82,7 +82,7 @@ Your Patient Registration Form should look like this:
 ![](https://github.com/uoForms/quickforms3/wiki/images/FinalPatientRegistrationform.JPG)
 
 ### **Related Tutorials** ###
-   * [Create a Form](How\ to\ Create\ a\ Form )
+   * [Create a Form](How-to-Create-a-Form)
 
 ### **Database Schema** ###
 
