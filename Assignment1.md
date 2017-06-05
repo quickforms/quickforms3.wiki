@@ -19,7 +19,7 @@ _Hints: Create the initial .html and .js files required to build the simple pati
 
 ### **Related Tutorials** ###
   * [Get Started](Get\ Started)
-  * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
+  * [Create a Login/Team members for your App](How-to-Create-a-Login-Form-for-your-App)
 
 ## Part 2: Home Page and Team Members ##
 
@@ -55,8 +55,8 @@ The Team Members page should look like this:
 |  ![](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMembersUser1.JPG)| ![](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)[See a bigger version of this image](https://github.com/uoForms/quickforms3/wiki/images/teamMemmbersAdmin.JPG)|
 
 ### **Related Tutorials** ###
-   * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
-   * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
+   * [Create a Basic Quickforms App](How-to-Create-a-Basic-Quickforms-App)
+   * [Add Navigation to your App](How-to-Add-Navigation-Options-to-your-App)
 
 
 ## Part 3: Patient Registration Form ##
