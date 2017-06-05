@@ -13,6 +13,7 @@
 3.  What is getting in your way or keeping you from doing your job?
 * My html skills are rusty, since I haven't coded html in months, getting back up to speed is taking some effort
 * My very limited experience in javascript is making for a steep learning curve
+* When running the cws app locally, I cannot login with admin admin
 
 ## Week of May 29, 2017
 
