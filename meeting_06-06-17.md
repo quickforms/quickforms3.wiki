@@ -54,4 +54,4 @@
 
       1.  Julie to present Julie/Cheryl’s updated business goals and objectives (high level)
 
-      1.  Craig volunteered to present a draft validation framework at June 13th meeting  J
+      1.  Craig volunteered to present a draft validation framework at June 13th meeting  
