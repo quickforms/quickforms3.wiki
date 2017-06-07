@@ -36,7 +36,7 @@
 
    1. Liam recommended a GRL model that starts with goals and drills down to indicators as to whether goals are met
 
-1.  Possible goals include: 
+   1. Possible goals include: 
 
       1.  better health outcomes (later stage);
       1.  better communication (teams have relevant info that was previously missing, efficiency and effectiveness of team communication);
