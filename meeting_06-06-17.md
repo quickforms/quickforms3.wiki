@@ -2,19 +2,19 @@
 
 1. Management of team working documents via Google Drive and GitHub
 
-1. Google Drive for Julie and Cheryl’s proprietary documents protected by NDA with U of O team (e.g. user stories, business goals and strategies).  Julie and Cheryl will be the owners and will invite members after they have signed NDA.  Julie will organize and post content in logical folders.
+   1. Google Drive for Julie and Cheryl’s proprietary documents protected by NDA with U of O team (e.g. user stories, business goals and strategies).  Julie and Cheryl will be the owners and will invite members after they have signed NDA.  Julie will organize and post content in logical folders.
 
-1. GitHub for Miguel to manage the team’s work-in-progress items.  On the public domain but obscure.  Structure includes meeting notes, demo, validation, deferred.  Cheryl and Julie to review and advise if there are documents that should be moved to Google Drive to protect commercial interest.
+   1. GitHub for Miguel to manage the team’s work-in-progress items.  On the public domain but obscure.  Structure includes meeting notes, demo, validation, deferred.  Cheryl and Julie to review and advise if there are documents that should be moved to Google Drive to protect commercial interest.
 
-1. Action Items
+   1. Action Items
 
-   1. Julie to send Miguel the domain excel files that were used by Xingyu
+      1. Julie to send Miguel the domain excel files that were used by Xingyu
 
-   1. Everyone to send Julie and Cheryl quick bios that include the research hypothesis they want to validate
+      1. Everyone to send Julie and Cheryl quick bios that include the research hypothesis they want to validate
 
-   1. Everyone to send Julie and Cheryl their known absences during the summer (e.g. Liam away in Norway)
+      1. Everyone to send Julie and Cheryl their known absences during the summer (e.g. Liam away in Norway)
 
-   1. Miguel to send Julie and Cheryl cvs files that can be used to create providers and patients for future scenarios
+      1.  Miguel to send Julie and Cheryl cvs files that can be used to create providers and patients for future scenarios
 
 1. Two main priorities for summer:   1) app development so minimum viable product is ready for clinical validation by end of Aug 2017;   2) validation methodology and tools.
 
