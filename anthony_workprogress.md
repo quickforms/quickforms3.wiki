@@ -18,10 +18,13 @@
 ## Week of May 29, 2017
 
 1.  What have you accomplished this week?
-
+* Set up local device to run the application
+* Improved some wiki pages including the JRE setup
 2.  What are you working on until the next meeting?
-
+* Solidifying my understanding of quickforms
+* Working on issues
 3.  What is getting in your way or keeping you from doing your job?
+* This week I was very sick for three days and it kept me from working on some stuff that I had wanted to
 
 ## Week of May 22, 2017
 
