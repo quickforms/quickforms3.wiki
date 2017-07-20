@@ -1,5 +1,5 @@
 
-  * Download the notepad++ setup zip file from [Software Sources](SoftwareSources) and save it to your computer
+  * Download the notepad++ setup zip file from [Software Sources](Software-Sources) and save it to your computer
   * Extract the zip file.
   * Install using the npp.6.6.6.Installer.exe file using default options. Click on the highlighted file to begin installation.
 
