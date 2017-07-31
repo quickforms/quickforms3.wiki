@@ -1,4 +1,4 @@
-  * Download the tomcat setup zip file from [Software Sources](Software\ Sources) and save it to your computer
+  * Download the tomcat setup zip file from [Software Sources](Software-Sources) and save it to your computer
   * Extract the zip file.
   * Start the installation using the apache-tomcat-8.0.8.exe file. Click on the highlighted file to begin installation.
 
