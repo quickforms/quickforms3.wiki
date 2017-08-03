@@ -6,7 +6,7 @@ The purpose of this assignment is to add report and filter capabilities to the P
 ![](https://github.com/uoForms/quickforms3/wiki/images/Asgnmnt2(NoFilter).JPG)
 
 ### **Related Tutorial** ###
-   * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
+   * [Create a Report](Adding-Reporting-feature-to-your-Sample-App)
       
 ## Part 2: Add a filter to your report page ##
 
@@ -19,4 +19,4 @@ The purpose of this assignment is to add report and filter capabilities to the P
 ![](https://github.com/uoForms/quickforms3/wiki/images/Assignmnt2_PatRegistration.JPG)
 
 ### **Related Tutorial** ###
-  * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
+  * [Add filter in your App](Add-filter-for-your-Graph-and-table)
