@@ -18,7 +18,7 @@ _Hints: Create the initial .html and .js files required to build the simple pati
 ![](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationLogin.PNG)
 
 ### **Related Tutorials** ###
-  * [Get Started](Get\ Started)
+  * [Get Started](Get-Started)
   * [Create a Login/Team members for your App](How-to-Create-a-Login-Form-for-your-App)
 
 ## Part 2: Home Page and Team Members ##
@@ -89,10 +89,10 @@ Your Patient Registration Form should look like this:
 ![https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png](https://github.com/uoForms/quickforms3/wiki/images/patientRegistrationDatabaseDiagram.png)
 
 ## **Related Tutorials** ##
-  * [Get Started](Get\ Started)
-  * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
-  * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
-  * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
-  * [Create a Form](How\ to\ Create\ a\ Form )
+  * [Get Started](Get-Started)
+  * [Create a Login/Team members for your App](How-to-Create-a-Login-Form-for-your-App)
+  * [Create a Basic Quickforms App](How-to-Create-a-Basic-Quickforms-App)
+  * [Add Navigation to your App](How-to-Add-Navigation-Options-to-your-App)
+  * [Create a Form](How-to-Create-a-Form )
   * [Tips: Fast start assignment 1 by copy the "sample" folder](Fast start your project by copy the "sample" folder)
 
