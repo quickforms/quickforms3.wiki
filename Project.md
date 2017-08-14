@@ -40,10 +40,10 @@ Screenshot of the Hospital login page:
 ![](https://github.com/uoForms/quickforms3/wiki/images/LoginCapture.JPG)
 
 ### **Related Tutorials** ###
-   * [Get Started](Get\ Started)
-   * [Create a Login/Team members for your App](How\ to\ Create\ a\ Login\ Form\ for\ your\ App)
-   * [Create a Basic Quickforms App](How\ to\ Create\ a\ Basic\ Quickforms\ App)
-   * [Add Navigation to your App](How\ to\ Add\ Navigation\ Options\ to\ your\ App)
+   * [Get Started](Get-Started)
+   * [Create a Login/Team members for your App](How-to-Create-a-Login-Form-for-your-App)
+   * [Create a Basic Quickforms App](How-to-Create-a-Basic-Quickforms-App)
+   * [Add Navigation to your App](How-to-Add-Navigation-Options-to-your-App)
 
 ### **(B) Patient Referrals** ###
 
@@ -78,7 +78,7 @@ Screenshot of the New Patient Form:
 **Note:** Make sure to use fact table **referrals** to save patient's data submitted through the form into the database.
 
 ### **Related Tutorial** ###
-   * [Create a Form](How\ to\ Create\ a\ Form )
+   * [Create a Form](How-to-Create-a-Form )
 
 ### **(C) Managing Application Team Members** ###
 
@@ -119,8 +119,8 @@ Screenshot of report Filter:
 ![](https://github.com/uoForms/quickforms3/wiki/images/FilterCapture.JPG)
 
 ### **Related Tutorials** ###
-  * [Create a Report](Adding\ Reporting\ feature\ to\ your\ Sample\ App)
-  * [Add filter in your App](Add\ filter\ for\ your\ Graph\ and\ table)
+  * [Create a Report](Adding-Reporting-feature-to-your-Sample-App)
+  * [Add filter in your App](Add-filter-for-your-Graph-and-table)
  
 
 
