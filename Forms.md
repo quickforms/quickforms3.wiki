@@ -162,5 +162,5 @@ The controls we used here are - text, select, date and checkbox.
 
 To learn more about how to create a form for your application, follow the below tutorial:
 
-[Create a Form](How\ to\ Create\ a\ Form )
+[Create a Form](How-to-Create-a-Form )
 
