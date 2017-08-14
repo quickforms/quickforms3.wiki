@@ -7,9 +7,9 @@ Here you can download all the required software to setup your environment as des
   * [Notepad++](https://notepad-plus-plus.org/download/v7.4.2.html)
   * [Java](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
   * [Apache Tomcat 8.0.8](https://tomcat.apache.org/download-80.cgi)
-  * [SQL Server 2008 R2 Management Studio Express (32-bit)]
+  * [SQL Server 2008 R2 Management Studio Express 32-bit]
 (http://download.microsoft.com/download/0/4/B/04BE03CD-EAF3-4797-9D8D-2E08E316C998/SQLEXPRWT_x64_ENU.exe)
-  * [SQL Server 2008 R2 Management Studio Express (64-bit)](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
+  * [SQL Server 2008 R2 Management Studio Express 64-bit](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
 
 The SQL version on the server and the one you use to create your own database (sign in with SITE login to download):
   * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8)
