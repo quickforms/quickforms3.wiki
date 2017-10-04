@@ -13,5 +13,5 @@ Here you can download all the required software to setup your environment as des
 The SQL version on the server and the one you use to create your own database (sign in with SITE login to download):
   * [SQL Server 2008 RS Standard](https://e5.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=SQL+Server+2008+R2+Standard&ws=f911074f-b08b-e011-969d-0030487d8897&vsro=8)
 
-  * [quickforms.war](https://quickforms3.googlecode.com/svn/BUILDS-Prod/latest/quickforms.war)
-  * [sampleapp.zip](https://oslerbpm.site.uottawa.ca/sampleapp.zip) _Updated: Saturday, 06/09/2014_
+  * [quickforms.war](http://quickforms3.googlecode.com/svn/BUILDS-Prod/latest/quickforms.war)
+  * [sampleapp.zip](http://oslerbpm.site.uottawa.ca/sampleapp.zip) _Updated: Saturday, 06/09/2014_
