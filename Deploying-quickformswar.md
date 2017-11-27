@@ -2,7 +2,7 @@
   * Or Build the war yourself!
     * Ensure that the bin folder of your JDK installation is in your PATH environment variable
     * Navigate to {GIT_DIRECTORY}/quickforms3/quickforms/WebContent
-    * In Git Bash or Command Shell run `jav -cvf quickforms.war *`
+    * In Git Bash or Command Shell run `jar -cvf quickforms.war *`
     * A quickforms.war file should be created in your {GIT_DIRECTORY}/quickforms3/quickforms/WebContent folder
   * Copy quickforms.war to the tomcat webapps folder as shown below
 
