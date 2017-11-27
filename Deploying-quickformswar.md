@@ -1,6 +1,7 @@
   * Download the quickforms.war file from [Software Sources](https://github.com/uoForms/quickforms3/wiki/Software-Sources) and save it to your computer
   * Or Build the war yourself!
     * Ensure that the bin folder of your JDK installation is in your PATH environment variable
+    * Open a new session of Git Bash or Command Shell (must be done after changing environment variable)
     * Navigate to {GIT_DIRECTORY}/quickforms3/quickforms/WebContent
     * In Git Bash or Command Shell run `jar -cvf quickforms.war *`
     * A quickforms.war file should be created in your {GIT_DIRECTORY}/quickforms3/quickforms/WebContent folder
