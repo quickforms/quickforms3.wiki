@@ -1,6 +1,3 @@
-# Instructions for interacting with Klipfolio API from command line
-Run all commands in Git Bash or Terminal
-
 ### GET Klipfolio Endpoint properties
 `curl https://app.klipfolio.com/api/1/datasources/f4fe3331f22c309aa31d3f69bfd1a0df/properties -X GET --header "kf-api-key:213a14d1e6e39c078bdecc0a6ae128d2749cef5c" -H Content-Type:application/json`
 
