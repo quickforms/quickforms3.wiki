@@ -67,7 +67,6 @@
     * [BI Resources](BI-Resources)
     * [CONFIG_JS](tutorialConfig)
     * [Klipfolio API](Interacting-with-Klipfolio-API-from-command-line)
-    * [Klipfolio API] (Interacting-with-Klipfolio-API-from-command-line)
 * [Quickforms Controls + API](apiHome)
     * [How to put a control into your page](How-to-put-a-control-into-your-page)
     * Form Controls
