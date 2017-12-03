@@ -13,4 +13,4 @@
 
 * See the Klipfolio API docs for more commands: https://apidocs.klipfolio.com/reference#data-source-properties
 
-### Currently, the application sends this when a patient is selected, this issue describes the process: https://github.com/uoForms/quickforms3/issues/92
+Currently, the application sets the patient's key automatically when a patient is selected, this issue describes the process: https://github.com/uoForms/quickforms3/issues/92
