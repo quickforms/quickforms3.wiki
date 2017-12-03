@@ -12,3 +12,5 @@
 * After running PUT request, run the GET request and verify the endpoint URL was changed to your input URL
 
 * See the Klipfolio API docs for more commands: https://apidocs.klipfolio.com/reference#data-source-properties
+
+### Currently, the application sends this when a patient is selected, this issue describes the process: https://github.com/uoForms/quickforms3/issues/92
